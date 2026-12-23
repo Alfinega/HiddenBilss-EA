@@ -16,3 +16,6 @@
 
 ## 2026-12-23, recolour (C-HB-003)
 - **V-HB-012 VERIFIED.** Link and data check: 0 problems. axe-core including colour contrast: 0 violations. No overflow, no script errors. Checked by eye at 1360 and 390 px on home, and at 1360 px on a trip page and a place page.
+
+## 2026-12-23, domain (C-HB-004)
+- **V-HB-013 VERIFIED.** Vercel reads the A record and reports the domain configured. https://hiddenblissea.dev.alfinega.com/about/ opened over HTTPS in a browser with the green, black and white theme.
