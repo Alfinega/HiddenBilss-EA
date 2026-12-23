@@ -19,3 +19,10 @@ Client said the theme colours are green, black and white. Orange and its darker 
 - Files: `public/css/site.css` (colour variables at the top), `src/build.py` (browser theme colour), all pages rebuilt.
 - Decision D-HB-014. Check V-HB-012.
 - Not changed: the logo keeps its orange sun, and photos keep their own colours.
+
+## C-HB-004, 2026-12-23, domain hiddenblissea.dev.alfinega.com
+Asked for by Mullo, through the cPanel zone.
+- Vercel: domain added to project `hidden-bliss`.
+- cPanel zone alfinega.com: one record added, `hiddenblissea.dev` A 216.198.79.1, TTL 3600, same as the other client sites. Zone serial 2026122310 to 2026122311. No existing record changed.
+- `src/site.json` `url` changed to the new address and all pages rebuilt. Replaces the address set in C-HB-002. hidden-bliss.vercel.app still works.
+- To undo: delete that one record and remove the domain in Vercel.

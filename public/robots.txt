@@ -13,4 +13,4 @@ User-agent: Bingbot
 Allow: /
 Disallow: /enquiry.php
 
-Sitemap: https://hidden-bliss.vercel.app/sitemap.xml
+Sitemap: https://hiddenblissea.dev.alfinega.com/sitemap.xml

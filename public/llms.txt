@@ -10,51 +10,51 @@
 
 ## Safaris
 
-- [3-day gorilla trek in Bwindi](https://hidden-bliss.vercel.app/safaris/bwindi-gorilla-trek-3-days/): The shortest sensible way to meet mountain gorillas.
-- [3-day Murchison Falls safari](https://hidden-bliss.vercel.app/safaris/murchison-falls-safari-3-days/): Big game in the morning, the full weight of the Nile in the afternoon.
-- [3-day family safari at Lake Mburo](https://hidden-bliss.vercel.app/safaris/lake-mburo-family-safari-3-days/): Short drives, lots of zebra and time out of the car.
-- [4-day Queen Elizabeth safari](https://hidden-bliss.vercel.app/safaris/queen-elizabeth-safari-4-days/): Elephants from a boat, lions in the trees and craters in between.
-- [4 days of golden monkeys, volcanoes and the Batwa Trail](https://hidden-bliss.vercel.app/safaris/mgahinga-volcanoes-golden-monkeys-4-days/): The small park most itineraries drive past.
-- [4 days of hot springs and shoebill in Semliki](https://hidden-bliss.vercel.app/safaris/semuliki-hot-springs-shoebill-4-days/): Boiling springs one day, Africa's strangest bird the next.
-- [4-day Pian Upe and Karamoja safari](https://hidden-bliss.vercel.app/safaris/pian-upe-karamoja-safari-4-days/): The emptiest big landscape within a day's drive of Kampala.
-- [7-day Uganda honeymoon safari](https://hidden-bliss.vercel.app/safaris/uganda-honeymoon-safari-7-days/): One big adventure, wrapped in slow evenings.
-- [10-day best of western Uganda](https://hidden-bliss.vercel.app/safaris/best-of-western-uganda-10-days/): Five parks, mountain gorillas and the Nile.
+- [3-day gorilla trek in Bwindi](https://hiddenblissea.dev.alfinega.com/safaris/bwindi-gorilla-trek-3-days/): The shortest sensible way to meet mountain gorillas.
+- [3-day Murchison Falls safari](https://hiddenblissea.dev.alfinega.com/safaris/murchison-falls-safari-3-days/): Big game in the morning, the full weight of the Nile in the afternoon.
+- [3-day family safari at Lake Mburo](https://hiddenblissea.dev.alfinega.com/safaris/lake-mburo-family-safari-3-days/): Short drives, lots of zebra and time out of the car.
+- [4-day Queen Elizabeth safari](https://hiddenblissea.dev.alfinega.com/safaris/queen-elizabeth-safari-4-days/): Elephants from a boat, lions in the trees and craters in between.
+- [4 days of golden monkeys, volcanoes and the Batwa Trail](https://hiddenblissea.dev.alfinega.com/safaris/mgahinga-volcanoes-golden-monkeys-4-days/): The small park most itineraries drive past.
+- [4 days of hot springs and shoebill in Semliki](https://hiddenblissea.dev.alfinega.com/safaris/semuliki-hot-springs-shoebill-4-days/): Boiling springs one day, Africa's strangest bird the next.
+- [4-day Pian Upe and Karamoja safari](https://hiddenblissea.dev.alfinega.com/safaris/pian-upe-karamoja-safari-4-days/): The emptiest big landscape within a day's drive of Kampala.
+- [7-day Uganda honeymoon safari](https://hiddenblissea.dev.alfinega.com/safaris/uganda-honeymoon-safari-7-days/): One big adventure, wrapped in slow evenings.
+- [10-day best of western Uganda](https://hiddenblissea.dev.alfinega.com/safaris/best-of-western-uganda-10-days/): Five parks, mountain gorillas and the Nile.
 
 ## Places
 
-- [Bwindi Impenetrable National Park](https://hidden-bliss.vercel.app/places/bwindi-impenetrable/): Mountain gorillas. 321 km². Entry for adults living outside Uganda: US$40.
-- [Mgahinga Gorilla National Park](https://hidden-bliss.vercel.app/places/mgahinga-gorilla/): Golden monkeys, volcanoes and Batwa heritage. About 34 km². Entry for adults living outside Uganda: US$40.
-- [Queen Elizabeth National Park](https://hidden-bliss.vercel.app/places/queen-elizabeth/): Kazinga Channel, craters and tree-climbing lions. 1,978 km². Entry for adults living outside Uganda: US$40.
-- [Murchison Falls National Park](https://hidden-bliss.vercel.app/places/murchison-falls/): The Nile, giraffes and big game. About 3,840 km². Entry for adults living outside Uganda: US$45.
-- [Lake Mburo National Park](https://hidden-bliss.vercel.app/places/lake-mburo/): Zebra, eland and safaris on foot or horseback. About 370 km². Entry for adults living outside Uganda: US$40.
-- [Semuliki National Park](https://hidden-bliss.vercel.app/places/semuliki/): Hot springs, lowland forest and rare birds. About 220 km². Entry for adults living outside Uganda: US$35.
-- [Toro-Semliki Wildlife Reserve](https://hidden-bliss.vercel.app/places/toro-semliki/): Shoebill boat trips and rift valley scenery. About 540 km². Entry for adults living outside Uganda: US$35.
-- [Pian Upe Wildlife Reserve](https://hidden-bliss.vercel.app/places/pian-upe/): Roan antelope, ostrich and Karamojong culture. About 2,800 km². Entry for adults living outside Uganda: US$35.
-- [Kibale National Park](https://hidden-bliss.vercel.app/places/kibale-forest/): Chimpanzees and 12 other primates. About 795 km². Entry for adults living outside Uganda: US$40.
-- [Kidepo Valley National Park](https://hidden-bliss.vercel.app/places/kidepo-valley/): Remote savanna, cheetah and returning rhino. 1,442 km². Entry for adults living outside Uganda: US$40.
-- [Rwenzori Mountains National Park](https://hidden-bliss.vercel.app/places/rwenzori-mountains/): Glaciers and high-altitude trekking. Nearly 1,000 km². Entry for adults living outside Uganda: US$35.
-- [Jinja and the source of the Nile](https://hidden-bliss.vercel.app/places/jinja/): White-water rafting and the start of the Nile. About 80 km east of Kampala. Entry for adults living outside Uganda: No park fee.
-- [Mount Elgon and Sipi Falls](https://hidden-bliss.vercel.app/places/mount-elgon-sipi-falls/): Three waterfalls, Arabica coffee and a giant old volcano. Highest point 4,321 m. Entry for adults living outside Uganda: US$35 for the national park.
-- [Lake Bunyonyi](https://hidden-bliss.vercel.app/places/lake-bunyonyi/): Islands, canoes and terraced hills. About 25 km long, with 29 islands. Entry for adults living outside Uganda: No park fee.
-- [Kampala](https://hidden-bliss.vercel.app/places/kampala/): Royal tombs, hilltop views and food. Uganda's capital city. Entry for adults living outside Uganda: No park fee.
+- [Bwindi Impenetrable National Park](https://hiddenblissea.dev.alfinega.com/places/bwindi-impenetrable/): Mountain gorillas. 321 km². Entry for adults living outside Uganda: US$40.
+- [Mgahinga Gorilla National Park](https://hiddenblissea.dev.alfinega.com/places/mgahinga-gorilla/): Golden monkeys, volcanoes and Batwa heritage. About 34 km². Entry for adults living outside Uganda: US$40.
+- [Queen Elizabeth National Park](https://hiddenblissea.dev.alfinega.com/places/queen-elizabeth/): Kazinga Channel, craters and tree-climbing lions. 1,978 km². Entry for adults living outside Uganda: US$40.
+- [Murchison Falls National Park](https://hiddenblissea.dev.alfinega.com/places/murchison-falls/): The Nile, giraffes and big game. About 3,840 km². Entry for adults living outside Uganda: US$45.
+- [Lake Mburo National Park](https://hiddenblissea.dev.alfinega.com/places/lake-mburo/): Zebra, eland and safaris on foot or horseback. About 370 km². Entry for adults living outside Uganda: US$40.
+- [Semuliki National Park](https://hiddenblissea.dev.alfinega.com/places/semuliki/): Hot springs, lowland forest and rare birds. About 220 km². Entry for adults living outside Uganda: US$35.
+- [Toro-Semliki Wildlife Reserve](https://hiddenblissea.dev.alfinega.com/places/toro-semliki/): Shoebill boat trips and rift valley scenery. About 540 km². Entry for adults living outside Uganda: US$35.
+- [Pian Upe Wildlife Reserve](https://hiddenblissea.dev.alfinega.com/places/pian-upe/): Roan antelope, ostrich and Karamojong culture. About 2,800 km². Entry for adults living outside Uganda: US$35.
+- [Kibale National Park](https://hiddenblissea.dev.alfinega.com/places/kibale-forest/): Chimpanzees and 12 other primates. About 795 km². Entry for adults living outside Uganda: US$40.
+- [Kidepo Valley National Park](https://hiddenblissea.dev.alfinega.com/places/kidepo-valley/): Remote savanna, cheetah and returning rhino. 1,442 km². Entry for adults living outside Uganda: US$40.
+- [Rwenzori Mountains National Park](https://hiddenblissea.dev.alfinega.com/places/rwenzori-mountains/): Glaciers and high-altitude trekking. Nearly 1,000 km². Entry for adults living outside Uganda: US$35.
+- [Jinja and the source of the Nile](https://hiddenblissea.dev.alfinega.com/places/jinja/): White-water rafting and the start of the Nile. About 80 km east of Kampala. Entry for adults living outside Uganda: No park fee.
+- [Mount Elgon and Sipi Falls](https://hiddenblissea.dev.alfinega.com/places/mount-elgon-sipi-falls/): Three waterfalls, Arabica coffee and a giant old volcano. Highest point 4,321 m. Entry for adults living outside Uganda: US$35 for the national park.
+- [Lake Bunyonyi](https://hiddenblissea.dev.alfinega.com/places/lake-bunyonyi/): Islands, canoes and terraced hills. About 25 km long, with 29 islands. Entry for adults living outside Uganda: No park fee.
+- [Kampala](https://hiddenblissea.dev.alfinega.com/places/kampala/): Royal tombs, hilltop views and food. Uganda's capital city. Entry for adults living outside Uganda: No park fee.
 
 ## Things to do
 
-- [Gorilla trekking in Uganda](https://hidden-bliss.vercel.app/things-to-do/gorilla-trekking/)
-- [Chimpanzee tracking in Kyambura Gorge](https://hidden-bliss.vercel.app/things-to-do/chimpanzee-tracking/)
-- [Golden monkey tracking in Mgahinga](https://hidden-bliss.vercel.app/things-to-do/golden-monkeys/)
-- [Boat safaris on the Nile and Kazinga Channel](https://hidden-bliss.vercel.app/things-to-do/boat-safaris/)
-- [Game drives in Uganda](https://hidden-bliss.vercel.app/things-to-do/game-drives/)
-- [Birding in Uganda](https://hidden-bliss.vercel.app/things-to-do/birding/)
-- [Batwa and Karamojong cultural visits](https://hidden-bliss.vercel.app/things-to-do/culture/)
-- [Honeymoon safaris in Uganda](https://hidden-bliss.vercel.app/things-to-do/honeymoons/)
+- [Gorilla trekking in Uganda](https://hiddenblissea.dev.alfinega.com/things-to-do/gorilla-trekking/)
+- [Chimpanzee tracking in Kyambura Gorge](https://hiddenblissea.dev.alfinega.com/things-to-do/chimpanzee-tracking/)
+- [Golden monkey tracking in Mgahinga](https://hiddenblissea.dev.alfinega.com/things-to-do/golden-monkeys/)
+- [Boat safaris on the Nile and Kazinga Channel](https://hiddenblissea.dev.alfinega.com/things-to-do/boat-safaris/)
+- [Game drives in Uganda](https://hiddenblissea.dev.alfinega.com/things-to-do/game-drives/)
+- [Birding in Uganda](https://hiddenblissea.dev.alfinega.com/things-to-do/birding/)
+- [Batwa and Karamojong cultural visits](https://hiddenblissea.dev.alfinega.com/things-to-do/culture/)
+- [Honeymoon safaris in Uganda](https://hiddenblissea.dev.alfinega.com/things-to-do/honeymoons/)
 
 ## Guides
 
-- [Uganda gorilla permit prices, 2027 to 2028](https://hidden-bliss.vercel.app/guides/gorilla-permit-prices/): Official 2027 to 2028 permit prices for gorillas, chimpanzees and golden monkeys in Uganda, with low-season months, ages and rebooking fees.
-- [The best time to visit Uganda](https://hidden-bliss.vercel.app/guides/best-time-to-visit-uganda/): Month-by-month guide to visiting Uganda: dry seasons, rainy months, low-season gorilla permits and when to see wildlife.
-- [Uganda visa, health and safety: what to check](https://hidden-bliss.vercel.app/guides/uganda-visa-and-entry/): Uganda e-visa costs, the October 2026 change to yellow fever rules, and where to check current safety advice before you book.
-- [What to pack for gorilla trekking](https://hidden-bliss.vercel.app/guides/gorilla-trekking-packing-list/): A short, practical packing list for gorilla trekking in Uganda: boots, gaiters, gloves, rain gear, camera settings and what to leave behind.
+- [Uganda gorilla permit prices, 2027 to 2028](https://hiddenblissea.dev.alfinega.com/guides/gorilla-permit-prices/): Official 2027 to 2028 permit prices for gorillas, chimpanzees and golden monkeys in Uganda, with low-season months, ages and rebooking fees.
+- [The best time to visit Uganda](https://hiddenblissea.dev.alfinega.com/guides/best-time-to-visit-uganda/): Month-by-month guide to visiting Uganda: dry seasons, rainy months, low-season gorilla permits and when to see wildlife.
+- [Uganda visa, health and safety: what to check](https://hiddenblissea.dev.alfinega.com/guides/uganda-visa-and-entry/): Uganda e-visa costs, the October 2026 change to yellow fever rules, and where to check current safety advice before you book.
+- [What to pack for gorilla trekking](https://hiddenblissea.dev.alfinega.com/guides/gorilla-trekking-packing-list/): A short, practical packing list for gorilla trekking in Uganda: boots, gaiters, gloves, rain gear, camera settings and what to leave behind.
 
 ## Sites and features
 
