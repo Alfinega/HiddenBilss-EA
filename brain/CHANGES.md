@@ -33,3 +33,4 @@ Mullo asked for HTML, CSS and JS, with PHP where necessary. The live pages alrea
 - Removed: `src/build.py`, `src/content.py`, `src/images.json`, `tools/images.py`, `tools/picks.json`. They stay in git history up to 29ea83d.
 - `public/`: same pages, only neater line breaks. CSS, JS and `enquiry.php` untouched.
 - Decision D-HB-015. Risk R-HB-010. Checks V-HB-014 to V-HB-017.
+- Correction to C-HB-005: 15 page templates and 13 parts, not 14 and 12. Pushed as commit 7909cc3.
