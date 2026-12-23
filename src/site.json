@@ -1,0 +1,13 @@
+{
+ "_help": "Fill in the blanks, then run: python3 src/build.py. Search engines are told to stay away until url and either email or phone are set.",
+ "name": "Hidden Bliss",
+ "tagline": "Travel is remedy",
+ "url": "",
+ "email": "",
+ "phone": "",
+ "whatsapp": "",
+ "address": {"street": "", "city": "", "country": "UG"},
+ "licence": "",
+ "social": [],
+ "checked": "2026-12-23"
+}

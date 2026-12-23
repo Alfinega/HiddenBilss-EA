@@ -1,0 +1,230 @@
+{
+ "nodes": [
+  {
+   "id": "PROJECT",
+   "type": "file",
+   "file": "brain/PROJECT.md",
+   "x": 0,
+   "y": 0,
+   "width": 380,
+   "height": 200,
+   "color": "6"
+  },
+  {
+   "id": "ARCH",
+   "type": "file",
+   "file": "brain/ARCHITECTURE.md",
+   "x": -520,
+   "y": -260,
+   "width": 380,
+   "height": 200,
+   "color": "5"
+  },
+  {
+   "id": "DEC",
+   "type": "file",
+   "file": "brain/DECISIONS.md",
+   "x": 520,
+   "y": -260,
+   "width": 380,
+   "height": 200,
+   "color": "4"
+  },
+  {
+   "id": "CHG",
+   "type": "file",
+   "file": "brain/CHANGES.md",
+   "x": 520,
+   "y": 0,
+   "width": 380,
+   "height": 200,
+   "color": "4"
+  },
+  {
+   "id": "RISK",
+   "type": "file",
+   "file": "brain/RISKS.md",
+   "x": 520,
+   "y": 260,
+   "width": 380,
+   "height": 200,
+   "color": "1"
+  },
+  {
+   "id": "VER",
+   "type": "file",
+   "file": "brain/VERIFICATION.md",
+   "x": 0,
+   "y": 320,
+   "width": 380,
+   "height": 200,
+   "color": "4"
+  },
+  {
+   "id": "TASK",
+   "type": "file",
+   "file": "brain/TASKS.md",
+   "x": -520,
+   "y": 260,
+   "width": 380,
+   "height": 200,
+   "color": "2"
+  },
+  {
+   "id": "SNAP",
+   "type": "file",
+   "file": "brain/SNAPSHOTS.md",
+   "x": 0,
+   "y": -320,
+   "width": 380,
+   "height": 200,
+   "color": "5"
+  },
+  {
+   "id": "PHOTO",
+   "type": "file",
+   "file": "brain/PHOTO-EVIDENCE.md",
+   "x": -1040,
+   "y": -260,
+   "width": 380,
+   "height": 200,
+   "color": "3"
+  },
+  {
+   "id": "HOME",
+   "type": "text",
+   "text": "Home: what do you need?",
+   "x": -1040,
+   "y": 40,
+   "width": 380,
+   "height": 70
+  },
+  {
+   "id": "SAF",
+   "type": "text",
+   "text": "Safaris: 9 trips",
+   "x": -1040,
+   "y": 130,
+   "width": 380,
+   "height": 70
+  },
+  {
+   "id": "PLA",
+   "type": "text",
+   "text": "Places: 15 destinations, 32 sites, 27 more, 28 animals",
+   "x": -1040,
+   "y": 220,
+   "width": 380,
+   "height": 70
+  },
+  {
+   "id": "DO",
+   "type": "text",
+   "text": "Things to do: 8",
+   "x": -1040,
+   "y": 310,
+   "width": 380,
+   "height": 70
+  },
+  {
+   "id": "GUI",
+   "type": "text",
+   "text": "Guides: 4 with sources",
+   "x": -1040,
+   "y": 400,
+   "width": 380,
+   "height": 70
+  },
+  {
+   "id": "PLAN",
+   "type": "text",
+   "text": "Plan a trip: enquiry form",
+   "x": -1040,
+   "y": 490,
+   "width": 380,
+   "height": 70
+  }
+ ],
+ "edges": [
+  {
+   "id": "e0",
+   "fromNode": "PROJECT",
+   "toNode": "ARCH"
+  },
+  {
+   "id": "e1",
+   "fromNode": "PROJECT",
+   "toNode": "DEC"
+  },
+  {
+   "id": "e2",
+   "fromNode": "PROJECT",
+   "toNode": "CHG"
+  },
+  {
+   "id": "e3",
+   "fromNode": "PROJECT",
+   "toNode": "RISK"
+  },
+  {
+   "id": "e4",
+   "fromNode": "PROJECT",
+   "toNode": "VER"
+  },
+  {
+   "id": "e5",
+   "fromNode": "PROJECT",
+   "toNode": "TASK"
+  },
+  {
+   "id": "e6",
+   "fromNode": "PROJECT",
+   "toNode": "SNAP"
+  },
+  {
+   "id": "e7",
+   "fromNode": "ARCH",
+   "toNode": "PHOTO"
+  },
+  {
+   "id": "e8",
+   "fromNode": "RISK",
+   "toNode": "TASK"
+  },
+  {
+   "id": "e9",
+   "fromNode": "CHG",
+   "toNode": "VER"
+  },
+  {
+   "id": "e10",
+   "fromNode": "ARCH",
+   "toNode": "HOME"
+  },
+  {
+   "id": "e11",
+   "fromNode": "ARCH",
+   "toNode": "SAF"
+  },
+  {
+   "id": "e12",
+   "fromNode": "ARCH",
+   "toNode": "PLA"
+  },
+  {
+   "id": "e13",
+   "fromNode": "ARCH",
+   "toNode": "DO"
+  },
+  {
+   "id": "e14",
+   "fromNode": "ARCH",
+   "toNode": "GUI"
+  },
+  {
+   "id": "e15",
+   "fromNode": "ARCH",
+   "toNode": "PLAN"
+  }
+ ]
+}

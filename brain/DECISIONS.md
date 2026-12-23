@@ -1,0 +1,14 @@
+# Decisions
+
+- **D-HB-001, 2026-12-23.** Do not reuse base.zip's words, photos, contacts, licence number or code. It is a copy of gusatravels.com, another company. Only the general shape was followed (safaris, places, activities, guides, enquiry form).
+- **D-HB-002.** Static pages from a Python script instead of the WordPress copy. Works on cPanel and Vercel.
+- **D-HB-003.** Colours, font and ringed circle come from the client's logo sheet: forest #0B3D2E, orange #F57C00, Montserrat. Body text is Literata.
+- **D-HB-004.** The home page asks what the visitor needs, taken from the motto.
+- **D-HB-005.** No photo is shown wider than about 1,024 px because the originals are that size.
+- **D-HB-006.** Uganda only, on request.
+- **D-HB-007.** A photo is tied to a place only with evidence. See [[PHOTO-EVIDENCE]].
+- **D-HB-008.** No trip prices, reviews, team, years in business or licence are shown, because none were supplied. Official fees are shown.
+- **D-HB-009.** Pages stay hidden from search until domain and a contact are set, so an unfinished site is not indexed.
+- **D-HB-010.** Kibale, Kidepo and five others were added back after the third instruction, without photos.
+- **D-HB-011.** The template's admin panel was not carried over. It edits the old page templates.
+- **D-HB-012.** The client's logo files are named after the background they are for. "WHITE" goes on white, "BLACK" on dark.

@@ -1,0 +1,12 @@
+# Project
+
+Client: Hidden Bliss (logo files say "Hidden Bliss Adventure"). Motto: Travel is remedy.
+Built by Alffy (Alfinega). Repo: Alfinega/HiddenBilss-EA, default branch `alffy`.
+
+## Brief, 2026-12-23
+1. Use base.zip as a template to follow, change it beyond recognition, add images, SEO, AEO and GEO.
+2. Uganda only. List every tourism site and feature backed by the images.
+3. More features, sites, assets and information may be added from the internet.
+
+## State, 2026-12-23
+47 pages built on branch `hidden-bliss-site`. Not live. Contact details, domain and licence are unknown, see [[TASKS]].

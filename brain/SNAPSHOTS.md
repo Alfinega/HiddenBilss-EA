@@ -1,0 +1,4 @@
+# Snapshots
+
+- **S-HB-000** commit 76bca80 on `alffy`: empty repo with a README.
+- **S-HB-001** 2026-12-23, first commit on `hidden-bliss-site`: full first build, C-HB-001.

@@ -1,0 +1,11 @@
+# Verification, 2026-12-23
+
+- **V-HB-001 VERIFIED.** Links, pictures, titles, descriptions, headings, duplicate IDs, structured data and FAQ text match: 47 pages, 2,103 links, 0 problems.
+- **V-HB-002 VERIFIED.** axe-core WCAG 2.2 A and AA rules at 360 px on all pages, and at 1360 px on home and places: 0 violations. Automated rules only.
+- **V-HB-003 VERIFIED.** No sideways overflow at 360 and 1360 px, no JavaScript errors.
+- **V-HB-004 VERIFIED.** Need picker, filters, phone menu, trip pre-selection, and picker links with JavaScript off.
+- **V-HB-005 VERIFIED.** Form on local PHP: saves, rejects bad email, missing fields, other websites and GET, stops after 5 in 15 minutes, saved file not reachable from the web.
+- **V-HB-006 NOT VERIFIED.** Email sending. No address or mail server was available.
+- **V-HB-007 VERIFIED.** Build with a test domain gives index tags, canonicals, 46-page sitemap, WhatsApp links.
+- **V-HB-008 BLOCKED.** Google Rich Results and PageSpeed need a public address.
+- **V-HB-009 BLOCKED.** Photos from Wikimedia Commons. The workspace network does not allow the site.
