@@ -14,3 +14,5 @@
 - **D-HB-012.** The client's logo files are named after the background they are for. "WHITE" goes on white, "BLACK" on dark.
 
 - **D-HB-013, 2026-12-23.** Host on Vercel, chosen by Mullo. Pages stay hidden from search engines until an email or phone is set (D-HB-009 still applies). Change `url` when the client's own domain is ready.
+
+- **D-HB-014, 2026-12-23.** Replaces the orange in D-HB-003. Both greens come from the logo: #4A9478 (hero, calls to action, map) and #0B3D2E (headings, buttons). Black #000 for the map band, footer and hero text. White for the page, with a very pale green tint (#EDF5F1) behind some panels.

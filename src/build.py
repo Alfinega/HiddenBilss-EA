@@ -79,7 +79,7 @@ def page(path, title, desc, body, pic, crumb=None, ld=(), typ="WebPage", robots=
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="{e(IMG[pic]['alt'])}">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0b3d2e">
+<meta name="theme-color" content="#000000">
 <link rel="icon" href="/icon-192.png" type="image/png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin>{preload}
 <link rel="stylesheet" href="/css/site.css">
@@ -299,7 +299,7 @@ def files():
       sec("Places", [f"- [{p['name']}]({BASE}/places/{p['slug']}/): {p['known']}. {p['size']}. Entry for adults living outside Uganda: {p['fee']}." for p in C.ALL_PARKS]) +
       sec("Things to do", [f"- [{x['title']}]({BASE}/things-to-do/{x['slug']}/)" for x in C.EXPERIENCES]) + sec("Guides", [f"- [{g['title']}]({BASE}/guides/{g['slug']}/): {g['desc']}" for g in C.GUIDES]) +
       sec("Sites and features", [f"- {a[1]} ({a[2]}): {a[4]}" for _, l in C.SITES for a in l] + [f"- {n} ({g}): {t}" for g, l in C.DIRECTORY for n, k, t in l]))
-    w("site.webmanifest", json.dumps({"name": NAME, "short_name": NAME, "start_url": "/", "display": "browser", "background_color": "#ffffff", "theme_color": "#0b3d2e", "icons": [{"src": f"/icon-{s}.png", "sizes": f"{s}x{s}", "type": "image/png"} for s in (192, 512)]}, indent=1))
+    w("site.webmanifest", json.dumps({"name": NAME, "short_name": NAME, "start_url": "/", "display": "browser", "background_color": "#ffffff", "theme_color": "#000000", "icons": [{"src": f"/icon-{s}.png", "sizes": f"{s}x{s}", "type": "image/png"} for s in (192, 512)]}, indent=1))
     w("enquiry-config.php", "<?php\n// Written by src/build.py from src/site.json\nreturn " + ("['to' => '%s'];\n" % CFG["email"].replace("\\", "").replace("'", "")))
 
 for d in ("safaris", "places", "things-to-do", "guides", "about", "questions", "gallery", "plan", "privacy"): shutil.rmtree(f"{OUT}/{d}", ignore_errors=True)

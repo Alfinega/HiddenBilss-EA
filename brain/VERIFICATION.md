@@ -13,3 +13,6 @@
 ## 2026-12-23, after launch (C-HB-002)
 - **V-HB-010 VERIFIED.** Production deployment dpl_63664HxwTCCKsxLvT1etHAUbZjqv READY; home page opened in a browser at https://hidden-bliss.vercel.app.
 - **V-HB-011 FAILED, then fixed.** First push of C-HB-002 was rejected because the local `alffy` was stale. Nothing was lost. Pushed again from `hidden-bliss-site`.
+
+## 2026-12-23, recolour (C-HB-003)
+- **V-HB-012 VERIFIED.** Link and data check: 0 problems. axe-core including colour contrast: 0 violations. No overflow, no script errors. Checked by eye at 1360 and 390 px on home, and at 1360 px on a trip page and a place page.
