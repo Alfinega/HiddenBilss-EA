@@ -14,3 +14,8 @@
 - [ ] T-HB-009 Google Search Console, Bing Webmaster Tools, Google Business Profile
 - [ ] T-HB-010 Rich Results and PageSpeed tests on the live address
 - [ ] T-HB-011 Decide whether the client needs an admin panel
+
+## Added 2026-12-23
+- [x] T-HB-006 Hosting chosen: Vercel
+- [ ] T-HB-012 Make the enquiry form deliver on Vercel (function plus an email service), once the client's email is known
+- [ ] T-HB-013 Connect the client's domain and update `url`

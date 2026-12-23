@@ -10,3 +10,6 @@ Built by Alffy (Alfinega). Repo: Alfinega/HiddenBilss-EA, default branch `alffy`
 
 ## State, 2026-12-23
 47 pages built on branch `hidden-bliss-site`. Not live. Contact details, domain and licence are unknown, see [[TASKS]].
+
+## Amendment, 2026-12-23
+Live at https://hidden-bliss.vercel.app from branch `alffy`. Hidden from search engines until contact details are set.

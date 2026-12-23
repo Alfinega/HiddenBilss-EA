@@ -12,3 +12,5 @@ User-agent: Applebot-Extended
 User-agent: Bingbot
 Allow: /
 Disallow: /enquiry.php
+
+Sitemap: https://hidden-bliss.vercel.app/sitemap.xml

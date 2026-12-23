@@ -8,3 +8,5 @@
 - **R-HB-006, medium.** Entry, health and safety advice changes. Recheck before launch and every quarter.
 - **R-HB-007, low.** Some lodge photos show identifiable lodges. The site does not name them or claim a partnership.
 - **R-HB-008, low.** The repo name is spelled "HiddenBilss".
+
+- **R-HB-009, high, 2026-12-23.** The site is public but enquiries cannot reach anyone: no PHP on Vercel (R-HB-004) and no contact details to fall back on. The form says so honestly and offers "Copy my message". Fix with T-HB-001, then T-HB-012. R-HB-001 (photo permission) now also applies to a public site.

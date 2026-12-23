@@ -12,3 +12,5 @@
 - **D-HB-010.** Kibale, Kidepo and five others were added back after the third instruction, without photos.
 - **D-HB-011.** The template's admin panel was not carried over. It edits the old page templates.
 - **D-HB-012.** The client's logo files are named after the background they are for. "WHITE" goes on white, "BLACK" on dark.
+
+- **D-HB-013, 2026-12-23.** Host on Vercel, chosen by Mullo. Pages stay hidden from search engines until an email or phone is set (D-HB-009 still applies). Change `url` when the client's own domain is ready.
