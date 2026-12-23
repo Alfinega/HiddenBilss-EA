@@ -19,3 +19,4 @@
 - [x] T-HB-006 Hosting chosen: Vercel
 - [ ] T-HB-012 Make the enquiry form deliver on Vercel (function plus an email service), once the client's email is known
 - [ ] T-HB-013 Connect the client's domain and update `url`
+- [ ] T-HB-014 After upload to the client's cPanel: check PHP is 8.1 or newer, send a test enquiry, then remake the zip with the client's domain and contacts

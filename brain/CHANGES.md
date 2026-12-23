@@ -34,3 +34,9 @@ Mullo asked for HTML, CSS and JS, with PHP where necessary. The live pages alrea
 - `public/`: same pages, only neater line breaks. CSS, JS and `enquiry.php` untouched.
 - Decision D-HB-015. Risk R-HB-010. Checks V-HB-014 to V-HB-017.
 - Correction to C-HB-005: 15 page templates and 13 parts, not 14 and 12. Pushed as commit 7909cc3.
+
+## C-HB-006, 2026-12-23, zip for the client's cPanel
+- `public/enquiry.php` now writes a `.htaccess` into the `private/` folder that blocks visitors, in case the site sits inside another site's public folder.
+- `hidden-bliss-cpanel.zip` made from the contents of `public/` and given to Mullo. Not stored in the repo.
+- The zip still carries the hiddenblissea.dev.alfinega.com address, no contact details, and the search block. Remake it once T-HB-001 is answered.
+- Check V-HB-018. Open: T-HB-014.

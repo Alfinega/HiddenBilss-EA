@@ -25,3 +25,6 @@
 - **V-HB-015 VERIFIED.** Position and size of every element compared at 1360 and 390 px on 46 pages (gallery not compared): no change except half-pixel rounding of the footer logo on two pages.
 - **V-HB-016 VERIFIED.** Links and data 0 problems, axe-core 0 violations, no overflow, no script errors, picker, filters, menu and form on local PHP all work.
 - **V-HB-017 VERIFIED.** `tools/images.php` exported a test photo in three sizes and the build recreated a missing share picture, in a throwaway copy.
+
+## 2026-12-23, cPanel zip (C-HB-006)
+- **V-HB-018 VERIFIED.** Zip unpacked on Apache with PHP: pages, 404 page, no folder listing, caching, form saving, and saved enquiries refused (403) when the folder is inside the public one. Email sending NOT VERIFIED, no address set. Not tested on the client's own cPanel.

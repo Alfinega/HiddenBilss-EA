@@ -26,6 +26,8 @@ if ($d['name'] === '' || $d['message'] === '') done(422, false, 'Please add your
 if (!filter_var($d['email'], FILTER_VALIDATE_EMAIL)) done(422, false, 'That email address does not look right. Please check it.');
 $dir = dirname(__DIR__) . '/private';
 if (!is_dir($dir) && !@mkdir($dir, 0700, true)) { error_log('enquiry: cannot create ' . $dir); done(500, false); }
+// Keep the folder closed to visitors, even if the host placed it inside the public folder
+if (!is_file("$dir/.htaccess") && @file_put_contents("$dir/.htaccess", "<IfModule mod_authz_core.c>\nRequire all denied\n</IfModule>\n<IfModule !mod_authz_core.c>\nDeny from all\n</IfModule>\n") === false) { error_log('enquiry: cannot protect the private folder'); done(500, false); }
 $ip = substr(hash('sha256', ($_SERVER['REMOTE_ADDR'] ?? '') . date('Y-m-d')), 0, 16);
 $fh = @fopen("$dir/limits.json", 'c+');
 if (!$fh || !flock($fh, LOCK_EX)) { error_log('enquiry: private folder not writable'); done(500, false); }
