@@ -10,3 +10,5 @@
 - **R-HB-008, low.** The repo name is spelled "HiddenBilss".
 
 - **R-HB-009, high, 2026-12-23.** The site is public but enquiries cannot reach anyone: no PHP on Vercel (R-HB-004) and no contact details to fall back on. The form says so honestly and offers "Copy my message". Fix with T-HB-001, then T-HB-012. R-HB-001 (photo permission) now also applies to a public site.
+
+- **R-HB-010, low, 2026-12-23.** Editing HTML in `public/` by hand is lost at the next build. The README says so.

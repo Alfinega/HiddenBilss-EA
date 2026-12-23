@@ -16,3 +16,5 @@
 - **D-HB-013, 2026-12-23.** Host on Vercel, chosen by Mullo. Pages stay hidden from search engines until an email or phone is set (D-HB-009 still applies). Change `url` when the client's own domain is ready.
 
 - **D-HB-014, 2026-12-23.** Replaces the orange in D-HB-003. Both greens come from the logo: #4A9478 (hero, calls to action, map) and #0B3D2E (headings, buttons). Black #000 for the map band, footer and hero text. White for the page, with a very pale green tint (#EDF5F1) behind some panels.
+
+- **D-HB-015, 2026-12-23.** Replaces the Python part of D-HB-002. PHP templates are turned into plain HTML before publishing, instead of running PHP on every visit. Vercel does not run PHP, and plain HTML is faster and safer. The form is the one part that needs PHP on the server.

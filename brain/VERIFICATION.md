@@ -19,3 +19,9 @@
 
 ## 2026-12-23, domain (C-HB-004)
 - **V-HB-013 VERIFIED.** Vercel reads the A record and reports the domain configured. https://hiddenblissea.dev.alfinega.com/about/ opened over HTTPS in a browser with the green, black and white theme.
+
+## 2026-12-23, PHP build (C-HB-005)
+- **V-HB-014 VERIFIED.** All 47 pages from `php src/build.php` compared with the live Python build: same elements, attributes, text and structured data. sitemap, robots, llms.txt and manifest also match.
+- **V-HB-015 VERIFIED.** Position and size of every element compared at 1360 and 390 px on 46 pages (gallery not compared): no change except half-pixel rounding of the footer logo on two pages.
+- **V-HB-016 VERIFIED.** Links and data 0 problems, axe-core 0 violations, no overflow, no script errors, picker, filters, menu and form on local PHP all work.
+- **V-HB-017 VERIFIED.** `tools/images.php` exported a test photo in three sizes and the build recreated a missing share picture, in a throwaway copy.

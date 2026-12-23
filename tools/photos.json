@@ -1,0 +1,572 @@
+{
+    "mountain-gorilla-eating-leaves": {
+        "file": "Z62_5789.jpg",
+        "alt": "Mountain gorilla looking through green leaves while eating",
+        "place": "Bwindi"
+    },
+    "baby-mountain-gorilla-climbing": {
+        "file": "Z62_6031-2.jpg",
+        "alt": "Baby mountain gorilla gripping two thin branches and looking at the camera",
+        "place": "Bwindi"
+    },
+    "gorilla-face-close-up": {
+        "file": "Z62_9964.jpg",
+        "alt": "Close view of a mountain gorilla's face and amber eyes",
+        "place": "Bwindi"
+    },
+    "silverback-gorilla-in-forest": {
+        "file": "Z62_9814.jpg",
+        "alt": "Silverback mountain gorilla standing in thick forest undergrowth",
+        "place": "Bwindi"
+    },
+    "young-gorilla-in-mossy-tree": {
+        "file": "Z62_9910.jpg",
+        "alt": "Young mountain gorilla sitting on a mossy branch",
+        "place": "Bwindi"
+    },
+    "gorilla-in-bamboo": {
+        "file": "Z62_2546.jpg",
+        "alt": "Mountain gorilla sitting upright among bamboo",
+        "place": "Mgahinga"
+    },
+    "silverback-walking-in-bamboo": {
+        "file": "Z62_2383.jpg",
+        "alt": "Silverback gorilla walking on all fours past bamboo",
+        "place": "Mgahinga"
+    },
+    "gorilla-mother-and-infant": {
+        "file": "Z62_2842.jpg",
+        "alt": "Mountain gorilla mother resting beside her infant",
+        "place": "Mgahinga"
+    },
+    "baby-gorilla-hanging-from-branch": {
+        "file": "Z62_6263-2.jpg",
+        "alt": "Baby mountain gorilla hanging from a branch with a leaf in its mouth",
+        "place": "Bwindi"
+    },
+    "chimpanzee-portrait": {
+        "file": "Z62_9552.jpg",
+        "alt": "Adult chimpanzee facing the camera with forest behind",
+        "place": "Queen Elizabeth"
+    },
+    "chimpanzee-side-profile": {
+        "file": "Z62_9525.jpg",
+        "alt": "Adult chimpanzee looking to one side in dappled light",
+        "place": "Queen Elizabeth"
+    },
+    "chimpanzee-calling": {
+        "file": "Z62_9716.jpg",
+        "alt": "Chimpanzee calling out with its mouth wide open",
+        "place": "Queen Elizabeth"
+    },
+    "golden-monkey-face": {
+        "file": "Z62_4083-3.jpg",
+        "alt": "Golden monkey with orange eyes facing the camera",
+        "place": "Mgahinga"
+    },
+    "golden-monkey-in-bamboo": {
+        "file": "Z62_3849.jpg",
+        "alt": "Golden monkey with an orange back sitting in bamboo",
+        "place": "Mgahinga"
+    },
+    "golden-monkey-on-branch": {
+        "file": "Z62_3900.jpg",
+        "alt": "Golden monkey walking along a branch",
+        "place": "Mgahinga"
+    },
+    "misty-forest-hills": {
+        "file": "DJI_0158.jpg",
+        "alt": "Aerial view of forested hills with mist rising from the canopy",
+        "place": "Bwindi"
+    },
+    "forest-footbridge": {
+        "file": "_DSC0281.jpg",
+        "alt": "Wooden footbridge through tree ferns and hanging moss",
+        "place": "Bwindi"
+    },
+    "rainforest-stream": {
+        "file": "_DSC0276.jpg",
+        "alt": "Stream running through dense rainforest",
+        "place": "Bwindi"
+    },
+    "forest-waterfall": {
+        "file": "_DSC0306.jpg",
+        "alt": "Narrow waterfall dropping between ferns in the forest",
+        "place": "Bwindi"
+    },
+    "murchison-falls-nile-aerial": {
+        "file": "DJI_20260628170515_0197_D.jpg",
+        "alt": "Aerial view of the Nile below Murchison Falls",
+        "place": "Murchison Falls"
+    },
+    "murchison-falls-gorge": {
+        "file": "DJI_20260628170143_0186_D.jpg",
+        "alt": "White water forcing through the rock gap at Murchison Falls",
+        "place": "Murchison Falls"
+    },
+    "murchison-and-uhuru-falls": {
+        "file": "DJI_20260628170506_0195_D.jpg",
+        "alt": "Two falls side by side on the Nile at Murchison Falls",
+        "place": "Murchison Falls"
+    },
+    "nile-through-murchison-forest": {
+        "file": "DJI_20260628165857_0180_D.jpg",
+        "alt": "The Nile cutting through green forest with spray rising above the falls",
+        "place": "Murchison Falls"
+    },
+    "giraffe-and-kob-by-the-nile": {
+        "file": "Z62_1873.jpg",
+        "alt": "Giraffe bending over a Uganda kob with water in the distance",
+        "place": "Murchison Falls"
+    },
+    "two-giraffes-touching": {
+        "file": "Z62_1951.jpg",
+        "alt": "Two giraffes touching heads on open savanna",
+        "place": "Murchison Falls"
+    },
+    "giraffe-and-acacia": {
+        "file": "Z62_1810.jpg",
+        "alt": "Giraffe standing beside an acacia tree",
+        "place": "Murchison Falls"
+    },
+    "hippo-splashing": {
+        "file": "Z62_2750.jpg",
+        "alt": "Hippo rearing out of the water in a splash",
+        "place": "Murchison Falls"
+    },
+    "nile-crocodile-on-bank": {
+        "file": "Z62_2880.jpg",
+        "alt": "Nile crocodile sliding from a sandy bank into the river",
+        "place": "Murchison Falls"
+    },
+    "elephant-family-drinking": {
+        "file": "Z62_3025.jpg",
+        "alt": "Elephant family drinking at a river edge",
+        "place": "Murchison Falls"
+    },
+    "lioness-resting-in-tree": {
+        "file": "Z62_9171.jpg",
+        "alt": "Lioness resting in the fork of a tree",
+        "place": "Queen Elizabeth"
+    },
+    "lion-yawning-in-tree": {
+        "file": "Z62_9159.jpg",
+        "alt": "Young lion yawning on a branch",
+        "place": "Queen Elizabeth"
+    },
+    "elephants-kazinga-channel": {
+        "file": "Z62_8515.jpg",
+        "alt": "Elephants and buffalo lined up along the water",
+        "place": "Queen Elizabeth"
+    },
+    "elephants-greeting-in-water": {
+        "file": "Z62_8666.jpg",
+        "alt": "Two elephants touching trunks at the water's edge",
+        "place": "Queen Elizabeth"
+    },
+    "elephant-swimming": {
+        "file": "Z62_8860.jpg",
+        "alt": "Elephant swimming with its trunk raised",
+        "place": "Queen Elizabeth"
+    },
+    "crater-lake-aerial": {
+        "file": "DJI_20260626141530_0064_D.jpg",
+        "alt": "Aerial view of a round crater lake ringed by green slopes",
+        "place": "Queen Elizabeth"
+    },
+    "katwe-salt-pans": {
+        "file": "DJI_20260625185051_0189_D.jpg",
+        "alt": "Salt pans in white, blue and purple squares seen from above",
+        "place": "Queen Elizabeth"
+    },
+    "kikorongo-equator-monument": {
+        "file": "_DSC0396.jpg",
+        "alt": "The Uganda Equator monument at Kikorongo",
+        "place": "Queen Elizabeth"
+    },
+    "cape-buffalo": {
+        "file": "Z62_8003.jpg",
+        "alt": "Buffalo standing in dry grass and facing the camera",
+        "place": "Queen Elizabeth"
+    },
+    "uganda-kob-portrait": {
+        "file": "Z62_8087.jpg",
+        "alt": "Male Uganda kob with ridged horns",
+        "place": "Queen Elizabeth"
+    },
+    "lioness-walking": {
+        "file": "Z62_1458.jpg",
+        "alt": "Lioness walking through dry grass",
+        "place": "Queen Elizabeth"
+    },
+    "leopard-sitting": {
+        "file": "Z62_7840.jpg",
+        "alt": "Leopard sitting in dry grass",
+        "place": "Queen Elizabeth"
+    },
+    "spotted-hyena": {
+        "file": "Z62_0118.jpg",
+        "alt": "Spotted hyena looking back over dry grass",
+        "place": "Queen Elizabeth"
+    },
+    "zebras-facing-camera": {
+        "file": "Z62_5780.jpg",
+        "alt": "Four zebras standing together and facing the camera",
+        "place": "Lake Mburo"
+    },
+    "zebras-in-golden-grass": {
+        "file": "Z62_5693.jpg",
+        "alt": "Zebras in long golden grass under a tree",
+        "place": "Lake Mburo"
+    },
+    "eland-under-trees": {
+        "file": "Z62_6752.jpg",
+        "alt": "Eland walking under trees",
+        "place": "Lake Mburo"
+    },
+    "horse-riding-safari": {
+        "file": "Z62_6613.jpg",
+        "alt": "Three riders on horseback crossing open grassland",
+        "place": "Lake Mburo"
+    },
+    "infinity-pool-over-savanna": {
+        "file": "Z62_6876.jpg",
+        "alt": "Lodge pool looking out over wooded savanna",
+        "place": "Lake Mburo"
+    },
+    "savanna-from-above": {
+        "file": "DJI_20260701090025_0150_D.jpg",
+        "alt": "Scattered trees across a wide green savanna, seen from above",
+        "place": "Pian Upe"
+    },
+    "giraffe-herd-with-calf": {
+        "file": "_DSC0484.jpg",
+        "alt": "Giraffe herd with a calf resting in the grass",
+        "place": "Murchison Falls"
+    },
+    "giraffes-under-acacias": {
+        "file": "_DSC0525.jpg",
+        "alt": "Giraffes walking between acacia trees on open plains",
+        "place": "Pian Upe"
+    },
+    "karamojong-homestead-huts": {
+        "file": "_DSC0551.jpg",
+        "alt": "Tall thatched stick-walled huts in a homestead",
+        "place": "Pian Upe"
+    },
+    "karamojong-homestead": {
+        "file": "_DSC0568.jpg",
+        "alt": "A row of thatched huts in a homestead with a swept earth yard",
+        "place": "Pian Upe"
+    },
+    "grinding-sorghum": {
+        "file": "_DSC0587.jpg",
+        "alt": "Red grain in a wooden bowl beside a grinding stone",
+        "place": "Pian Upe"
+    },
+    "ostriches-in-grassland": {
+        "file": "DJI_20260701120144_0009_D.jpg",
+        "alt": "Small flock of ostriches in long grass",
+        "place": "Pian Upe"
+    },
+    "hot-spring-geyser": {
+        "file": "Z62_8115.jpg",
+        "alt": "Boiling water and steam shooting from a hot spring",
+        "place": "Semuliki"
+    },
+    "sempaya-hot-springs-boardwalk": {
+        "file": "Z62_8487.jpg",
+        "alt": "Orange mineral flats and a boardwalk at a hot spring",
+        "place": "Semuliki"
+    },
+    "sempaya-hot-springs-aerial": {
+        "file": "DJI_0914.jpg",
+        "alt": "Hot springs, mineral streams and boardwalks seen from directly above",
+        "place": "Semuliki"
+    },
+    "sunset-over-water": {
+        "file": "Z62_7162.jpg",
+        "alt": "Red sunset reflected in still water",
+        "place": "Queen Elizabeth"
+    },
+    "sunset-boat-on-lake": {
+        "file": "DJI_0803.jpg",
+        "alt": "Small boat crossing a lake at golden sunset",
+        "place": "Lake Mburo"
+    },
+    "sunset-behind-hills": {
+        "file": "Z62_3672.jpg",
+        "alt": "Sun setting behind dark hills under an orange sky",
+        "place": "Pian Upe"
+    },
+    "acacias-at-dusk": {
+        "file": "_DSC0274.jpg",
+        "alt": "Acacia trees in silhouette at dusk",
+        "place": "Lake Mburo"
+    },
+    "virunga-volcanoes": {
+        "file": "DJI_0990.jpg",
+        "alt": "Two cone-shaped volcanoes under heavy cloud",
+        "place": "Mgahinga"
+    },
+    "volcano-in-cloud": {
+        "file": "Z62_2259.jpg",
+        "alt": "Forested volcano with cloud rolling off its summit",
+        "place": "Mgahinga"
+    },
+    "bamboo-boardwalk-trail": {
+        "file": "DJI_0971.jpg",
+        "alt": "Boardwalk leading into bamboo below a volcano",
+        "place": "Mgahinga"
+    },
+    "batwa-guides-making-fire": {
+        "file": "Z62_4641.jpg",
+        "alt": "Three Batwa guides laughing around a fire they have just lit",
+        "place": "Mgahinga"
+    },
+    "batwa-dance-ngarama-cave": {
+        "file": "Z62_4690.jpg",
+        "alt": "Batwa guides dancing under the stone arch at Ngarama Batwa Cave",
+        "place": "Mgahinga"
+    },
+    "batwa-trail-walk": {
+        "file": "Z62_4510-2.jpg",
+        "alt": "Batwa guides leading a walk toward forested hills",
+        "place": "Mgahinga"
+    },
+    "batwa-community-fire": {
+        "file": "Z62_8189-2.jpg",
+        "alt": "Batwa community members starting a fire beside a grass shelter",
+        "place": "Bwindi"
+    },
+    "shoebill-calling": {
+        "file": "Z62_9783.jpg",
+        "alt": "Shoebill with its bill open in a green swamp",
+        "place": "Toro-Semliki"
+    },
+    "shoebill-head": {
+        "file": "Z62_0124.jpg",
+        "alt": "Close side view of a shoebill's head and heavy bill",
+        "place": "Toro-Semliki"
+    },
+    "grey-crowned-crane": {
+        "file": "Z62_9144-2.jpg",
+        "alt": "Grey crowned crane with its golden crest raised",
+        "place": "Bwindi"
+    },
+    "crane-spreading-wings": {
+        "file": "Z62_9123.jpg",
+        "alt": "Grey crowned crane opening one wing",
+        "place": "Bwindi"
+    },
+    "red-chested-sunbird": {
+        "file": "Z62_8680-2.jpg",
+        "alt": "Sunbird with a green head and bright red breast on a branch",
+        "place": "Bwindi"
+    },
+    "sunbird-on-stem": {
+        "file": "Z62_9487.jpg",
+        "alt": "Green and orange sunbird on a slim stem",
+        "place": "Bwindi"
+    },
+    "bee-eater-on-twig": {
+        "file": "Z62_9539.jpg",
+        "alt": "Small green bee-eater on a bare twig",
+        "place": "Bwindi"
+    },
+    "safari-tent-suite": {
+        "file": "Z62_1221.jpg",
+        "alt": "Open safari tent under a thatched roof with cushions and a bed",
+        "place": "Toro-Semliki"
+    },
+    "table-for-two-at-sunset": {
+        "file": "Z62_9930.jpg",
+        "alt": "Table for two by the water at sunset",
+        "place": "Queen Elizabeth"
+    },
+    "sunset-lounger": {
+        "file": "Z62_9923.jpg",
+        "alt": "Lounger and a glass of wine facing the sunset",
+        "place": "Queen Elizabeth"
+    },
+    "lodge-deck-over-forest": {
+        "file": "Z62_1237.jpg",
+        "alt": "Lodge deck with chairs facing the treetops",
+        "place": "Toro-Semliki"
+    },
+    "outdoor-bath": {
+        "file": "Z62_1197-2.jpg",
+        "alt": "Freestanding bath on a wooden deck above the bush",
+        "place": "Toro-Semliki"
+    },
+    "honeymoon-bed": {
+        "file": "Z62_7127.jpg",
+        "alt": "Four-poster bed with petals laid out for a couple",
+        "place": "Lake Mburo"
+    },
+    "bush-campfire": {
+        "file": "Z62_0016.jpg",
+        "alt": "Campfire and lanterns inside a stick fence at nightfall",
+        "place": "Queen Elizabeth"
+    },
+    "woman-weaving-basket": {
+        "file": "Z62_0369.jpg",
+        "alt": "Woman holding a brightly patterned woven bowl",
+        "place": "Bwindi"
+    },
+    "ranger-guide-in-forest": {
+        "file": "Z62_9613.jpg",
+        "alt": "Ranger guide with a walking stick and binoculars in the forest",
+        "place": "Bwindi"
+    },
+    "ranger-at-waterfall": {
+        "file": "DSC_0815.jpg",
+        "alt": "Ranger with arms spread wide in front of a waterfall",
+        "place": "Bwindi"
+    },
+    "ranger-on-forest-walk": {
+        "file": "Z62_9594.jpg",
+        "alt": "Ranger seen from behind on a forest walk",
+        "place": "Bwindi"
+    },
+    "semuliki-boardwalk": {
+        "file": "DJI_20250703123145_0049_D.jpg",
+        "alt": "Boardwalk crossing a green marsh between palms and euphorbia",
+        "place": "Semuliki"
+    },
+    "sempaya-male-spring": {
+        "file": "DJI_20250703124225_0058_D.jpg",
+        "alt": "Deep blue steaming pool of the male hot spring at Sempaya, seen from above",
+        "place": "Semuliki"
+    },
+    "sempaya-male-spring-wide": {
+        "file": "DJI_20250703125202_0070_D.jpg",
+        "alt": "Blue hot spring pool with orange mineral streams running from it",
+        "place": "Semuliki"
+    },
+    "toro-semliki-escarpment": {
+        "file": "DJI_20250705071952_0025_D.jpg",
+        "alt": "Acacia savanna below a steep rift valley escarpment",
+        "place": "Toro-Semliki"
+    },
+    "kob-below-escarpment": {
+        "file": "Z62_9130.jpg",
+        "alt": "Uganda kob grazing below blue escarpment hills",
+        "place": "Toro-Semliki"
+    },
+    "lake-mburo-lakes-aerial": {
+        "file": "DJI_20260624154213_0109_D.jpg",
+        "alt": "Several lakes among green wooded hills, seen from the air",
+        "place": "Lake Mburo"
+    },
+    "lake-katwe-aerial": {
+        "file": "DJI_20260625184512_0183_D.jpg",
+        "alt": "Lake Katwe ringed by hundreds of salt pans, seen from the air",
+        "place": "Queen Elizabeth"
+    },
+    "explosion-craters": {
+        "file": "DJI_20260626141913_0080_D.jpg",
+        "alt": "Chain of green volcanic craters with sharp rims",
+        "place": "Queen Elizabeth"
+    },
+    "nile-bridge-aerial": {
+        "file": "DJI_20260629171012_0067_D.jpg",
+        "alt": "Long road bridge crossing the blue Nile",
+        "place": "Murchison Falls"
+    },
+    "gahinga-crater-swamp": {
+        "file": "Z62_5183-2.jpg",
+        "alt": "Open swamp inside a volcanic crater with giant lobelia in front",
+        "place": "Mgahinga"
+    },
+    "mount-gahinga-peak-sign": {
+        "file": "Z62_5215.jpg",
+        "alt": "Ranger beside the sign for Mount Gahinga Peak, 3,474 metres",
+        "place": "Mgahinga"
+    },
+    "ngarama-cave-interior": {
+        "file": "Z62_4751.jpg",
+        "alt": "Inside a wide lava cave with a low rock ceiling",
+        "place": "Mgahinga"
+    },
+    "bwindi-cooking-hut": {
+        "file": "Z62_0364.jpg",
+        "alt": "Visitors walking into an open-sided cooking hut at a community centre",
+        "place": "Bwindi"
+    },
+    "bwindi-sewing-workshop": {
+        "file": "Z62_0479.jpg",
+        "alt": "Women at sewing machines in a thatched craft workshop",
+        "place": "Bwindi"
+    },
+    "batwa-grass-shelter": {
+        "file": "Z62_8161-2.jpg",
+        "alt": "Traditional grass shelter in the forest",
+        "place": "Bwindi"
+    },
+    "lhoests-monkey": {
+        "file": "_DSC0180-4.jpg",
+        "alt": "L'Hoest's monkey with a white bib sitting in a tree",
+        "place": "Mgahinga"
+    },
+    "pian-upe-rock-arch": {
+        "file": "Z62_3719.jpg",
+        "alt": "Natural rock arch with windows onto green bush",
+        "place": "Pian Upe"
+    },
+    "roan-antelope": {
+        "file": "Z62_3740.jpg",
+        "alt": "Roan antelope walking through long grass",
+        "place": "Pian Upe"
+    },
+    "pian-upe-giraffes": {
+        "file": "Z62_3766.jpg",
+        "alt": "Five giraffes standing together in tall yellow grass",
+        "place": "Pian Upe"
+    },
+    "vulture-on-road": {
+        "file": "Z62_3926.jpg",
+        "alt": "Vulture standing on red earth",
+        "place": "Pian Upe"
+    },
+    "leopard-tortoise": {
+        "file": "Z62_3949.jpg",
+        "alt": "Leopard tortoise crossing a dirt road",
+        "place": "Pian Upe"
+    },
+    "topi-pair": {
+        "file": "Z62_0784.jpg",
+        "alt": "Two topi with dark shoulder patches in dry grassland",
+        "place": "Queen Elizabeth"
+    },
+    "waterbuck-males": {
+        "file": "Z62_7606.jpg",
+        "alt": "Male waterbuck in long grass with hills behind",
+        "place": "Queen Elizabeth"
+    },
+    "great-egret": {
+        "file": "Z62_2767.jpg",
+        "alt": "White egret stepping along a bare branch",
+        "place": "Murchison Falls"
+    },
+    "hippo-on-bank": {
+        "file": "Z62_9052.jpg",
+        "alt": "Hippo grazing at the water's edge",
+        "place": "Queen Elizabeth"
+    },
+    "warthog": {
+        "file": "Z62_2111.jpg",
+        "alt": "Warthog kneeling to graze beside the water",
+        "place": "Murchison Falls"
+    },
+    "hadada-ibis": {
+        "file": "Z62_1470-2.jpg",
+        "alt": "Hadada ibis standing on a post",
+        "place": ""
+    },
+    "mburo-giraffes": {
+        "file": "Z62_5893.jpg",
+        "alt": "Two giraffes standing neck to neck",
+        "place": "Lake Mburo"
+    }
+}

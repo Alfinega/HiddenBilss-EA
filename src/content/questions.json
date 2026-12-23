@@ -1,0 +1,57 @@
+[
+  {
+    "group": "Planning",
+    "items": [
+      {
+        "q": "How many days do I need for a Uganda safari?",
+        "a": "Three days is enough for one park. Seven to ten days lets you combine gorillas, a boat safari and savanna wildlife without rushing."
+      },
+      {
+        "q": "How much does a Uganda safari cost?",
+        "a": "It depends on lodges, group size and permits, so each trip is quoted for your dates. The fixed part is public: US$800 for a gorilla permit, US$240 for chimpanzees in Kyambura Gorge, and US$35 to US$45 a day for national park entry for adults living outside Uganda."
+      },
+      {
+        "q": "Can I change one of your itineraries?",
+        "a": "Yes. The plans on this site are starting points. Tell us what to add, drop or slow down."
+      }
+    ]
+  },
+  {
+    "group": "On safari",
+    "items": [
+      {
+        "q": "Is Uganda good for a first safari?",
+        "a": "Yes, especially if you want primates as well as savanna. In one trip you can meet mountain gorillas, watch elephants from a boat and see lions, with fewer vehicles around you than in busier safari countries."
+      },
+      {
+        "q": "Does Uganda have the Big Five?",
+        "a": "Yes, though not all in one place. Lion, leopard, elephant and buffalo live in the large savanna parks. Rhino vanished from the wild in 1983. In 2026 they were released in Ajai Wildlife Reserve and Kidepo Valley, but most people still see them at a sanctuary."
+      },
+      {
+        "q": "What is the food like on safari?",
+        "a": "Lodges serve a mix of Ugandan and international dishes. Tell us about allergies and diets before you travel so remote kitchens can prepare."
+      },
+      {
+        "q": "Will I have phone signal?",
+        "a": "In most towns and many lodges, yes. In Pian Upe and deep in Bwindi, expect gaps."
+      }
+    ]
+  },
+  {
+    "group": "Travelling with us",
+    "items": [
+      {
+        "q": "What does Travel is remedy mean?",
+        "a": "It is our motto. A change of place does people good, so we start by asking what you need from the trip rather than how many parks you want to tick off. It is not medical advice."
+      },
+      {
+        "q": "Do I need travel insurance?",
+        "a": "Yes. Choose cover that includes medical evacuation, and check that it stays valid under your government's current advice for Uganda."
+      },
+      {
+        "q": "How do I start?",
+        "a": "Send the short form on the plan page with rough dates and what you are hoping for. You do not need to have decided anything else."
+      }
+    ]
+  }
+]

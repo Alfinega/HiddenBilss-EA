@@ -1,0 +1,269 @@
+[
+  {
+    "slug": "gorilla-permit-prices",
+    "title": "Uganda gorilla permit prices, 2027 to 2028",
+    "short": "Gorilla and chimp permit prices",
+    "img": "gorilla-mother-and-infant",
+    "desc": "Official 2027 to 2028 permit prices for gorillas, chimpanzees and golden monkeys in Uganda, with low-season months, ages and rebooking fees.",
+    "answer": "A gorilla permit in Uganda costs US$800 for visitors who live outside the country, and US$600 in April, May and November. That is the Uganda Wildlife Authority tariff for January 2027 to June 2028. It includes a ranger guide and that day's park entry.",
+    "table": {
+      "caption": "Permit prices for visitors living outside Uganda",
+      "head": [
+        "Permit",
+        "Standard",
+        "April, May, November",
+        "Minimum age"
+      ],
+      "rows": [
+        [
+          "Gorilla tracking, Bwindi or Mgahinga",
+          "US$800",
+          "US$600",
+          "15"
+        ],
+        [
+          "Gorilla habituation",
+          "US$1,800",
+          "No reduction listed",
+          "15"
+        ],
+        [
+          "Chimpanzee tracking, Kibale",
+          "US$250",
+          "US$200",
+          "12"
+        ],
+        [
+          "Chimpanzee habituation, Kibale, full day",
+          "US$400",
+          "No reduction listed",
+          "12"
+        ],
+        [
+          "Chimpanzee tracking, Kyambura Gorge",
+          "US$240",
+          "No reduction listed",
+          "12"
+        ],
+        [
+          "Golden monkey tracking, Mgahinga",
+          "US$60 plus park entry",
+          "No reduction listed",
+          "Ask us"
+        ]
+      ]
+    },
+    "body": [
+      {
+        "heading": "Who pays what",
+        "text": "Residents and other visitors pay different rates. A gorilla permit is US$700 for foreign residents, US$500 for citizens of other African countries and UGX 300,000 for East African citizens. Bring proof of status, because the park will check."
+      },
+      {
+        "heading": "Booking and changing",
+        "text": "Visitors living outside Uganda can only book gorilla and chimpanzee permits through a licensed tour operator. A late change of date costs 25% of the permit fee. Arriving at the wrong gorilla sector costs 50%."
+      },
+      {
+        "heading": "Is low season worth it?",
+        "text": "You save US$200 a person. In return, expect more rain, slicker trails and greener forest. Gorillas do not move away in the wet, and there are fewer people competing for permits."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Which months are cheapest?",
+        "a": "April, May and November, when a gorilla permit is US$600."
+      },
+      {
+        "q": "Does the permit guarantee I will see gorillas?",
+        "a": "No, but sightings are very likely because trackers follow the groups every day."
+      },
+      {
+        "q": "Is park entry included?",
+        "a": "Yes, for the day of your trek."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Uganda Wildlife Authority conservation tariff, January 2027 to June 2028",
+        "url": "https://ugandawildlife.org/wp-content/uploads/2026/10/UWA-Revised-Conservation-Tariff.pdf"
+      }
+    ]
+  },
+  {
+    "slug": "best-time-to-visit-uganda",
+    "title": "The best time to visit Uganda",
+    "short": "Best time to visit",
+    "img": "acacias-at-dusk",
+    "desc": "Month-by-month guide to visiting Uganda: dry seasons, rainy months, low-season gorilla permits and when to see wildlife.",
+    "answer": "The best months for a Uganda safari are June to August and December to February, when it is driest and trails are firmer. April, May and November are the wettest or quietest months, and gorilla permits drop from US$800 to US$600.",
+    "calendar": true,
+    "body": [
+      {
+        "heading": "June to August",
+        "text": "Dry in the west, with easy driving and animals close to water. These are the busiest gorilla months, so book permits early."
+      },
+      {
+        "heading": "December to February",
+        "text": "The second dry spell, with clear mornings and good light. Christmas and New Year fill up first."
+      },
+      {
+        "heading": "March to May",
+        "text": "The long rains. Mornings are often fine and showers come later in the day. Lodges are quiet, and permits are cheaper in April and May."
+      },
+      {
+        "heading": "September to November",
+        "text": "September is a good in-between month. October and November are wetter, green and calm, with migrant birds arriving."
+      },
+      {
+        "heading": "Karamoja is different",
+        "text": "The north-east, including Pian Upe, has one main rainy season, from about April to September. December to March is the driest time there."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can you trek gorillas in the rainy season?",
+        "a": "Yes. Treks run all year. Bring gaiters, a good jacket and a dry bag for your camera."
+      },
+      {
+        "q": "How hot is Uganda?",
+        "a": "Most places reach 25 to 30°C by day and cool off at night. Bwindi and Mgahinga are high up and can drop to around 10°C."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Uganda Wildlife Authority conservation tariff, January 2027 to June 2028",
+        "url": "https://ugandawildlife.org/wp-content/uploads/2026/10/UWA-Revised-Conservation-Tariff.pdf"
+      }
+    ]
+  },
+  {
+    "slug": "uganda-visa-and-entry",
+    "title": "Uganda visa, health and safety: what to check",
+    "short": "Visa, health and safety",
+    "img": "kikorongo-equator-monument",
+    "desc": "Uganda e-visa costs, the October 2026 change to yellow fever rules, and where to check current safety advice before you book.",
+    "answer": "Most visitors need an e-visa approved before they travel. A single-entry tourist visa is US$50. Rules on yellow fever changed in October 2026, and government safety advice varies, so check both before you book.",
+    "body": [
+      {
+        "heading": "Visa",
+        "text": "Apply on the government's own e-visa site and allow at least two weeks. Your passport should have six months left."
+      },
+      {
+        "heading": "Yellow fever",
+        "text": "In October 2026, Uganda's immigration authority said travellers no longer need a yellow fever certificate to enter. Some official foreign travel pages still say you do, and other countries may ask for one when you arrive from Uganda. Vaccination may still be advised for your health. Ask a travel clinic."
+      },
+      {
+        "heading": "Malaria",
+        "text": "Malaria is present across most of Uganda. Speak to a doctor or travel clinic about prevention at least six weeks before you leave."
+      },
+      {
+        "heading": "Safety advice",
+        "text": "Governments do not agree on Uganda. In late 2026 the United States had its highest warning level in place, Do Not Travel, while Australia advised a high degree of caution. Border areas in the west and north, and parts of Karamoja, have specific warnings, and several parks are close to them. Read your own government's page first, because its advice can also affect your insurance."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can I get a visa on arrival in Uganda?",
+        "a": "Plan as if you cannot. Current guidance is to apply online and travel with the approval letter."
+      },
+      {
+        "q": "Do children need a visa?",
+        "a": "Yes, each traveller needs their own, including babies."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Uganda Directorate of Citizenship and Immigration Control",
+        "url": "https://www.immigration.go.ug/services/tourist-visa"
+      },
+      {
+        "name": "Embassy of Uganda in Washington, on the official e-visa",
+        "url": "https://washington.mofa.go.ug/node/18"
+      },
+      {
+        "name": "Kenyans.co.ke report on the yellow fever change, 2 October 2026",
+        "url": "https://www.kenyans.co.ke/news/127535-uganda-drops-yellow-fever-card-requirement-travellers"
+      },
+      {
+        "name": "UK travel advice for Uganda",
+        "url": "https://www.gov.uk/foreign-travel-advice/uganda"
+      },
+      {
+        "name": "US travel advisory for Uganda",
+        "url": "https://travel.state.gov/en/international-travel/travel-advisories/uganda.html"
+      },
+      {
+        "name": "Australian travel advice for Uganda",
+        "url": "https://www.smartraveller.gov.au/destinations/africa/uganda"
+      }
+    ]
+  },
+  {
+    "slug": "gorilla-trekking-packing-list",
+    "title": "What to pack for gorilla trekking",
+    "short": "Gorilla trek packing list",
+    "img": "forest-footbridge",
+    "desc": "A short, practical packing list for gorilla trekking in Uganda: boots, gaiters, gloves, rain gear, camera settings and what to leave behind.",
+    "answer": "For a gorilla trek, pack waterproof boots with grip, long trousers and sleeves, gaiters or long socks, a rain jacket, light gloves, two litres of water and your passport. Wear layers in dull colours. You do not need camouflage, and it is best left at home because civilians are not allowed to wear it in Uganda.",
+    "lists": [
+      {
+        "heading": "Wear",
+        "items": [
+          "Hiking boots you have already broken in",
+          "Long trousers and a long-sleeved top",
+          "Gaiters, or long socks pulled over your trousers",
+          "A light fleece for the cold start"
+        ]
+      },
+      {
+        "heading": "Carry",
+        "items": [
+          "Passport, for check-in",
+          "Rain jacket and a dry bag",
+          "Gardening gloves for nettles and vines",
+          "Two litres of water and a packed lunch",
+          "A face mask",
+          "Small notes for a porter and tips"
+        ]
+      },
+      {
+        "heading": "Camera",
+        "items": [
+          "A lens around 70 to 200 mm",
+          "ISO set high, because the forest is dark",
+          "Flash turned off, and taped over if you do not trust it",
+          "A cloth, as lenses fog up"
+        ]
+      },
+      {
+        "heading": "Leave behind",
+        "items": [
+          "Drones, unless you hold written permission",
+          "Strong perfume",
+          "Single-use plastic bags"
+        ]
+      }
+    ],
+    "body": [
+      {
+        "heading": "Hire a porter",
+        "text": "A porter carries your bag and gives you a hand on the steep parts. It is one of the most direct ways your visit helps a household next to the park."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Do I need a walking stick?",
+        "a": "Most trailheads lend a wooden one. If you like poles, bring them with rubber tips."
+      },
+      {
+        "q": "Can I trek in trainers?",
+        "a": "You can, but you will slip. Boots with ankle support make a real difference."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Uganda Wildlife Authority conservation tariff, January 2027 to June 2028",
+        "url": "https://ugandawildlife.org/wp-content/uploads/2026/10/UWA-Revised-Conservation-Tariff.pdf"
+      }
+    ]
+  }
+]

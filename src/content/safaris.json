@@ -1,0 +1,607 @@
+[
+  {
+    "slug": "bwindi-gorilla-trek-3-days",
+    "title": "3-day gorilla trek in Bwindi",
+    "days": 3,
+    "need": "Awe",
+    "parks": [
+      "bwindi-impenetrable"
+    ],
+    "img": "mountain-gorilla-eating-leaves",
+    "route": "Entebbe or Kampala, Bwindi and back",
+    "line": "The shortest sensible way to meet mountain gorillas.",
+    "answer": "This three-day trip takes you from Entebbe or Kampala to Bwindi, gives you one gorilla trek, and brings you back. Two of the three days are mostly driving. If you can add a fourth day or fly one way, do.",
+    "best": "Travellers short on time, or adding gorillas to a work trip",
+    "gallery": [
+      "forest-footbridge",
+      "baby-gorilla-hanging-from-branch"
+    ],
+    "plan": [
+      {
+        "title": "South-west to the forest",
+        "text": "Leave early. Stop at the equator, then for lunch around Mbarara. The road climbs through the terraced hills of Kigezi and reaches your lodge by evening.",
+        "night": "Near your trekking sector, Bwindi"
+      },
+      {
+        "title": "Gorilla trek",
+        "text": "Rangers brief you at the park office in the morning and lead your group of up to eight into the forest. Finding the gorillas can take under an hour or most of the day. Once you do, you have an hour with them.",
+        "night": "Bwindi"
+      },
+      {
+        "title": "The road back",
+        "text": "Breakfast with the mist still on the hills, then the drive back with a lunch stop. Book any flight home for late evening or the next day.",
+        "night": ""
+      }
+    ],
+    "permits": [
+      {
+        "item": "Gorilla tracking permit, includes park entry that day",
+        "price": "US$800, or US$600 in April, May and November"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can we fly instead of driving?",
+        "a": "Yes. Scheduled light aircraft fly from Entebbe to Kihihi and Kisoro. It costs more and gives you most of two days back."
+      },
+      {
+        "q": "Is three days enough?",
+        "a": "It is enough for one trek. It leaves no spare day if a flight is late, so arrive in Uganda at least one night before you set off."
+      }
+    ]
+  },
+  {
+    "slug": "murchison-falls-safari-3-days",
+    "title": "3-day Murchison Falls safari",
+    "days": 3,
+    "need": "A thrill",
+    "parks": [
+      "murchison-falls"
+    ],
+    "img": "murchison-falls-gorge",
+    "route": "Kampala, Murchison Falls and back",
+    "line": "Big game in the morning, the full weight of the Nile in the afternoon.",
+    "answer": "Three days covers the best of Murchison Falls: a dawn game drive on the north bank, a boat trip to the bottom of the falls, and a walk to the top. It is the strongest short safari from Kampala if you want large animals and river scenery together.",
+    "best": "First safaris, long weekends and photographers",
+    "gallery": [
+      "two-giraffes-touching",
+      "hippo-splashing"
+    ],
+    "plan": [
+      {
+        "title": "Kampala to the top of the falls",
+        "text": "Drive north through Masindi with lunch on the way. Reach the top of the falls in late afternoon, when the spray catches the light.",
+        "night": "Murchison Falls"
+      },
+      {
+        "title": "North bank and the river",
+        "text": "Go out at first light for giraffe, elephant, buffalo, kob and the cats that follow them. After lunch, take the boat upstream past hippos and crocodiles until the falls come into view.",
+        "night": "Murchison Falls"
+      },
+      {
+        "title": "One more drive, then home",
+        "text": "A last short game drive on the way out if you like, then back to Kampala by evening.",
+        "night": ""
+      }
+    ],
+    "permits": [
+      {
+        "item": "Park entry, per adult for 24 hours",
+        "price": "US$45"
+      },
+      {
+        "item": "Launch trip to the bottom of the falls",
+        "price": "US$30"
+      },
+      {
+        "item": "Guided hike to the top of the falls",
+        "price": "US$15"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can children do this trip?",
+        "a": "Yes. There is no minimum age for game drives or the boat, and children aged 5 to 15 pay US$25 park entry. The hike beside the falls is steep and slippery, so drive up with small children."
+      },
+      {
+        "q": "Can we add rhinos?",
+        "a": "Yes, a sanctuary stop fits on the way north. Tell us when you enquire so the first day can start earlier."
+      }
+    ]
+  },
+  {
+    "slug": "lake-mburo-family-safari-3-days",
+    "title": "3-day family safari at Lake Mburo",
+    "days": 3,
+    "need": "Family time",
+    "parks": [
+      "lake-mburo"
+    ],
+    "img": "zebras-facing-camera",
+    "route": "Kampala, the equator, Lake Mburo and back",
+    "line": "Short drives, lots of zebra and time out of the car.",
+    "answer": "Lake Mburo is the easiest park to visit with children: four hours from Kampala, no long transfers inside the park, and activities that last an hour or two. Three days leaves room for a boat ride, a walk and an afternoon by a pool.",
+    "best": "Families, and grown-ups who dislike long drives",
+    "gallery": [
+      "horse-riding-safari",
+      "infinity-pool-over-savanna"
+    ],
+    "plan": [
+      {
+        "title": "Across the equator",
+        "text": "Stop at the equator to stand in two hemispheres. Arrive for a late lunch, then take a first drive when the zebra come out of the shade.",
+        "night": "Lake Mburo"
+      },
+      {
+        "title": "Boat, bush and saddle",
+        "text": "Go out on the lake in the morning. Walk with a ranger or ride later, depending on ages and nerve. Leave the hottest hours free.",
+        "night": "Lake Mburo"
+      },
+      {
+        "title": "Unhurried return",
+        "text": "One more early drive for anyone who is awake, then back to the city by afternoon.",
+        "night": ""
+      }
+    ],
+    "permits": [
+      {
+        "item": "Park entry, per adult for 24 hours",
+        "price": "US$40, or US$20 for children aged 5 to 15"
+      },
+      {
+        "item": "Boat ride on the lake",
+        "price": "US$30"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How old do children need to be to ride or walk?",
+        "a": "The stables and rangers set their own limits by age, size and experience. Send us ages when you enquire and we will check before you book."
+      },
+      {
+        "q": "Do under-fives pay park entry?",
+        "a": "No. Children under five are exempt on the current tariff."
+      }
+    ]
+  },
+  {
+    "slug": "queen-elizabeth-safari-4-days",
+    "title": "4-day Queen Elizabeth safari",
+    "days": 4,
+    "need": "Wonder",
+    "parks": [
+      "queen-elizabeth"
+    ],
+    "img": "lioness-resting-in-tree",
+    "route": "Kampala, Kazinga Channel, Ishasha and back",
+    "line": "Elephants from a boat, lions in the trees and craters in between.",
+    "answer": "Four days gives you both halves of Queen Elizabeth National Park: the Kazinga Channel and craters in the north, then the Ishasha plains in the south, where lions rest in fig trees. It also puts you two to three hours from Bwindi if you want to add gorillas.",
+    "best": "Wildlife watchers who want variety without flying",
+    "gallery": [
+      "elephants-greeting-in-water",
+      "crater-lake-aerial"
+    ],
+    "plan": [
+      {
+        "title": "West to the rift",
+        "text": "Drive out through Mbarara and drop over the escarpment as the plains open up below.",
+        "night": "Queen Elizabeth, north"
+      },
+      {
+        "title": "Dawn drive and the channel",
+        "text": "Look for lions and elephants on the Kasenyi plains at first light. In the afternoon, take a boat along the Kazinga Channel.",
+        "night": "Queen Elizabeth, north"
+      },
+      {
+        "title": "Craters, then Ishasha",
+        "text": "Drive the crater rim and stop at the Katwe salt pans. Continue south and reach Ishasha for the evening.",
+        "night": "Ishasha"
+      },
+      {
+        "title": "Fig trees and home",
+        "text": "Search the fig trees in the morning, then drive back. Going on to Bwindi instead makes this day much shorter.",
+        "night": ""
+      }
+    ],
+    "permits": [
+      {
+        "item": "Park entry, per adult for 24 hours",
+        "price": "US$40"
+      },
+      {
+        "item": "Kazinga Channel launch",
+        "price": "US$30"
+      },
+      {
+        "item": "Optional chimpanzees in Kyambura Gorge",
+        "price": "US$240"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Will we see lions in trees?",
+        "a": "Often, but not always. Hot, dry days give the best chance."
+      },
+      {
+        "q": "Is the boat trip suitable for older travellers?",
+        "a": "Yes. You sit for about two hours with shade overhead, and there is little walking."
+      }
+    ]
+  },
+  {
+    "slug": "mgahinga-volcanoes-golden-monkeys-4-days",
+    "title": "4 days of golden monkeys, volcanoes and the Batwa Trail",
+    "days": 4,
+    "need": "Wonder",
+    "parks": [
+      "mgahinga-gorilla"
+    ],
+    "img": "golden-monkey-face",
+    "route": "Entebbe, Kisoro, Mgahinga and back",
+    "line": "The small park most itineraries drive past.",
+    "answer": "This trip spends two full days in Mgahinga, Uganda's smallest national park: one with golden monkeys and Batwa guides, one on the slopes of a volcano. You can swap the climb for a gorilla trek in Mgahinga or nearby southern Bwindi.",
+    "best": "Hikers and curious travellers",
+    "gallery": [
+      "batwa-guides-making-fire",
+      "volcano-in-cloud"
+    ],
+    "plan": [
+      {
+        "title": "South-west to Kisoro",
+        "text": "Drive through the Kigezi hills to Kisoro, or fly and arrive in time for lunch with a view of the volcanoes.",
+        "night": "Kisoro or Mgahinga"
+      },
+      {
+        "title": "Golden monkeys and the Batwa Trail",
+        "text": "Track golden monkeys through the bamboo in the morning. After lunch, walk with Batwa guides to the cave at Ngarama.",
+        "night": "Kisoro or Mgahinga"
+      },
+      {
+        "title": "Up a volcano",
+        "text": "Climb Gahinga for bamboo, giant lobelia and a swampy crater at the top. Strong hikers can take on Muhabura or Sabyinyo instead.",
+        "night": "Kisoro or Mgahinga"
+      },
+      {
+        "title": "Return",
+        "text": "Drive or fly back to Entebbe. With a day to spare, stop beside Lake Bunyonyi on the way.",
+        "night": ""
+      }
+    ],
+    "permits": [
+      {
+        "item": "Golden monkey tracking",
+        "price": "US$60"
+      },
+      {
+        "item": "Batwa Trail, includes entry",
+        "price": "US$80"
+      },
+      {
+        "item": "Guided volcano climb",
+        "price": "US$100"
+      },
+      {
+        "item": "Park entry, per adult for 24 hours",
+        "price": "US$40"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How fit do I need to be for the volcanoes?",
+        "a": "Gahinga suits anyone who hikes regularly. Sabyinyo has ladders and steep drops. Muhabura is the longest and highest, at 4,127 metres."
+      },
+      {
+        "q": "Is the Batwa Trail respectful?",
+        "a": "It is led by Batwa guides, who decide what to share. Go to listen, buy crafts directly and ask before taking close photographs."
+      }
+    ]
+  },
+  {
+    "slug": "semuliki-hot-springs-shoebill-4-days",
+    "title": "4 days of hot springs and shoebill in Semliki",
+    "days": 4,
+    "need": "Wonder",
+    "parks": [
+      "semuliki",
+      "toro-semliki"
+    ],
+    "img": "hot-spring-geyser",
+    "route": "Kampala, Fort Portal, Semuliki, Toro-Semliki and back",
+    "line": "Boiling springs one day, Africa's strangest bird the next.",
+    "answer": "This trip pairs Semuliki National Park, with its boiling springs and lowland rainforest, with Toro-Semliki Wildlife Reserve next door, where boats go out at dawn to look for shoebill. Few visitors do both, and the two are under two hours apart.",
+    "best": "Birders, slow travellers and second visits to Uganda",
+    "gallery": [
+      "sempaya-male-spring",
+      "shoebill-head"
+    ],
+    "plan": [
+      {
+        "title": "West through tea country",
+        "text": "Drive to Fort Portal, then over the foothills as the valley opens below you.",
+        "night": "Toro-Semliki or Fort Portal"
+      },
+      {
+        "title": "Dawn on Lake Albert",
+        "text": "Take a boat out at first light to search the reeds for shoebill. Rest through the heat, then go for an evening drive below the escarpment.",
+        "night": "Toro-Semliki"
+      },
+      {
+        "title": "Sempaya hot springs",
+        "text": "Walk the boardwalks to both springs with a ranger, boil an egg if you like, and look for forest birds on the way.",
+        "night": "Toro-Semliki or Fort Portal"
+      },
+      {
+        "title": "Back to Kampala",
+        "text": "Leave after breakfast and arrive in the afternoon.",
+        "night": ""
+      }
+    ],
+    "permits": [
+      {
+        "item": "Park or reserve entry, per adult for 24 hours",
+        "price": "US$35 each"
+      },
+      {
+        "item": "Shoebill boat trip, Toro-Semliki",
+        "price": "US$100"
+      },
+      {
+        "item": "Hot springs cooking experience",
+        "price": "US$10"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Are the hot springs safe for children?",
+        "a": "Yes, if they stay on the boardwalk and hold a hand near the pools. The water is close to boiling and the ground beside it is thin."
+      },
+      {
+        "q": "How likely are we to see a shoebill?",
+        "a": "Good, but not guaranteed. Two boat trips are better than one, so tell us if it is the main reason you are coming."
+      }
+    ]
+  },
+  {
+    "slug": "pian-upe-karamoja-safari-4-days",
+    "title": "4-day Pian Upe and Karamoja safari",
+    "days": 4,
+    "need": "Quiet",
+    "parks": [
+      "pian-upe"
+    ],
+    "img": "giraffes-under-acacias",
+    "route": "Kampala, Mbale, Pian Upe and back",
+    "line": "The emptiest big landscape within a day's drive of Kampala.",
+    "answer": "Four days takes you to Pian Upe, a dry savanna reserve in Karamoja with giraffe, ostrich and the only roan antelope in Uganda. You also walk through natural rock arches and visit a Karamojong homestead. Expect space and silence rather than large herds.",
+    "best": "Repeat visitors, photographers and people who need silence",
+    "gallery": [
+      "pian-upe-giraffes",
+      "karamojong-homestead"
+    ],
+    "plan": [
+      {
+        "title": "East, then north",
+        "text": "Drive through Jinja and Mbale, then watch the green hills give way to dry plains.",
+        "night": "Pian Upe"
+      },
+      {
+        "title": "Plains and rocks",
+        "text": "Drive early with a ranger to look for roan, giraffe and ostrich. Walk to the rock arches before sunset.",
+        "night": "Pian Upe"
+      },
+      {
+        "title": "With the Karamojong",
+        "text": "Spend the morning at a homestead by arrangement: cattle, grain grinding and conversation. Take one more drive as it cools.",
+        "night": "Pian Upe"
+      },
+      {
+        "title": "Back to Kampala",
+        "text": "An early start gets you to the city by evening.",
+        "night": ""
+      }
+    ],
+    "permits": [
+      {
+        "item": "Reserve entry, per adult for 24 hours",
+        "price": "US$35"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Will we see roan antelope?",
+        "a": "There are few of them, so it takes luck and a good ranger. Two or three drives give you a fair chance."
+      },
+      {
+        "q": "How comfortable is the accommodation?",
+        "a": "Simple. There are fewer lodges than in the west, and we will show you the options before you decide."
+      }
+    ]
+  },
+  {
+    "slug": "uganda-honeymoon-safari-7-days",
+    "title": "7-day Uganda honeymoon safari",
+    "days": 7,
+    "need": "Romance",
+    "parks": [
+      "lake-mburo",
+      "bwindi-impenetrable",
+      "queen-elizabeth"
+    ],
+    "img": "table-for-two-at-sunset",
+    "route": "Entebbe, Lake Mburo, Bwindi, Queen Elizabeth and back",
+    "line": "One big adventure, wrapped in slow evenings.",
+    "answer": "Seven days links Lake Mburo, a gorilla trek in Bwindi and the Kazinga Channel, with two nights at each stop so you are not packing every morning. Flying back from the west at the end saves a full day on the road.",
+    "best": "Couples who want a story and a rest",
+    "gallery": [
+      "honeymoon-bed",
+      "outdoor-bath"
+    ],
+    "plan": [
+      {
+        "title": "Slow start at Lake Mburo",
+        "text": "Four hours from the airport to a pool above the savanna. No plans until sunset.",
+        "night": "Lake Mburo"
+      },
+      {
+        "title": "On horseback or by boat",
+        "text": "Ride among zebra in the morning. Take a boat out in the last light.",
+        "night": "Lake Mburo"
+      },
+      {
+        "title": "Into the hills",
+        "text": "Drive to Bwindi with a stop above Lake Bunyonyi.",
+        "night": "Bwindi"
+      },
+      {
+        "title": "Your gorilla trek",
+        "text": "Out in the morning, back in time for a hot bath.",
+        "night": "Bwindi"
+      },
+      {
+        "title": "Through Ishasha",
+        "text": "Look for lions in the fig trees on the way north.",
+        "night": "Queen Elizabeth"
+      },
+      {
+        "title": "The Kazinga Channel",
+        "text": "A lie-in, then an afternoon on the water with elephants on the bank.",
+        "night": "Queen Elizabeth"
+      },
+      {
+        "title": "Fly home",
+        "text": "A short flight to Entebbe leaves time for lunch by Lake Victoria.",
+        "night": ""
+      }
+    ],
+    "permits": [
+      {
+        "item": "Two gorilla permits",
+        "price": "US$1,600, or US$1,200 in April, May and November"
+      },
+      {
+        "item": "Park entry at Lake Mburo and Queen Elizabeth, per adult for 24 hours",
+        "price": "US$40"
+      },
+      {
+        "item": "Kazinga Channel launch, each",
+        "price": "US$30"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Which months are best for a honeymoon in Uganda?",
+        "a": "June to August and December to February are driest. April, May and November are greener and quieter, with cheaper gorilla permits and more rain."
+      },
+      {
+        "q": "Can we end the trip somewhere restful?",
+        "a": "Yes. Add a night or two by Lake Victoria near Entebbe, or stay longer at Lake Mburo. Tell us how much slow time you want."
+      }
+    ]
+  },
+  {
+    "slug": "best-of-western-uganda-10-days",
+    "title": "10-day best of western Uganda",
+    "days": 10,
+    "need": "Awe",
+    "parks": [
+      "murchison-falls",
+      "semuliki",
+      "queen-elizabeth",
+      "bwindi-impenetrable",
+      "lake-mburo"
+    ],
+    "img": "elephant-family-drinking",
+    "route": "A loop from Entebbe through five national parks",
+    "line": "Five parks, mountain gorillas and the Nile.",
+    "answer": "Ten days is the right length to see Uganda's highlights in one loop: Murchison Falls, the Semuliki hot springs, the Kazinga Channel, gorillas in Bwindi and a last night at Lake Mburo. It suits a first visit when you want both wildlife and forest.",
+    "best": "First-time visitors who want to see it all once",
+    "gallery": [
+      "murchison-and-uhuru-falls",
+      "silverback-walking-in-bamboo"
+    ],
+    "plan": [
+      {
+        "title": "North to Murchison",
+        "text": "Leave after breakfast and reach the top of the falls by late afternoon.",
+        "night": "Murchison Falls"
+      },
+      {
+        "title": "Game drive and the Nile",
+        "text": "Dawn on the north bank, then the boat to the falls.",
+        "night": "Murchison Falls"
+      },
+      {
+        "title": "South along the rift",
+        "text": "A long and lovely drive past Hoima toward Fort Portal.",
+        "night": "Fort Portal"
+      },
+      {
+        "title": "Semuliki hot springs",
+        "text": "Cross the foothills to the boiling springs at Sempaya, then have a slow afternoon.",
+        "night": "Fort Portal"
+      },
+      {
+        "title": "To Queen Elizabeth",
+        "text": "Cross the equator and arrive for an evening drive.",
+        "night": "Queen Elizabeth"
+      },
+      {
+        "title": "Plains, craters and channel",
+        "text": "Lions early, the Katwe salt pans before lunch, elephants from the boat late.",
+        "night": "Queen Elizabeth"
+      },
+      {
+        "title": "Ishasha to Bwindi",
+        "text": "Check the fig trees, then climb into the forest.",
+        "night": "Bwindi"
+      },
+      {
+        "title": "Gorilla trek",
+        "text": "The day everything else has been leading to.",
+        "night": "Bwindi"
+      },
+      {
+        "title": "Down to Lake Mburo",
+        "text": "Drive east through the hills and stop where the zebra are.",
+        "night": "Lake Mburo"
+      },
+      {
+        "title": "Back to Entebbe",
+        "text": "A short morning walk or boat ride, then about four hours to the airport.",
+        "night": ""
+      }
+    ],
+    "permits": [
+      {
+        "item": "Gorilla tracking permit",
+        "price": "US$800, or US$600 in April, May and November"
+      },
+      {
+        "item": "Optional chimpanzees in Kyambura Gorge",
+        "price": "US$240"
+      },
+      {
+        "item": "Semuliki entry, per adult for 24 hours",
+        "price": "US$35"
+      },
+      {
+        "item": "Murchison Falls entry, per adult for 24 hours",
+        "price": "US$45"
+      },
+      {
+        "item": "Queen Elizabeth and Lake Mburo entry, per adult for 24 hours",
+        "price": "US$40 each"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is ten days a lot of driving?",
+        "a": "Yes, several days have five hours or more. Flying one leg, or dropping Murchison Falls for an eight-day version, makes it gentler."
+      },
+      {
+        "q": "Can we do it in reverse?",
+        "a": "Yes. Starting with gorillas works well if permits are only available early in your dates."
+      }
+    ]
+  }
+]

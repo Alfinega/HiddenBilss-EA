@@ -1,19 +1,32 @@
 # Hidden Bliss
 
-Website for Hidden Bliss, a Uganda safari company. Plain HTML, CSS and a little JavaScript, built by one Python script.
+Website for Hidden Bliss, a Uganda safari company. Made with HTML, CSS, JavaScript and PHP. No frameworks and nothing to install except PHP.
 
-| To change | Edit | Then run |
-|---|---|---|
-| Phone, email, WhatsApp, address, web address, licence | `src/site.json` | `python3 src/build.py` |
-| Any words, trips, places or prices | `src/content.py` | `python3 src/build.py` |
-| Photos | `tools/picks.json` | `python3 tools/images.py <photo-bank-folder>`, then the build |
-| Look | `public/css/site.css` | nothing |
+## Where things are
 
-Needs Python 3 and Pillow. Do not edit the HTML in `public/` by hand, because the build replaces it.
+| Folder | What it holds |
+|---|---|
+| `public/` | The finished website. Plain HTML pages, `css/site.css`, `js/site.js`, photos, and `enquiry.php` for the form |
+| `src/site.json` | Phone, email, WhatsApp, address, web address, licence |
+| `src/content/` | The words: safaris, places, guides, questions and so on, as JSON |
+| `src/pages/`, `src/parts/`, `src/layout.php` | HTML templates with a little PHP. The header and footer are in `layout.php` |
+| `src/build.php` | Joins the words and templates into the pages in `public/` |
+| `tools/images.php` | Prepares new photos |
+| `brain/` | Project history and decisions. Start at [brain/README.md](brain/README.md) |
+
+## Making a change
+
+1. Edit a file in `src/`.
+2. Run `php src/build.php`.
+3. Commit and push to `alffy`. The live site updates by itself.
+
+CSS and JavaScript are edited directly in `public/` and need no build. Do not edit the HTML in `public/` by hand, because the build writes over it.
+
+To see it on your computer: `php -S localhost:8000 -t public`, then open http://localhost:8000.
 
 **Until `url` and either `email` or `phone` are set in `src/site.json`, every page tells search engines to stay away.**
 
-- **cPanel:** upload what is inside `public/` to `public_html/`. The form saves to a `private/` folder beside `public_html/` and emails the address in `site.json`.
-- **Vercel:** works from this repo as it is, except that the form cannot be received there (no PHP).
+## Hosting
 
-Project history and decisions are in [brain/README.md](brain/README.md).
+- **Vercel (now):** serves everything except the form, because Vercel does not run PHP.
+- **cPanel:** upload what is inside `public/` to the site's folder. The form then works: it saves to a `private/` folder beside it and emails the address in `site.json`. Needs PHP 8.

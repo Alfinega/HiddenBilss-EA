@@ -1,0 +1,246 @@
+[
+  {
+    "group": "Rivers, falls and lakes",
+    "items": [
+      {
+        "id": "murchison-falls",
+        "name": "Murchison Falls",
+        "place": "Murchison Falls",
+        "img": "murchison-falls-gorge",
+        "text": "The whole Nile forces through a rock gap about seven metres wide and drops around 45 metres. See it from the boat and from the top."
+      },
+      {
+        "id": "uhuru-falls",
+        "name": "Uhuru Falls",
+        "place": "Murchison Falls",
+        "img": "murchison-and-uhuru-falls",
+        "text": "A second, wider fall beside the first. The river broke through here during floods in the early 1960s."
+      },
+      {
+        "id": "victoria-nile",
+        "name": "The Nile below the falls",
+        "place": "Murchison Falls",
+        "img": "murchison-falls-nile-aerial",
+        "text": "Foam from the falls drifts down a forested gorge, then the river slows and fills with hippo and crocodile."
+      },
+      {
+        "id": "nile-bridge",
+        "name": "The Nile bridge",
+        "place": "Murchison Falls",
+        "img": "nile-bridge-aerial",
+        "text": "A long modern road bridge over the Nile, and a fine viewpoint when you cross between the two banks."
+      },
+      {
+        "id": "kazinga-channel",
+        "name": "Kazinga Channel",
+        "place": "Queen Elizabeth",
+        "img": "elephants-kazinga-channel",
+        "text": "A natural channel joining Lake Edward and Lake George. Elephant, buffalo and hippo come to its banks all day."
+      },
+      {
+        "id": "mburo-lakes",
+        "name": "The lakes of Lake Mburo",
+        "place": "Lake Mburo",
+        "img": "lake-mburo-lakes-aerial",
+        "text": "The park wraps around a cluster of lakes and swamps. Take a boat for hippo, crocodile and waterbirds."
+      },
+      {
+        "id": "lake-albert",
+        "name": "Lake Albert shoebill waters",
+        "place": "Toro-Semliki",
+        "img": "shoebill-calling",
+        "text": "Reed beds on the lake's southern shore are a feeding ground for shoebill. Boats leave at dawn."
+      },
+      {
+        "id": "bwindi-waterfalls",
+        "name": "Bwindi waterfalls",
+        "place": "Bwindi",
+        "img": "forest-waterfall",
+        "text": "Short guided trails lead to falls deep in the forest, with butterflies and birds on the way."
+      }
+    ]
+  },
+  {
+    "group": "Volcanoes, craters and hot springs",
+    "items": [
+      {
+        "id": "mount-gahinga",
+        "name": "Mount Gahinga",
+        "place": "Mgahinga",
+        "img": "mount-gahinga-peak-sign",
+        "text": "At 3,474 metres it is the gentlest of the three Mgahinga volcanoes, climbed in a day through bamboo."
+      },
+      {
+        "id": "gahinga-crater",
+        "name": "Gahinga crater swamp",
+        "place": "Mgahinga",
+        "img": "gahinga-crater-swamp",
+        "text": "The reward at the top: a wide green bowl ringed with giant lobelia and groundsel."
+      },
+      {
+        "id": "virunga-volcanoes",
+        "name": "The Mgahinga volcanoes",
+        "place": "Mgahinga",
+        "img": "virunga-volcanoes",
+        "text": "Muhabura, Gahinga and Sabyinyo stand in a row above Kisoro. On a clear morning you can see all three."
+      },
+      {
+        "id": "explosion-craters",
+        "name": "Queen Elizabeth craters",
+        "place": "Queen Elizabeth",
+        "img": "explosion-craters",
+        "text": "Dozens of craters lie side by side north of the Kazinga Channel. A rough scenic drive follows the rims."
+      },
+      {
+        "id": "crater-lake",
+        "name": "Crater lakes",
+        "place": "Queen Elizabeth",
+        "img": "crater-lake-aerial",
+        "text": "Some craters filled with water and became dark, round lakes with forest down to the edge."
+      },
+      {
+        "id": "lake-katwe",
+        "name": "Lake Katwe salt pans",
+        "place": "Queen Elizabeth",
+        "img": "lake-katwe-aerial",
+        "text": "People have cut salt from this crater lake by hand for centuries. Local guides show you how the pans work."
+      },
+      {
+        "id": "sempaya-female-spring",
+        "name": "Sempaya female spring, Nyasimbi",
+        "place": "Semuliki",
+        "img": "hot-spring-geyser",
+        "text": "Boiling water at about 103°C jets from a mineral mound. This is where people cook eggs and bananas."
+      },
+      {
+        "id": "sempaya-male-spring",
+        "name": "Sempaya male spring, Bintente",
+        "place": "Semuliki",
+        "img": "sempaya-male-spring",
+        "text": "A steaming blue pool about 12 metres wide, reached by a longer walk through forest and marsh."
+      },
+      {
+        "id": "pian-upe-arches",
+        "name": "Pian Upe rock arches",
+        "place": "Pian Upe",
+        "img": "pian-upe-rock-arch",
+        "text": "Old volcanic rock worn into caves and windows, with a view across the plains from the top."
+      }
+    ]
+  },
+  {
+    "group": "Forests and plains",
+    "items": [
+      {
+        "id": "bwindi-forest",
+        "name": "Bwindi rainforest",
+        "place": "Bwindi",
+        "img": "misty-forest-hills",
+        "text": "A UNESCO World Heritage Site and the main home of Uganda's mountain gorillas."
+      },
+      {
+        "id": "bwindi-trails",
+        "name": "Bwindi forest trails",
+        "place": "Bwindi",
+        "img": "forest-footbridge",
+        "text": "Footbridges, tree ferns and streams on guided walks that do not need a gorilla permit."
+      },
+      {
+        "id": "mgahinga-bamboo",
+        "name": "Mgahinga bamboo zone",
+        "place": "Mgahinga",
+        "img": "bamboo-boardwalk-trail",
+        "text": "Boardwalks climb through bamboo where golden monkeys feed."
+      },
+      {
+        "id": "semuliki-boardwalk",
+        "name": "Semuliki marsh boardwalk",
+        "place": "Semuliki",
+        "img": "semuliki-boardwalk",
+        "text": "A raised path through open marsh and palms on the way to the hot springs."
+      },
+      {
+        "id": "toro-semliki-plains",
+        "name": "Toro-Semliki plains",
+        "place": "Toro-Semliki",
+        "img": "toro-semliki-escarpment",
+        "text": "Acacia savanna under a rift valley wall, with herds of Uganda kob."
+      },
+      {
+        "id": "pian-upe-plains",
+        "name": "Pian Upe plains",
+        "place": "Pian Upe",
+        "img": "savanna-from-above",
+        "text": "Dry grassland dotted with acacia, below the mountains of Karamoja."
+      },
+      {
+        "id": "mburo-horseback",
+        "name": "Lake Mburo by horse",
+        "place": "Lake Mburo",
+        "img": "horse-riding-safari",
+        "text": "One of the few places in Uganda to ride among zebra and antelope."
+      }
+    ]
+  },
+  {
+    "group": "Culture and landmarks",
+    "items": [
+      {
+        "id": "equator",
+        "name": "Kikorongo equator monument",
+        "place": "Queen Elizabeth",
+        "img": "kikorongo-equator-monument",
+        "text": "Stand with a foot in each hemisphere, on the road into the park."
+      },
+      {
+        "id": "ngarama-cave",
+        "name": "Ngarama Batwa Cave",
+        "place": "Mgahinga",
+        "img": "batwa-dance-ngarama-cave",
+        "text": "A lava cave once used by the Batwa king. The Batwa Trail ends here with song."
+      },
+      {
+        "id": "ngarama-inside",
+        "name": "Inside the Batwa cave",
+        "place": "Mgahinga",
+        "img": "ngarama-cave-interior",
+        "text": "The main chamber is wide, dark and echoing. Bring a torch."
+      },
+      {
+        "id": "batwa-trail",
+        "name": "The Batwa Trail",
+        "place": "Mgahinga",
+        "img": "batwa-guides-making-fire",
+        "text": "Batwa guides light fire, set a snare and explain how their families lived in this forest."
+      },
+      {
+        "id": "batwa-bwindi",
+        "name": "Batwa experience near Bwindi",
+        "place": "Bwindi",
+        "img": "batwa-grass-shelter",
+        "text": "Forest shelters, fire-making and storytelling with a Batwa community beside the park."
+      },
+      {
+        "id": "women-crafts",
+        "name": "Women's craft workshop, Bwindi",
+        "place": "Bwindi",
+        "img": "bwindi-sewing-workshop",
+        "text": "Watch cloth and baskets being made, try the sewing machine, and buy from the maker."
+      },
+      {
+        "id": "cooking-class",
+        "name": "Bakiga cooking class, Bwindi",
+        "place": "Bwindi",
+        "img": "bwindi-cooking-hut",
+        "text": "Pick, chop and cook a local lunch with the women who run the garden."
+      },
+      {
+        "id": "karamojong-homestead",
+        "name": "Karamojong homesteads",
+        "place": "Pian Upe",
+        "img": "karamojong-homestead-huts",
+        "text": "Thatched houses and grain stores inside a fence of woven branches."
+      }
+    ]
+  }
+]

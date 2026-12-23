@@ -1,0 +1,733 @@
+[
+  {
+    "slug": "bwindi-impenetrable",
+    "name": "Bwindi Impenetrable National Park",
+    "short": "Bwindi",
+    "pos": {
+      "lon": 29.65,
+      "lat": -1.05
+    },
+    "img": "misty-forest-hills",
+    "known": "Mountain gorillas",
+    "size": "321 km²",
+    "fee": "US$40",
+    "road": "8 to 10 hours",
+    "air": "About 1 to 1½ hours to Kihihi or Kisoro, then a road transfer",
+    "stay": "2 to 3 nights",
+    "gallery": [
+      "silverback-gorilla-in-forest",
+      "forest-footbridge",
+      "young-gorilla-in-mossy-tree"
+    ],
+    "answer": "Bwindi is a steep mountain rainforest in south-west Uganda and the main place in the country to trek mountain gorillas. It covers 321 km², is a UNESCO World Heritage Site, and needs at least two nights because treks start early in the morning.",
+    "body": [
+      {
+        "heading": "Four places to start a trek",
+        "text": "Gorilla groups live in four areas: Buhoma in the north, Ruhija in the east, and Rushaga and Nkuringo in the south. They can be hours apart by road, so your lodge has to match the area printed on your permit. The tariff charges half the permit price to people who turn up at the wrong one."
+      },
+      {
+        "heading": "What the forest is like",
+        "text": "The word impenetrable is fair. Slopes are steep, vines catch your boots and the ground is often wet. Porters wait at each trailhead and hiring one is worth it: you get a hand on the hills, and the money goes straight to someone who lives beside the park."
+      },
+      {
+        "heading": "More than one morning",
+        "text": "Stay an extra day for a waterfall walk, a birding trail or time with a community group. If you only have the trek, you will spend longer in the car than in the forest."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How hard is gorilla trekking in Bwindi?",
+        "a": "It ranges from about an hour of walking to most of a day, on steep and often muddy ground. Rangers can place people in groups by fitness if you say so at the morning briefing."
+      },
+      {
+        "q": "Which Bwindi sector is best?",
+        "a": "There is no best sector for sightings. Choose by route: Buhoma suits trips coming from Queen Elizabeth National Park, while Rushaga and Nkuringo suit trips that also visit Mgahinga."
+      }
+    ]
+  },
+  {
+    "slug": "mgahinga-gorilla",
+    "name": "Mgahinga Gorilla National Park",
+    "short": "Mgahinga",
+    "pos": {
+      "lon": 29.64,
+      "lat": -1.37
+    },
+    "img": "virunga-volcanoes",
+    "known": "Golden monkeys, volcanoes and Batwa heritage",
+    "size": "About 34 km²",
+    "fee": "US$40",
+    "road": "9 to 10 hours",
+    "air": "About 1½ hours to Kisoro, then a short drive",
+    "stay": "2 nights",
+    "gallery": [
+      "golden-monkey-in-bamboo",
+      "mount-gahinga-peak-sign",
+      "batwa-trail-walk"
+    ],
+    "answer": "Mgahinga is Uganda's smallest national park, in the far south-west corner of the country. It protects the Ugandan side of three Virunga volcanoes and is the only park in Uganda where you can track golden monkeys.",
+    "body": [
+      {
+        "heading": "Three volcanoes",
+        "text": "Muhabura, Gahinga and Sabyinyo stand in a line along the border. Each can be climbed in a day with rangers. Gahinga is the gentlest. Sabyinyo is the most rugged, with ladders near the top."
+      },
+      {
+        "heading": "Golden monkeys",
+        "text": "They live in the bamboo belt and rarely sit still for long. Tracking is shorter and cheaper than a gorilla trek, and works well the day before or after one."
+      },
+      {
+        "heading": "The Batwa Trail",
+        "text": "Batwa guides walk you through the forest their families lived in before the park was created. They light fire without matches, show how they hunted and gathered, and end with song inside the lava cave at Ngarama."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can you see gorillas in Mgahinga?",
+        "a": "Yes. The park is one of two in Uganda with gorilla tracking. It has far fewer permits than Bwindi, because only one group, Nyakagezi, is used to visitors."
+      },
+      {
+        "q": "How much is golden monkey tracking?",
+        "a": "US$60 for visitors who live outside Uganda, plus US$40 park entry, on the 2027 to 2028 tariff."
+      }
+    ]
+  },
+  {
+    "slug": "queen-elizabeth",
+    "name": "Queen Elizabeth National Park",
+    "short": "Queen Elizabeth",
+    "pos": {
+      "lon": 29.95,
+      "lat": -0.15
+    },
+    "img": "elephants-kazinga-channel",
+    "known": "Kazinga Channel, craters and tree-climbing lions",
+    "size": "1,978 km²",
+    "fee": "US$40",
+    "road": "6 to 7 hours",
+    "air": "About 1 to 1½ hours to Kasese or Mweya",
+    "stay": "2 to 3 nights",
+    "gallery": [
+      "lioness-resting-in-tree",
+      "crater-lake-aerial",
+      "katwe-salt-pans"
+    ],
+    "answer": "Queen Elizabeth National Park lies across the equator in western Uganda, between Lake Edward and Lake George. It is best known for boat trips on the Kazinga Channel, lions that rest in fig trees at Ishasha, and a chain of old volcanic crater lakes.",
+    "body": [
+      {
+        "heading": "The Kazinga Channel",
+        "text": "This is the easiest wildlife watching in the country. You sit in a boat while elephants, buffalo, hippos and hundreds of birds come down to the water. Late afternoon is usually busiest on the banks."
+      },
+      {
+        "heading": "Ishasha",
+        "text": "The southern plains are quieter and sit on the road to Bwindi. Lions here climb into fig trees in the heat of the day. They are wild, so nobody can promise one on a branch."
+      },
+      {
+        "heading": "Craters and salt",
+        "text": "North of the channel the land is pitted with craters. Some hold lakes, some hold forest. At Lake Katwe, people still cut salt by hand from small square pans."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "When is the best time to see the tree-climbing lions?",
+        "a": "Late morning to mid-afternoon, when it is hot and they climb for shade and breeze. Plan at least one night near Ishasha so you are not rushing through."
+      },
+      {
+        "q": "Can you track chimpanzees in Queen Elizabeth?",
+        "a": "Yes, in Kyambura Gorge. It costs US$240 for visitors living outside Uganda. The group there is small, so a sighting is not certain."
+      }
+    ]
+  },
+  {
+    "slug": "murchison-falls",
+    "name": "Murchison Falls National Park",
+    "short": "Murchison Falls",
+    "pos": {
+      "lon": 31.7,
+      "lat": 2.27
+    },
+    "img": "murchison-falls-nile-aerial",
+    "known": "The Nile, giraffes and big game",
+    "size": "About 3,840 km²",
+    "fee": "US$45",
+    "road": "5 to 6 hours",
+    "air": "About 1 hour to Pakuba or Bugungu",
+    "stay": "2 to 3 nights",
+    "gallery": [
+      "giraffe-and-kob-by-the-nile",
+      "hippo-splashing",
+      "nile-crocodile-on-bank"
+    ],
+    "answer": "Murchison Falls is Uganda's largest national park. The Nile runs through the middle of it and drops about 45 metres through a gap roughly seven metres wide. The northern bank has the best game drives, with giraffe, elephant, buffalo and lion.",
+    "body": [
+      {
+        "heading": "See the falls twice",
+        "text": "Take the boat upstream to look up at them, then stand at the top and feel the ground shake. If you are fit, get off the boat and walk between the two."
+      },
+      {
+        "heading": "North bank mornings",
+        "text": "Cross early. The grassland between the river and the delta holds big herds of giraffe and kob, and predators are still moving when the light is low."
+      },
+      {
+        "heading": "The delta",
+        "text": "Where the Nile meets Lake Albert there are papyrus channels and a fair chance of a shoebill. Go by small boat with a guide who knows where the birds have been feeding."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How long do you need at Murchison Falls?",
+        "a": "Two nights is the minimum for one game drive, one boat trip and the top of the falls. A third night gives you the delta."
+      },
+      {
+        "q": "How much is the Murchison Falls boat trip?",
+        "a": "The Uganda Wildlife Authority launch to the bottom of the falls is US$30 for visitors living outside Uganda. Private operators set their own prices."
+      }
+    ]
+  },
+  {
+    "slug": "lake-mburo",
+    "name": "Lake Mburo National Park",
+    "short": "Lake Mburo",
+    "pos": {
+      "lon": 30.95,
+      "lat": -0.62
+    },
+    "img": "zebras-in-golden-grass",
+    "known": "Zebra, eland and safaris on foot or horseback",
+    "size": "About 370 km²",
+    "fee": "US$40",
+    "road": "4 hours",
+    "air": "Not usually flown",
+    "stay": "1 to 2 nights",
+    "gallery": [
+      "horse-riding-safari",
+      "eland-under-trees",
+      "lake-mburo-lakes-aerial"
+    ],
+    "answer": "Lake Mburo is the closest savanna park to Kampala, about four hours by road. It is the easiest place in Uganda to see zebra, eland and impala, and one of the few where you can explore on foot or on horseback.",
+    "body": [
+      {
+        "heading": "Out of the vehicle",
+        "text": "There are no elephants here, so walking and riding are part of normal life in the park. Zebra often let a horse come closer than a car."
+      },
+      {
+        "heading": "A natural first or last stop",
+        "text": "Mburo sits beside the road to the south-west. It breaks the long drive to Bwindi or gives you one slow night on the way back."
+      },
+      {
+        "heading": "On the lake",
+        "text": "A short boat ride gets you close to hippos, crocodiles and, for keen birders, a chance of African finfoot."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can you do Lake Mburo in a day from Kampala?",
+        "a": "You can, but you would drive about eight hours for one game drive in the hottest part of the day. Stay a night."
+      },
+      {
+        "q": "Are there lions in Lake Mburo?",
+        "a": "Very rarely. Leopard and hyena live here, but if big cats are your priority choose Queen Elizabeth or Murchison Falls."
+      }
+    ]
+  },
+  {
+    "slug": "semuliki",
+    "name": "Semuliki National Park",
+    "short": "Semuliki",
+    "pos": {
+      "lon": 30.07,
+      "lat": 0.83
+    },
+    "img": "sempaya-hot-springs-boardwalk",
+    "known": "Hot springs, lowland forest and rare birds",
+    "size": "About 220 km²",
+    "fee": "US$35",
+    "road": "6 to 7 hours",
+    "air": "Not usually flown",
+    "stay": "1 to 2 nights",
+    "gallery": [
+      "sempaya-male-spring",
+      "hot-spring-geyser",
+      "semuliki-boardwalk"
+    ],
+    "answer": "Semuliki is a lowland rainforest in Uganda's far west, at the edge of the Congo basin. Visitors come for the boiling springs at Sempaya and for Central African birds that are hard to find anywhere else in East Africa.",
+    "body": [
+      {
+        "heading": "Two springs, two stories",
+        "text": "The female spring, Nyasimbi, throws up steam and boiling water at about 103°C. The male spring, Bintente, is a blue pool about 12 metres across. The Bamaga clan connects each one with its ancestors."
+      },
+      {
+        "heading": "Cooking in the ground",
+        "text": "The water is hot enough to boil eggs and green bananas, and guides will show you. Stay on the boards, because the crust beside them is thin."
+      },
+      {
+        "heading": "A different forest",
+        "text": "This is flat, humid and closer in character to Congo than to the Ugandan hills. Serious birders walk the Kirumia trail for one or more days."
+      },
+      {
+        "heading": "Pair it with Fort Portal",
+        "text": "The road over the Rwenzori foothills is a good drive in its own right. Most people visit on a day trip or one-night detour from Fort Portal."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is Semuliki the same as Toro-Semliki Wildlife Reserve?",
+        "a": "No. They are neighbours with similar names. The national park is rainforest with hot springs. The reserve is savanna, with boat trips on Lake Albert to look for shoebill."
+      },
+      {
+        "q": "Can you swim in the Sempaya hot springs?",
+        "a": "No. The water is close to boiling point."
+      }
+    ]
+  },
+  {
+    "slug": "toro-semliki",
+    "name": "Toro-Semliki Wildlife Reserve",
+    "short": "Toro-Semliki",
+    "pos": {
+      "lon": 30.45,
+      "lat": 1.05
+    },
+    "img": "toro-semliki-escarpment",
+    "known": "Shoebill boat trips and rift valley scenery",
+    "size": "About 540 km²",
+    "fee": "US$35",
+    "road": "6 to 7 hours",
+    "air": "Charter flights only",
+    "stay": "2 nights",
+    "gallery": [
+      "shoebill-calling",
+      "kob-below-escarpment",
+      "safari-tent-suite"
+    ],
+    "answer": "Toro-Semliki is a quiet savanna reserve between the Rwenzori foothills and Lake Albert. It is Uganda's oldest protected area, and people come for boat trips to look for shoebill, game drives below the escarpment and nights with no traffic.",
+    "body": [
+      {
+        "heading": "Looking for shoebill",
+        "text": "Boats leave at dawn for the reed beds at the edge of Lake Albert. The bird stands still for so long that you can miss it from twenty metres. The tariff for the shoebill boat is US$100 for visitors living outside Uganda."
+      },
+      {
+        "heading": "Savanna in a bowl",
+        "text": "Steep rift walls rise on one side and the lake lies on the other. Uganda kob gather on the plains, with buffalo, waterbuck and forest-edge monkeys nearby. Numbers are lower than in the big parks, and so is the number of cars."
+      },
+      {
+        "heading": "Two for one",
+        "text": "Semuliki National Park and its hot springs are close by. Stay three nights in the valley and you can do both without rushing."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Where can you see shoebill in Uganda?",
+        "a": "Mabamba Swamp near Entebbe is the most reliable. Toro-Semliki, by boat on Lake Albert, and the Nile delta at Murchison Falls are good too. A sighting is likely with patience, but never certain."
+      },
+      {
+        "q": "Is Toro-Semliki good for a first safari?",
+        "a": "It is better as a second stop. Choose Murchison Falls or Queen Elizabeth first for large numbers of animals, then come here to slow down."
+      }
+    ]
+  },
+  {
+    "slug": "pian-upe",
+    "name": "Pian Upe Wildlife Reserve",
+    "short": "Pian Upe",
+    "pos": {
+      "lon": 34.45,
+      "lat": 1.85
+    },
+    "img": "savanna-from-above",
+    "known": "Roan antelope, ostrich and Karamojong culture",
+    "size": "About 2,800 km²",
+    "fee": "US$35",
+    "road": "6 to 7 hours by way of Mbale",
+    "air": "Not usually flown",
+    "stay": "2 to 3 nights",
+    "gallery": [
+      "roan-antelope",
+      "pian-upe-rock-arch",
+      "ostriches-in-grassland"
+    ],
+    "answer": "Pian Upe is a large dry-country reserve in Karamoja, north-east Uganda, below Mount Kadam. It is the only place in Uganda with roan antelope. Giraffes were brought back in 2019, and ostrich and cheetah also live here.",
+    "body": [
+      {
+        "heading": "Animals the west does not have",
+        "text": "Roan antelope, ostrich and Jackson's hartebeest live on these plains. They are spread out and shy, so go early, go slowly and take a ranger."
+      },
+      {
+        "heading": "Rock and sky",
+        "text": "Old volcanic rock breaks through the grass and has worn into caves and arches you can walk through. From the top you see bush in every direction."
+      },
+      {
+        "heading": "Karamojong neighbours",
+        "text": "The Karamojong keep cattle around the reserve and live in homesteads fenced with woven branches. Visit by arrangement with the community, pay fairly, and ask before you photograph anyone."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Where can you see roan antelope in Uganda?",
+        "a": "Only in Pian Upe Wildlife Reserve, in small numbers."
+      },
+      {
+        "q": "Is it safe to visit Karamoja?",
+        "a": "Many visitors go with an operator who knows the area. Several governments publish specific advice for Karamoja, so read yours before booking and travel in daylight."
+      }
+    ]
+  },
+  {
+    "slug": "kibale-forest",
+    "name": "Kibale National Park",
+    "short": "Kibale",
+    "pos": {
+      "lon": 30.39,
+      "lat": 0.48
+    },
+    "known": "Chimpanzees and 12 other primates",
+    "size": "About 795 km²",
+    "fee": "US$40",
+    "road": "5 to 6 hours",
+    "air": "About 1 hour to Kasese, then a road transfer",
+    "stay": "2 nights",
+    "near": [
+      "semuliki-hot-springs-shoebill-4-days",
+      "queen-elizabeth-safari-4-days"
+    ],
+    "answer": "Kibale is the best place in Uganda to track chimpanzees. The forest near Fort Portal has around 1,500 of them and 13 kinds of primate in all, and it sits beside a district of green crater lakes.",
+    "body": [
+      {
+        "heading": "Tracking chimpanzees",
+        "text": "Groups leave in the morning and early afternoon. Chimpanzees move fast, so expect to walk briskly, then stand very still. A permit is US$250 for visitors living outside Uganda, or US$200 in April, May and November."
+      },
+      {
+        "heading": "A whole day with them",
+        "text": "The habituation experience runs for a full day with trackers and costs US$400. You see feeding, resting and the noisy business of nest building."
+      },
+      {
+        "heading": "Bigodi and the crater lakes",
+        "text": "The community-run wetland walk at Bigodi is good for birds and monkeys at an easy pace. The crater lakes nearby are made for doing nothing at all."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What is the minimum age for chimpanzee tracking?",
+        "a": "Twelve, under the current Uganda Wildlife Authority tariff."
+      },
+      {
+        "q": "Kibale or Kyambura Gorge for chimpanzees?",
+        "a": "Kibale, if seeing them is the point of the trip. Kyambura is a beautiful walk with a small group and lower odds."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Uganda Wildlife Authority conservation tariff, January 2027 to June 2028",
+        "url": "https://ugandawildlife.org/wp-content/uploads/2026/10/UWA-Revised-Conservation-Tariff.pdf"
+      }
+    ]
+  },
+  {
+    "slug": "kidepo-valley",
+    "name": "Kidepo Valley National Park",
+    "short": "Kidepo",
+    "pos": {
+      "lon": 33.8,
+      "lat": 3.88
+    },
+    "known": "Remote savanna, cheetah and returning rhino",
+    "size": "1,442 km²",
+    "fee": "US$40",
+    "road": "10 to 12 hours, best split over two days",
+    "air": "About 1½ to 2 hours to Apoka",
+    "stay": "3 nights",
+    "near": [
+      "pian-upe-karamoja-safari-4-days"
+    ],
+    "answer": "Kidepo is a semi-arid valley in Uganda's far north-east. It is remote, has few visitors, and holds animals that are hard to find in the western parks, including cheetah and ostrich. Rhinos returned in March 2026 after 43 years.",
+    "body": [
+      {
+        "heading": "Why people go so far",
+        "text": "Space. You can sit with a buffalo herd and hear nothing with an engine. The Narus Valley keeps water through the dry months, so animals gather there when the rest of the park is brown."
+      },
+      {
+        "heading": "Rhinos come home",
+        "text": "Uganda's last wild rhino was seen here in 1983. In March 2026 the Uganda Wildlife Authority began moving southern white rhinos into a protected sanctuary inside the park."
+      },
+      {
+        "heading": "Flying or driving",
+        "text": "Flying saves two days. Driving lets you break the journey at Sipi Falls or in Pian Upe. Several governments publish specific advice for Karamoja and the northern border, so read yours before booking."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is Kidepo worth the trip?",
+        "a": "Yes, if you have at least three nights or can fly. On a one-week first trip to Uganda, the western parks usually make more sense."
+      },
+      {
+        "q": "Can you see rhinos in Kidepo?",
+        "a": "They live in a guarded sanctuary while they settle. The 2027 to 2028 tariff lists rhino tracking there at US$30 for adults living outside Uganda. We check whether it is open before you book."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Uganda Wildlife Authority conservation tariff, January 2027 to June 2028",
+        "url": "https://ugandawildlife.org/wp-content/uploads/2026/10/UWA-Revised-Conservation-Tariff.pdf"
+      },
+      {
+        "name": "Save the Rhino on Uganda's rhino return",
+        "url": "https://www.savetherhino.org/africa/uganda-rhino-reintroductions/"
+      }
+    ]
+  },
+  {
+    "slug": "rwenzori-mountains",
+    "name": "Rwenzori Mountains National Park",
+    "short": "Rwenzori",
+    "pos": {
+      "lon": 29.95,
+      "lat": 0.38
+    },
+    "known": "Glaciers and high-altitude trekking",
+    "size": "Nearly 1,000 km²",
+    "fee": "US$35",
+    "road": "6 to 7 hours to Kasese",
+    "air": "About 1 hour to Kasese",
+    "stay": "1 day for the foothills, 7 to 9 for the summit",
+    "near": [
+      "queen-elizabeth-safari-4-days"
+    ],
+    "answer": "The Rwenzori, often called the Mountains of the Moon, rise to 5,109 metres at Margherita Peak, the third highest summit in Africa. The park is a UNESCO World Heritage Site, with glaciers, lakes, waterfalls and forests of giant heather on the equator.",
+    "body": [
+      {
+        "heading": "The summit trek",
+        "text": "Allow seven to nine days with guides, hut to hut. It is wet, muddy and cold, and the last section crosses ice with ropes and crampons. The glaciers are shrinking, so routes change."
+      },
+      {
+        "heading": "If you have a day",
+        "text": "The lower trails near Kilembe and Nyakalengija pass through villages and forest with big views and no need for special gear."
+      },
+      {
+        "heading": "Who it suits",
+        "text": "People who already hike and do not mind rain. For an easier volcano, look at Mount Gahinga in Mgahinga."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is the Rwenzori harder than Kilimanjaro?",
+        "a": "Most trekkers say yes. It is lower, but the ground is rougher and wetter, and the summit needs basic ice skills."
+      },
+      {
+        "q": "When is the best time to trek the Rwenzori?",
+        "a": "June to August and late December to February are the driest. Expect rain in any month."
+      }
+    ],
+    "sources": [
+      {
+        "name": "UNESCO on the Rwenzori Mountains",
+        "url": "https://whc.unesco.org/document/206770"
+      },
+      {
+        "name": "Uganda Wildlife Authority conservation tariff, January 2027 to June 2028",
+        "url": "https://ugandawildlife.org/wp-content/uploads/2026/10/UWA-Revised-Conservation-Tariff.pdf"
+      }
+    ]
+  },
+  {
+    "slug": "jinja",
+    "name": "Jinja and the source of the Nile",
+    "short": "Jinja",
+    "pos": {
+      "lon": 33.2,
+      "lat": 0.44
+    },
+    "known": "White-water rafting and the start of the Nile",
+    "size": "About 80 km east of Kampala",
+    "fee": "No park fee",
+    "road": "2 to 3 hours",
+    "air": "Not usually flown",
+    "stay": "1 to 2 nights",
+    "near": [
+      "murchison-falls-safari-3-days",
+      "pian-upe-karamoja-safari-4-days"
+    ],
+    "answer": "Jinja is the town where the Nile leaves Lake Victoria, about 80 kilometres east of Kampala. It is Uganda's adventure capital, with grade 5 white-water rafting, kayaking and bungee jumping, and quieter boat trips to the source itself.",
+    "body": [
+      {
+        "heading": "On the river",
+        "text": "Half-day and full-day rafting trips run on big, warm water, with safety kayaks alongside. Gentler family floats are available on calmer stretches."
+      },
+      {
+        "heading": "The source",
+        "text": "A short boat ride takes you to the point where the lake becomes a river. The falls that John Hanning Speke saw in 1862 went under water when a dam was finished in 1954, so come for the place and the story."
+      },
+      {
+        "heading": "The town",
+        "text": "Wide streets, old shopfronts, good coffee and river-view lodges make it an easy place to spend a slow night."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is rafting in Jinja safe for beginners?",
+        "a": "Operators take first-timers every day and you can choose gentler water. You need to be comfortable swimming. Ask about age and weight limits when you book."
+      },
+      {
+        "q": "Can you visit Jinja as a day trip from Kampala?",
+        "a": "Yes, though traffic can be slow. Staying one night is more relaxed."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Explore Uganda on Jinja",
+        "url": "https://exploreuganda.com/test/jinja/"
+      }
+    ]
+  },
+  {
+    "slug": "mount-elgon-sipi-falls",
+    "name": "Mount Elgon and Sipi Falls",
+    "short": "Sipi Falls",
+    "pos": {
+      "lon": 34.38,
+      "lat": 1.34
+    },
+    "known": "Three waterfalls, Arabica coffee and a giant old volcano",
+    "size": "Highest point 4,321 m",
+    "fee": "US$35 for the national park",
+    "road": "5 to 6 hours",
+    "air": "Not usually flown",
+    "stay": "2 nights",
+    "near": [
+      "pian-upe-karamoja-safari-4-days"
+    ],
+    "answer": "Sipi Falls is a set of three waterfalls on the foothills of Mount Elgon in eastern Uganda, with walking trails, coffee farms and wide views over the plains. Above it stands Mount Elgon, an extinct volcano that reaches 4,321 metres at Wagagai.",
+    "body": [
+      {
+        "heading": "Walk the three falls",
+        "text": "Local guides lead a half-day loop past all three. You can stand behind one of them and get wet. Abseiling beside the main fall is available for the brave."
+      },
+      {
+        "heading": "Coffee from tree to cup",
+        "text": "Families on these slopes grow Arabica. Pick, pound, roast and drink it in one afternoon."
+      },
+      {
+        "heading": "Climb the volcano",
+        "text": "The trek to Wagagai takes about four days and needs no technical skill. The caldera on top is one of the largest in the world."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How many days do you need at Sipi Falls?",
+        "a": "Two nights is right: one afternoon for coffee, one full day for the falls."
+      },
+      {
+        "q": "Can you combine Sipi Falls with a safari?",
+        "a": "Yes. It breaks the drive between Jinja and Pian Upe or Kidepo."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Uganda Wildlife Authority conservation tariff, January 2027 to June 2028",
+        "url": "https://ugandawildlife.org/wp-content/uploads/2026/10/UWA-Revised-Conservation-Tariff.pdf"
+      }
+    ]
+  },
+  {
+    "slug": "lake-bunyonyi",
+    "name": "Lake Bunyonyi",
+    "short": "Bunyonyi",
+    "pos": {
+      "lon": 29.92,
+      "lat": -1.27
+    },
+    "known": "Islands, canoes and terraced hills",
+    "size": "About 25 km long, with 29 islands",
+    "fee": "No park fee",
+    "road": "8 to 9 hours",
+    "air": "Fly to Kisoro, then about 2 hours by road",
+    "stay": "1 to 2 nights",
+    "near": [
+      "bwindi-gorilla-trek-3-days",
+      "mgahinga-volcanoes-golden-monkeys-4-days"
+    ],
+    "answer": "Lake Bunyonyi is a deep, winding lake in the terraced hills of south-west Uganda, dotted with 29 islands. It lies close to the road to Bwindi and Mgahinga, which makes it the natural place to rest before or after a gorilla trek.",
+    "body": [
+      {
+        "heading": "What to do",
+        "text": "Paddle a dugout canoe between the islands, which is harder than it looks. Walk the ridge for the view, or sit on a jetty with a book."
+      },
+      {
+        "heading": "The history",
+        "text": "The islands have hard stories. Akampene, or Punishment Island, is where unmarried pregnant women were once abandoned. Local guides tell it with care."
+      },
+      {
+        "heading": "Birds and small things",
+        "text": "The name is usually translated as the place of many little birds. Look for grey crowned cranes, weavers and sunbirds at the edges."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How far is Lake Bunyonyi from Bwindi?",
+        "a": "About one and a half to three hours by road, depending on which gorilla sector you are in."
+      },
+      {
+        "q": "Is it cold at Lake Bunyonyi?",
+        "a": "Evenings are cool because the lake sits at almost 2,000 metres. Bring a warm layer."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Western Uganda Guide on Lake Bunyonyi",
+        "url": "https://western-uganda.net/lake_bunyonyi.html"
+      }
+    ]
+  },
+  {
+    "slug": "kampala",
+    "name": "Kampala",
+    "short": "Kampala",
+    "pos": {
+      "lon": 32.58,
+      "lat": 0.35
+    },
+    "known": "Royal tombs, hilltop views and food",
+    "size": "Uganda's capital city",
+    "fee": "No park fee",
+    "road": "About 1 hour from Entebbe airport, more in traffic",
+    "air": "Fly into Entebbe",
+    "stay": "1 day",
+    "near": [
+      "lake-mburo-family-safari-3-days",
+      "murchison-falls-safari-3-days"
+    ],
+    "answer": "Kampala is worth a day before or after a safari. The main sight is the Kasubi Tombs, burial place of four kings of Buganda and a UNESCO World Heritage Site, which has reopened after the 2010 fire. Add the view from the Uganda National Mosque and an evening of music and dance.",
+    "body": [
+      {
+        "heading": "The Kasubi Tombs",
+        "text": "The great thatched building was rebuilt with traditional skills after fire destroyed it. It is a sacred place, so dress modestly and go with one of the guides on site."
+      },
+      {
+        "heading": "From the minaret",
+        "text": "Climb the tower of the Uganda National Mosque on Old Kampala hill and the city's hills spread out around you. Clothing to cover up is lent at the entrance."
+      },
+      {
+        "heading": "Check before you go",
+        "text": "The Uganda Museum has been closed for renovation since August 2024, and many websites still list it as open."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is one day enough for Kampala?",
+        "a": "Yes for the tombs, the mosque and one market, if you start early. Traffic is the main thing that slows you down."
+      },
+      {
+        "q": "Is it better to stay in Entebbe or Kampala?",
+        "a": "Entebbe is calmer and beside the airport. Choose Kampala for food, music and history."
+      }
+    ],
+    "sources": [
+      {
+        "name": "UNESCO World Heritage in Uganda",
+        "url": "https://whc.unesco.org/en/statesparties/ug"
+      },
+      {
+        "name": "Wikivoyage on Kampala, including the museum closure",
+        "url": "https://en.m.wikivoyage.org/wiki/Kampala"
+      }
+    ]
+  }
+]

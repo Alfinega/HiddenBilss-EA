@@ -1,0 +1,44 @@
+[
+  {
+    "key": "awe",
+    "label": "Awe",
+    "line": "An hour with a gorilla family puts most things back in proportion.",
+    "img": "baby-mountain-gorilla-climbing",
+    "trip": "bwindi-gorilla-trek-3-days"
+  },
+  {
+    "key": "quiet",
+    "label": "Quiet",
+    "line": "Pian Upe has open plains, big skies and very few other vehicles.",
+    "img": "giraffes-under-acacias",
+    "trip": "pian-upe-karamoja-safari-4-days"
+  },
+  {
+    "key": "thrill",
+    "label": "A thrill",
+    "line": "Stand where the Nile squeezes through a gap barely seven metres wide.",
+    "img": "murchison-falls-gorge",
+    "trip": "murchison-falls-safari-3-days"
+  },
+  {
+    "key": "wonder",
+    "label": "Wonder",
+    "line": "Boiling springs, blue pools and a shoebill in the reeds, all in one valley.",
+    "img": "sempaya-male-spring",
+    "trip": "semuliki-hot-springs-shoebill-4-days"
+  },
+  {
+    "key": "together",
+    "label": "Family time",
+    "line": "Zebra, boat rides and short drives keep every age happy at Lake Mburo.",
+    "img": "zebras-facing-camera",
+    "trip": "lake-mburo-family-safari-3-days"
+  },
+  {
+    "key": "romance",
+    "label": "Romance",
+    "line": "Two of you, a table by the water and nowhere to be in the morning.",
+    "img": "table-for-two-at-sunset",
+    "trip": "uganda-honeymoon-safari-7-days"
+  }
+]

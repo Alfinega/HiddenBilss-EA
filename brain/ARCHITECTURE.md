@@ -13,3 +13,6 @@ Each page: one H1, a direct answer first, visible questions matching the FAQPage
 ## Places in two kinds
 `PARKS` have photos. `MORE_PARKS` have none yet and lead with the map. `DIRECTORY` is a text list.
 Links: [[DECISIONS]] [[PHOTO-EVIDENCE]]
+
+## Amendment, 2026-12-23 (C-HB-005)
+Replaces the file list above where they differ. Build: `php src/build.php`. Words are in `src/content/*.json`, templates in `src/pages` and `src/parts`, page frame in `src/layout.php`, helpers in `src/lib.php`. Photos: list in `tools/photos.json`, run `php tools/images.php <folder>`, which writes `src/content/images.json`. A place with an `img` has a photo; one without leads with the map. `SITE_CONFIG` and `OUT` still work for test copies.

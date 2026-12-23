@@ -26,3 +26,10 @@ Asked for by Mullo, through the cPanel zone.
 - cPanel zone alfinega.com: one record added, `hiddenblissea.dev` A 216.198.79.1, TTL 3600, same as the other client sites. Zone serial 2026122310 to 2026122311. No existing record changed.
 - `src/site.json` `url` changed to the new address and all pages rebuilt. Replaces the address set in C-HB-002. hidden-bliss.vercel.app still works.
 - To undo: delete that one record and remove the domain in Vercel.
+
+## C-HB-005, 2026-12-23, HTML, CSS, JavaScript and PHP only
+Mullo asked for HTML, CSS and JS, with PHP where necessary. The live pages already were, but the build tool was Python.
+- Added: `src/build.php`, `src/lib.php`, `src/layout.php`, `src/pages/` (14 templates), `src/parts/` (12 templates), `src/content/` (11 JSON files), `tools/images.php`, `tools/photos.json`.
+- Removed: `src/build.py`, `src/content.py`, `src/images.json`, `tools/images.py`, `tools/picks.json`. They stay in git history up to 29ea83d.
+- `public/`: same pages, only neater line breaks. CSS, JS and `enquiry.php` untouched.
+- Decision D-HB-015. Risk R-HB-010. Checks V-HB-014 to V-HB-017.

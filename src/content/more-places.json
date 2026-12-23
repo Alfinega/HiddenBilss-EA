@@ -1,0 +1,162 @@
+[
+  {
+    "group": "Around Entebbe and Kampala",
+    "items": [
+      {
+        "name": "Mabamba Swamp",
+        "kind": "Birding",
+        "text": "A Ramsar wetland on Lake Victoria, about an hour from Entebbe, and one of the most reliable places anywhere to see shoebill."
+      },
+      {
+        "name": "Ngamba Island",
+        "kind": "Wildlife",
+        "text": "A sanctuary for rescued chimpanzees on Lake Victoria, reached by boat from Entebbe."
+      },
+      {
+        "name": "Ssese Islands",
+        "kind": "Lake",
+        "text": "Eighty-four islands in Lake Victoria with beaches, forest and slow ferries."
+      },
+      {
+        "name": "Entebbe Botanical Gardens",
+        "kind": "Garden",
+        "text": "Tall trees, monkeys and lake breezes, ten minutes from the airport."
+      },
+      {
+        "name": "Uganda Wildlife Conservation Education Centre",
+        "kind": "Wildlife",
+        "text": "Entebbe's rescue and education centre. Good with children on the first or last day."
+      },
+      {
+        "name": "Namugongo Martyrs Shrine",
+        "kind": "Faith",
+        "text": "The site of the Uganda Martyrs. Huge crowds of pilgrims come for Martyrs Day on 3 June."
+      },
+      {
+        "name": "Baha'i House of Worship",
+        "kind": "Faith",
+        "text": "The mother temple of the Baha'i faith in Africa, in quiet hilltop gardens."
+      },
+      {
+        "name": "Mengo Palace and the Royal Mile",
+        "kind": "History",
+        "text": "The seat of the Buganda kingdom. The grounds also hold a grim prison from the Amin years."
+      },
+      {
+        "name": "Equator line at Kayabwe",
+        "kind": "Landmark",
+        "text": "The classic photo stop on the road west from Kampala."
+      }
+    ]
+  },
+  {
+    "group": "Central and north",
+    "items": [
+      {
+        "name": "Ziwa Rhino Sanctuary",
+        "kind": "Wildlife",
+        "text": "Uganda's rhino breeding centre, visited on foot with rangers on the way to Murchison Falls."
+      },
+      {
+        "name": "Budongo Forest",
+        "kind": "Forest",
+        "text": "Mahogany forest south of Murchison Falls, known for chimpanzee research and birding on the Royal Mile track."
+      },
+      {
+        "name": "Ajai Wildlife Reserve",
+        "kind": "Wildlife",
+        "text": "A small reserve in West Nile where southern white rhinos were released in January 2026."
+      }
+    ]
+  },
+  {
+    "group": "West",
+    "items": [
+      {
+        "name": "Fort Portal crater lakes",
+        "kind": "Lakes",
+        "text": "Dozens of small, deep green lakes with footpaths and lodges on their rims."
+      },
+      {
+        "name": "Amabere caves",
+        "kind": "History",
+        "text": "Small caves and a waterfall near Fort Portal, tied to the legends of the Batembuzi and Bachwezi."
+      },
+      {
+        "name": "Bigodi Wetland",
+        "kind": "Birding",
+        "text": "A community-run boardwalk beside Kibale with monkeys and great blue turaco."
+      },
+      {
+        "name": "Kyambura Gorge",
+        "kind": "Forest",
+        "text": "A sunken rainforest in Queen Elizabeth National Park, home to a small group of chimpanzees."
+      },
+      {
+        "name": "Ishasha plains",
+        "kind": "Wildlife",
+        "text": "The southern part of Queen Elizabeth, known for lions in fig trees."
+      },
+      {
+        "name": "Kalinzu Forest",
+        "kind": "Forest",
+        "text": "A forest reserve near Queen Elizabeth with chimpanzee tracking."
+      },
+      {
+        "name": "Katonga Wildlife Reserve",
+        "kind": "Wildlife",
+        "text": "Quiet wetland and savanna where people look for the shy, swamp-living sitatunga."
+      }
+    ]
+  },
+  {
+    "group": "South-west",
+    "items": [
+      {
+        "name": "Echuya Forest",
+        "kind": "Birding",
+        "text": "High bamboo forest between Kabale and Kisoro."
+      },
+      {
+        "name": "Lake Mutanda",
+        "kind": "Lake",
+        "text": "Islands and canoes below the volcanoes, near southern Bwindi."
+      },
+      {
+        "name": "Igongo Cultural Centre",
+        "kind": "History",
+        "text": "A museum and good lunch stop near Mbarara on the culture of the Ankole people and their long-horned cattle."
+      },
+      {
+        "name": "Bigo bya Mugenyi",
+        "kind": "History",
+        "text": "Ancient earthworks linked in tradition to the Bachwezi."
+      }
+    ]
+  },
+  {
+    "group": "East",
+    "items": [
+      {
+        "name": "Mabira Forest",
+        "kind": "Forest",
+        "text": "Rainforest with walking trails and a zip line, beside the road from Kampala to Jinja."
+      },
+      {
+        "name": "Itanda Falls",
+        "kind": "River",
+        "text": "Powerful rapids on the Nile below Jinja."
+      },
+      {
+        "name": "Nyero rock paintings",
+        "kind": "History",
+        "text": "Red and white geometric art on granite shelters near Kumi."
+      },
+      {
+        "name": "Ssezibwa Falls",
+        "kind": "Waterfall",
+        "text": "A sacred waterfall in Buganda culture, about an hour east of Kampala."
+      }
+    ]
+  }
+]

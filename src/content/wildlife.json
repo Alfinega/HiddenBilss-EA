@@ -1,0 +1,205 @@
+[
+  {
+    "name": "Mountain gorilla",
+    "img": "mountain-gorilla-eating-leaves",
+    "places": [
+      "Bwindi",
+      "Mgahinga"
+    ]
+  },
+  {
+    "name": "Golden monkey",
+    "img": "golden-monkey-in-bamboo",
+    "places": [
+      "Mgahinga"
+    ]
+  },
+  {
+    "name": "Chimpanzee",
+    "img": "chimpanzee-portrait",
+    "places": [
+      "Queen Elizabeth"
+    ]
+  },
+  {
+    "name": "L'Hoest's monkey",
+    "img": "lhoests-monkey",
+    "places": [
+      "Mgahinga"
+    ]
+  },
+  {
+    "name": "Lion",
+    "img": "lioness-resting-in-tree",
+    "places": [
+      "Queen Elizabeth"
+    ]
+  },
+  {
+    "name": "Leopard",
+    "img": "leopard-sitting",
+    "places": [
+      "Queen Elizabeth"
+    ]
+  },
+  {
+    "name": "Spotted hyena",
+    "img": "spotted-hyena",
+    "places": [
+      "Queen Elizabeth"
+    ]
+  },
+  {
+    "name": "Elephant",
+    "img": "elephant-swimming",
+    "places": [
+      "Queen Elizabeth",
+      "Murchison Falls"
+    ]
+  },
+  {
+    "name": "Buffalo",
+    "img": "cape-buffalo",
+    "places": [
+      "Queen Elizabeth",
+      "Murchison Falls"
+    ]
+  },
+  {
+    "name": "Hippo",
+    "img": "hippo-splashing",
+    "places": [
+      "Murchison Falls",
+      "Queen Elizabeth"
+    ]
+  },
+  {
+    "name": "Nile crocodile",
+    "img": "nile-crocodile-on-bank",
+    "places": [
+      "Murchison Falls"
+    ]
+  },
+  {
+    "name": "Giraffe",
+    "img": "two-giraffes-touching",
+    "places": [
+      "Murchison Falls",
+      "Lake Mburo",
+      "Pian Upe"
+    ]
+  },
+  {
+    "name": "Zebra",
+    "img": "zebras-facing-camera",
+    "places": [
+      "Lake Mburo"
+    ]
+  },
+  {
+    "name": "Eland",
+    "img": "eland-under-trees",
+    "places": [
+      "Lake Mburo"
+    ]
+  },
+  {
+    "name": "Roan antelope",
+    "img": "roan-antelope",
+    "places": [
+      "Pian Upe"
+    ]
+  },
+  {
+    "name": "Topi",
+    "img": "topi-pair",
+    "places": [
+      "Queen Elizabeth"
+    ]
+  },
+  {
+    "name": "Uganda kob",
+    "img": "uganda-kob-portrait",
+    "places": [
+      "Queen Elizabeth",
+      "Toro-Semliki",
+      "Murchison Falls"
+    ]
+  },
+  {
+    "name": "Waterbuck",
+    "img": "waterbuck-males",
+    "places": [
+      "Queen Elizabeth",
+      "Murchison Falls"
+    ]
+  },
+  {
+    "name": "Warthog",
+    "img": "warthog",
+    "places": [
+      "Murchison Falls"
+    ]
+  },
+  {
+    "name": "Leopard tortoise",
+    "img": "leopard-tortoise",
+    "places": [
+      "Pian Upe"
+    ]
+  },
+  {
+    "name": "Shoebill",
+    "img": "shoebill-head",
+    "places": [
+      "Toro-Semliki"
+    ]
+  },
+  {
+    "name": "Grey crowned crane",
+    "img": "grey-crowned-crane",
+    "places": [
+      "Bwindi"
+    ]
+  },
+  {
+    "name": "Ostrich",
+    "img": "ostriches-in-grassland",
+    "places": [
+      "Pian Upe"
+    ]
+  },
+  {
+    "name": "Sunbirds",
+    "img": "red-chested-sunbird",
+    "places": [
+      "Bwindi"
+    ]
+  },
+  {
+    "name": "Bee-eaters",
+    "img": "bee-eater-on-twig",
+    "places": [
+      "Bwindi"
+    ]
+  },
+  {
+    "name": "Great egret",
+    "img": "great-egret",
+    "places": [
+      "Murchison Falls"
+    ]
+  },
+  {
+    "name": "Hadada ibis",
+    "img": "hadada-ibis",
+    "places": []
+  },
+  {
+    "name": "Vultures",
+    "img": "vulture-on-road",
+    "places": [
+      "Pian Upe"
+    ]
+  }
+]

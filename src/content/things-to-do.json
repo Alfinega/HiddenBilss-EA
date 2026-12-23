@@ -1,0 +1,330 @@
+[
+  {
+    "slug": "gorilla-trekking",
+    "title": "Gorilla trekking in Uganda",
+    "short": "Gorilla trekking",
+    "img": "gorilla-face-close-up",
+    "parks": [
+      "bwindi-impenetrable",
+      "mgahinga-gorilla"
+    ],
+    "trips": [
+      "bwindi-gorilla-trek-3-days",
+      "uganda-honeymoon-safari-7-days",
+      "best-of-western-uganda-10-days"
+    ],
+    "answer": "Gorilla trekking in Uganda costs US$800 per permit for visitors living outside the country, or US$600 in April, May and November. You need to be at least 15, you walk with rangers in a group of up to eight, and you spend up to one hour with the gorillas once you find them.",
+    "body": [
+      {
+        "heading": "How the day runs",
+        "text": "You check in at the park office at about 7.30 in the morning with your passport. Rangers explain the rules and put people into groups. Trackers have gone ahead to find where the gorillas slept, so your guide walks with a direction rather than a guess."
+      },
+      {
+        "heading": "The rules that protect them",
+        "text": "Gorillas can catch human illness. Stay home if you are sick, wear a mask when asked, and keep the distance your ranger sets. No flash, no eating near them, and no reaching out, even when a young one is curious."
+      },
+      {
+        "heading": "What to wear",
+        "text": "Long trousers, long sleeves, boots with grip, gaiters or long socks, a rain jacket and light gardening gloves for the nettles. Bring two litres of water and hire a porter."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How far ahead should I book gorilla permits?",
+        "a": "Four to six months ahead for June to September and December to February. Permits are named, paid for in advance and limited per group each day."
+      },
+      {
+        "q": "What is the minimum age for gorilla trekking?",
+        "a": "Fifteen. The park can ask for proof."
+      },
+      {
+        "q": "What is the gorilla habituation experience?",
+        "a": "A longer visit with a group that is still getting used to people. It costs US$1,800 for visitors living outside Uganda under the 2027 to 2028 tariff."
+      }
+    ]
+  },
+  {
+    "slug": "chimpanzee-tracking",
+    "title": "Chimpanzee tracking in Kyambura Gorge",
+    "short": "Chimpanzees",
+    "img": "chimpanzee-calling",
+    "parks": [
+      "queen-elizabeth"
+    ],
+    "trips": [
+      "queen-elizabeth-safari-4-days",
+      "best-of-western-uganda-10-days"
+    ],
+    "answer": "Kyambura Gorge is a strip of rainforest sunk into the savanna of Queen Elizabeth National Park, with a small group of chimpanzees living in it. Tracking costs US$240 for visitors living outside Uganda, and the minimum age is 12.",
+    "body": [
+      {
+        "heading": "What it feels like",
+        "text": "You walk down from open grassland into shade and the temperature drops. You usually hear them first. A few hoots build into screaming, then the branches shake."
+      },
+      {
+        "heading": "How likely you are to see them",
+        "text": "The group is small and the gorge is steep, so you may only hear them. Go for the setting and treat a clear view as a bonus."
+      },
+      {
+        "heading": "Photographing them",
+        "text": "The forest is dark and they move. Use a fast lens, raise your ISO, and never use flash."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can you see gorillas and chimpanzees on one trip?",
+        "a": "Yes. Kyambura is on the way from Queen Elizabeth to Bwindi. Plan at least five days."
+      },
+      {
+        "q": "How hard is the walk?",
+        "a": "Moderate. The way in and out of the gorge is steep, and the floor can be muddy."
+      }
+    ]
+  },
+  {
+    "slug": "golden-monkeys",
+    "title": "Golden monkey tracking in Mgahinga",
+    "short": "Golden monkeys",
+    "img": "golden-monkey-face",
+    "parks": [
+      "mgahinga-gorilla"
+    ],
+    "trips": [
+      "mgahinga-volcanoes-golden-monkeys-4-days"
+    ],
+    "answer": "Mgahinga is the only place in Uganda to track golden monkeys, a bright orange primate that lives in bamboo on the Virunga volcanoes. Tracking costs US$60 plus US$40 park entry for visitors living outside Uganda, and usually takes a morning.",
+    "body": [
+      {
+        "heading": "Where they live",
+        "text": "They follow the bamboo. When new shoots come up after rain they feed low and sit still, which is the best time to photograph them."
+      },
+      {
+        "heading": "What to expect",
+        "text": "Rangers find the group and you stay with them for about an hour. They are quick, curious and rarely alone. Look up for falling stems."
+      },
+      {
+        "heading": "Make it two days",
+        "text": "Pair it with the Batwa Trail or a climb up Mount Gahinga, or a gorilla trek in Bwindi or Mgahinga."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is golden monkey tracking hard?",
+        "a": "It is easier than a gorilla trek. The lower slopes are gentle, though the altitude can slow you down."
+      },
+      {
+        "q": "Can you spend longer with golden monkeys?",
+        "a": "Yes. A habituation visit costs US$100 for visitors living outside Uganda."
+      }
+    ]
+  },
+  {
+    "slug": "boat-safaris",
+    "title": "Boat safaris on the Nile and Kazinga Channel",
+    "short": "Boat safaris",
+    "img": "elephant-swimming",
+    "parks": [
+      "queen-elizabeth",
+      "murchison-falls",
+      "lake-mburo"
+    ],
+    "trips": [
+      "murchison-falls-safari-3-days",
+      "queen-elizabeth-safari-4-days",
+      "lake-mburo-family-safari-3-days"
+    ],
+    "answer": "Uganda's two classic boat safaris are the Kazinga Channel in Queen Elizabeth National Park, best for elephants and hippos, and the Nile trip to the foot of Murchison Falls. The Uganda Wildlife Authority launch costs US$30 on each for visitors living outside Uganda.",
+    "body": [
+      {
+        "heading": "Kazinga for animals",
+        "text": "The channel joins two lakes, and in dry weather everything comes to its banks. Trips last around two hours."
+      },
+      {
+        "heading": "The Nile for drama",
+        "text": "You motor upstream past hippos and crocodiles for about an hour until the falls come into view. The return is quicker because the river does the work."
+      },
+      {
+        "heading": "The delta for shoebill",
+        "text": "Smaller boats explore the papyrus where the Nile enters Lake Albert. Start at sunrise and bring patience."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Which side of the boat should I sit on?",
+        "a": "Ask your guide on the day. On the Nile trip most animals are usually along one bank on the way up, and the boat turns to give both sides a view."
+      },
+      {
+        "q": "Are the boats safe around hippos?",
+        "a": "Crews keep their distance and know the channels. Sit when asked and keep your arms inside."
+      }
+    ]
+  },
+  {
+    "slug": "game-drives",
+    "title": "Game drives in Uganda",
+    "short": "Game drives",
+    "img": "lion-yawning-in-tree",
+    "parks": [
+      "murchison-falls",
+      "queen-elizabeth",
+      "lake-mburo",
+      "toro-semliki",
+      "pian-upe"
+    ],
+    "trips": [
+      "murchison-falls-safari-3-days",
+      "queen-elizabeth-safari-4-days",
+      "pian-upe-karamoja-safari-4-days"
+    ],
+    "answer": "The best all-round game drives in Uganda are on the north bank of Murchison Falls National Park, for giraffe, elephant and buffalo, and in Queen Elizabeth National Park, for lion and leopard. Go at first light. Park entry is US$35 to US$45 a day for adults living outside Uganda.",
+    "body": [
+      {
+        "heading": "Which park for which animal",
+        "text": "Giraffe: Murchison Falls. Tree-climbing lions: Queen Elizabeth. Zebra and eland: Lake Mburo. Roan antelope and ostrich: Pian Upe. No single park has everything, which is a good reason to visit two."
+      },
+      {
+        "heading": "Morning or evening",
+        "text": "Mornings are cooler and cats are often still moving. Evenings have the better light. Midday is for lunch, a nap or a boat."
+      },
+      {
+        "heading": "On the track",
+        "text": "Stay in the vehicle unless your ranger says otherwise, keep voices low, and let your guide decide when to move closer. Animals that feel crowded leave."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Are game drives in Uganda private?",
+        "a": "On our trips you travel in your own vehicle. Parks are open to others, but queues at a sighting are rare compared with busier safari countries."
+      },
+      {
+        "q": "Can you do a night game drive?",
+        "a": "In some places, with a ranger and a permit. Lake Mburo is a good choice for leopard, bushbaby and hyena after dark."
+      }
+    ]
+  },
+  {
+    "slug": "birding",
+    "title": "Birding in Uganda",
+    "short": "Birding",
+    "img": "shoebill-calling",
+    "parks": [
+      "toro-semliki",
+      "semuliki",
+      "bwindi-impenetrable",
+      "murchison-falls"
+    ],
+    "trips": [
+      "semuliki-hot-springs-shoebill-4-days",
+      "murchison-falls-safari-3-days"
+    ],
+    "answer": "Uganda has recorded more than 1,000 bird species in a country about the size of the United Kingdom. The birds people travel for are the shoebill, the grey crowned crane, and the Albertine Rift endemics found in the forests of the south-west.",
+    "body": [
+      {
+        "heading": "Finding a shoebill",
+        "text": "Mabamba Swamp near Entebbe is the most reliable place and works as a half-day before a flight. Toro-Semliki on Lake Albert and the Nile delta at Murchison Falls are good alternatives."
+      },
+      {
+        "heading": "Forest specials",
+        "text": "Bwindi has most of Uganda's Albertine Rift endemics. Semuliki brings Central African species over the border. Both reward a specialist guide and an unhurried walk."
+      },
+      {
+        "heading": "When to come",
+        "text": "Resident birds are here all year. Northern migrants arrive from about November to April."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Do I need a specialist bird guide?",
+        "a": "For a general safari, no. For endemics or a target list, yes, because much of forest birding is done by ear. Send us your list."
+      },
+      {
+        "q": "What is Uganda's national bird?",
+        "a": "The grey crowned crane, which also appears on the flag."
+      }
+    ]
+  },
+  {
+    "slug": "culture",
+    "title": "Batwa and Karamojong cultural visits",
+    "short": "Culture",
+    "img": "batwa-dance-ngarama-cave",
+    "parks": [
+      "mgahinga-gorilla",
+      "bwindi-impenetrable",
+      "pian-upe"
+    ],
+    "trips": [
+      "mgahinga-volcanoes-golden-monkeys-4-days",
+      "pian-upe-karamoja-safari-4-days"
+    ],
+    "answer": "The best cultural visits in Uganda are led by the people themselves. In Mgahinga, Batwa guides walk visitors through their ancestral forest on the Batwa Trail, which costs US$80 including park entry. Near Pian Upe, Karamojong families welcome visitors by arrangement.",
+    "body": [
+      {
+        "heading": "The Batwa",
+        "text": "The Batwa lived in these forests as hunters and gatherers until the parks were created in the early 1990s and they were moved out. A visit should make room for that history as well as the songs."
+      },
+      {
+        "heading": "The Karamojong",
+        "text": "Cattle shape life in Karamoja. Homesteads are ringed with woven branches, and grain is still ground by hand on stone."
+      },
+      {
+        "heading": "Women's craft and cooking in Buhoma",
+        "text": "Beside Bwindi, women's groups teach basket weaving, sewing and Bakiga cooking. You pick vegetables, cook together and eat what you made."
+      },
+      {
+        "heading": "How to be a good guest",
+        "text": "Go with a local guide, agree the fee openly, ask before every portrait, and buy directly from the person who made the thing you like."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Where does the money go?",
+        "a": "Ask, and expect a clear answer. We suggest visits where fees are agreed with the community and paid to them."
+      },
+      {
+        "q": "Can children join?",
+        "a": "Yes. Fire-making and dancing hold attention well. The Batwa Trail is a walk of several hours, so consider how far they can manage."
+      }
+    ]
+  },
+  {
+    "slug": "honeymoons",
+    "title": "Honeymoon safaris in Uganda",
+    "short": "Honeymoons",
+    "img": "sunset-lounger",
+    "parks": [
+      "lake-mburo",
+      "queen-elizabeth",
+      "bwindi-impenetrable"
+    ],
+    "trips": [
+      "uganda-honeymoon-safari-7-days",
+      "pian-upe-karamoja-safari-4-days"
+    ],
+    "answer": "Uganda suits couples who want an adventure and proper rest in the same week. Six to eight days is enough for a gorilla trek, a boat safari and two or three nights with nothing booked. Stay two nights in each place, and fly one leg if the budget allows.",
+    "body": [
+      {
+        "heading": "Pace it",
+        "text": "Put the gorilla trek in the middle, not on day two. Follow it with a slow day."
+      },
+      {
+        "heading": "Private by default",
+        "text": "Travelling in your own vehicle means you stop for a leopard for as long as you like, or skip the dawn drive with no apology."
+      },
+      {
+        "heading": "Tell the lodge",
+        "text": "Small things like a table outside or a warm bath after the trek need a day's notice. Tell us once and we pass it on."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How long should a Uganda honeymoon be?",
+        "a": "Seven days is a good balance. Add two or three if you want more slow days."
+      },
+      {
+        "q": "Is Uganda expensive for couples?",
+        "a": "Gorilla permits are the big fixed cost, at US$800 each. Travelling in April, May or November saves a couple US$400."
+      }
+    ]
+  }
+]
