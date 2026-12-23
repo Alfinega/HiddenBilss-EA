@@ -9,3 +9,7 @@
 - **V-HB-007 VERIFIED.** Build with a test domain gives index tags, canonicals, 46-page sitemap, WhatsApp links.
 - **V-HB-008 BLOCKED.** Google Rich Results and PageSpeed need a public address.
 - **V-HB-009 BLOCKED.** Photos from Wikimedia Commons. The workspace network does not allow the site.
+
+## 2026-12-23, after launch (C-HB-002)
+- **V-HB-010 VERIFIED.** Production deployment dpl_63664HxwTCCKsxLvT1etHAUbZjqv READY; home page opened in a browser at https://hidden-bliss.vercel.app.
+- **V-HB-011 FAILED, then fixed.** First push of C-HB-002 was rejected because the local `alffy` was stale. Nothing was lost. Pushed again from `hidden-bliss-site`.
