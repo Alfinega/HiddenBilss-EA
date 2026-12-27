@@ -74,3 +74,9 @@ Asked for by Mullo ("upload the site and do everything"). Done in his Chrome, si
 No files changed. In Mullo's Chrome, signed in to the client's Google account, at his request.
 - Sitemap submitted again for the domain property hiddenblissea.com. Indexing requested for the home page.
 - Google Business Profile read only, nothing changed: "Hidden Bliss EA", verified, category Tours, Kulambilo road, Kisaasi, Monday to Friday 09:00 to 17:00, phone, WhatsApp, website and description filled. Social profiles and service area are empty.
+
+## C-HB-012, 2026-12-27, address on the website
+Mullo asked for the client's address, as listed on their Google Business Profile, to be shown.
+- `src/site.json`: Kulambilo Road, Kisaasi, Kampala. "Kampala" was added by Claude: the profile stops at Kisaasi. `src/parts/contact.php` now shows the address too. All pages rebuilt.
+- 51 changed files uploaded to the client's cPanel. Check V-HB-029.
+- Not done: mailboxes, database user and dashboard login. Claude does not create or type passwords, so Mullo does this step.

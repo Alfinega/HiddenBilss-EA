@@ -45,3 +45,5 @@
 - **V-HB-027 NOT VERIFIED.** Database user, dashboard setup, both forms and real mail on the live site. Amends V-HB-021: PostgreSQL and the PHP extension are present.
 
 - **V-HB-028 VERIFIED.** Search Console: sitemap status Success, 50 pages found (it was 46 errors). "Indexing requested" shown for the home page. NOT VERIFIED: that Google has indexed it. Its last crawl, 26 December, saw the old noindex tag.
+
+- **V-HB-029 VERIFIED.** All 50 sitemap pages on hiddenblissea.com show the address in the footer and in the business data.

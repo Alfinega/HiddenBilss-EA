@@ -34,3 +34,5 @@
 - 2026-12-27, T-HB-015 partly done (C-HB-010): site uploaded, database created. Left: admin@ and system@, database user, dashboard setup, real test of both forms.
 - [x] T-HB-016 Sitemap submitted again and accepted (C-HB-011)
 - T-HB-001: Google Business Profile gives the address as Kulambilo road, Kisaasi. Ask the client before showing it on the website. Social links still missing.
+- [x] T-HB-003 Written permission for the photos: held, according to Mullo (2026-12-27)
+- T-HB-001: address shown (C-HB-012). Only social links are missing.

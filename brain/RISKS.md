@@ -22,3 +22,4 @@
 - **R-HB-015, high, 2026-12-27.** info@hiddenblissea.com does not exist until someone creates it in the client's cPanel. Mail sent to it before then is lost.
 
 - Amendment 2026-12-27: R-HB-011 is closed, the hosting offers PostgreSQL. R-HB-015 is now active: the live site shows info@ before the mailbox exists.
+- Amendment 2026-12-27: R-HB-001 answered by Mullo. He says written permission is held, and that the photos come from the public library of the Uganda Wildlife Authority and the tourism authorities. Claude has not seen the document. Keep a copy with the client's records. R-HB-002 (licence) and R-HB-003 (trip approval) are still open.
