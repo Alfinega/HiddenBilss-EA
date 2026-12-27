@@ -19,3 +19,6 @@ Replaces the file list above where they differ. Build: `php src/build.php`. Word
 
 ## Amendment, 2026-12-27 (C-HB-007)
 Form, then `enquiry.php`, then PostgreSQL (`hb_requests`, `hb_events`), then two emails by SMTP. `app/core.php` holds settings, database and limits. `app/mail.php` holds the emails. `admin/index.php` is the dashboard, with pages in `app/views/`. Settings live in `private/config.php` beside the website folder. `enquiry-config.php` no longer exists.
+
+## Amendment, 2026-12-27 (C-HB-014)
+Emails go by PHP mail when no password is saved, by SMTP when one is. The live site uses PHP mail.

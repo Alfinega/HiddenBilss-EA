@@ -49,3 +49,8 @@
 - **V-HB-029 VERIFIED.** All 50 sitemap pages on hiddenblissea.com show the address in the footer and in the business data.
 
 - **V-HB-030 VERIFIED.** Live dashboard says "The database is connected" and lists requests (none yet). The forwarder info@ to admin@ is listed in cPanel, which closes V-HB-026. NOT VERIFIED: a message actually arriving through it, and both forms.
+
+- **V-HB-031 FAILED, then fixed.** SMTP to mail.hiddenblissea.com: certificate name does not match (C-HB-014). Booking reference missing on screen with a cached script (C-HB-015).
+- **V-HB-032 VERIFIED.** Live site, one enquiry and two bookings: saved, listed in the dashboard, copies in admin@'s inbox. Both thank-you emails to a Gmail address arrived in the inbox, not spam. Second booking showed HB-TUG3Q6 on screen. Closes V-HB-027.
+- **V-HB-033 VERIFIED.** SPF, DKIM and reverse DNS valid in cPanel. Pages, script and style answer with no-cache; pages link the versioned script.
+- **NOT VERIFIED.** Rich Results and PageSpeed (T-HB-010), delivery to Outlook or Yahoo, and SMTP with the corrected server name.

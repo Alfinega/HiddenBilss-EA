@@ -27,3 +27,5 @@
 - **D-HB-021, 2026-12-27.** Cost guide adds up official fees only, one entry per night in a savanna park. No Hidden Bliss prices, because none were supplied.
 
 - **D-HB-022, 2026-12-27.** Public address is info@, chosen by Claude because no name was given. admin@ and system@ stay out of the web pages to cut spam. info@ can be a forwarder to admin@, so it needs no extra password.
+
+- **D-HB-023, 2026-12-27.** Email leaves through the hosting's own mail service, with no password stored on the website. Amends the SMTP part of C-HB-007. If the site moves to another host, set the mail server and password in the dashboard.

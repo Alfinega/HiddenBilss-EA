@@ -84,3 +84,14 @@ Mullo asked for the client's address, as listed on their Google Business Profile
 ## C-HB-013, 2026-12-27, database and dashboard connected on the live site
 No code changed. On the client's cPanel: Mullo created admin@, the database user `hiddkylz_web` and the dashboard login. Claude gave that user access to `hiddkylz_bliss`, added the forwarder info@ to admin@, and connected the dashboard with the password Mullo had entered.
 - Remaining: system@ mailbox, email settings in the dashboard, then real tests of both forms.
+
+## C-HB-014, 2026-12-27, email switched on without a password
+The dashboard refused system@'s password because the default mail server, mail.hiddenblissea.com, is not on the hosting's certificate. Mullo asked not to deal with passwords again.
+- `public/app/mail.php`: with no password saved, the hosting's own mail service sends (PHP mail), still from system@. With one saved, SMTP as before.
+- `public/app/core.php`: `MAIL_HOST` is premium901.web-hosting.com. Used in `public/admin/index.php` and `public/app/views/settings.php`, where the password is now optional.
+- Emails switched on in the live dashboard. Mullo created the system@ mailbox.
+
+## C-HB-015, 2026-12-27, visitors always get the newest files
+Found in the live test: a browser that had visited the old site ran the old `site.js`, so no booking reference showed.
+- `src/layout.php`: script and style addresses carry a version taken from the file's contents. `public/.htaccess`: pages, scripts and styles are checked for changes on every visit. All pages rebuilt and uploaded.
+- Server: upload packages moved to cPanel's trash. The three test requests are marked Spam, not deleted.

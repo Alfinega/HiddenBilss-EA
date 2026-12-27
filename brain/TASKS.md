@@ -37,3 +37,4 @@
 - [x] T-HB-003 Written permission for the photos: held, according to Mullo (2026-12-27)
 - T-HB-001: address shown (C-HB-012). Only social links are missing.
 - 2026-12-27, T-HB-015 now needs only system@, the dashboard's email settings and the real tests. T-HB-017: forwarder made, test message still to send.
+- [x] T-HB-008, T-HB-014, T-HB-015 Live setup and real tests of both forms (V-HB-032)

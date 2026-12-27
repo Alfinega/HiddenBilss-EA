@@ -7,10 +7,13 @@ use PHPMailer\PHPMailer\PHPMailer;
 
 function mailer(array $m): PHPMailer {
     $p = new PHPMailer(true);
-    $p->isSMTP(); $p->Host = $m['host']; $p->Port = (int)$m['port']; $p->SMTPAuth = true;
-    $p->Username = $m['user']; $p->Password = $m['pass'];
-    $p->SMTPSecure = $m['secure'] === 'tls' ? PHPMailer::ENCRYPTION_STARTTLS : PHPMailer::ENCRYPTION_SMTPS;
-    $p->Timeout = 12; $p->getSMTPInstance()->Timelimit = 20; // give up on a mail server that stops answering
+    if ($m['pass'] === '') $p->isMail(); // no password saved: the hosting's own mail service sends it
+    else {
+        $p->isSMTP(); $p->Host = $m['host']; $p->Port = (int)$m['port']; $p->SMTPAuth = true;
+        $p->Username = $m['user']; $p->Password = $m['pass'];
+        $p->SMTPSecure = $m['secure'] === 'tls' ? PHPMailer::ENCRYPTION_STARTTLS : PHPMailer::ENCRYPTION_SMTPS;
+        $p->Timeout = 12; $p->getSMTPInstance()->Timelimit = 20; // give up on a mail server that stops answering
+    }
     $p->CharSet = 'UTF-8'; $p->XMailer = ' ';
     $p->setFrom($m['user'], site()['name']);
     return $p;

@@ -27,8 +27,8 @@
 <link rel="preload" href="/fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin>
 <?= $preload ?>
 
-<link rel="stylesheet" href="/css/site.css">
-<script src="/js/site.js" defer></script>
+<link rel="stylesheet" href="/css/site.css?v=<?= substr(md5_file(__DIR__ . '/../public/css/site.css'), 0, 8) ?>">
+<script src="/js/site.js?v=<?= substr(md5_file(__DIR__ . '/../public/js/site.js'), 0, 8) ?>" defer></script>
 <script type="application/ld+json"><?= $jsonld ?></script>
 </head>
 <body<?= $class ? " class=\"$class\"" : '' ?>>

@@ -5,6 +5,7 @@ error_reporting(E_ALL); ini_set('display_errors', '0'); ini_set('log_errors', '1
 date_default_timezone_set('Africa/Kampala');
 
 const STATUSES = ['new' => 'New', 'replied' => 'Replied', 'confirmed' => 'Confirmed', 'completed' => 'Completed', 'cancelled' => 'Cancelled', 'spam' => 'Spam'];
+const MAIL_HOST = 'premium901.web-hosting.com'; // the name on the hosting's mail certificate; mail.hiddenblissea.com is refused
 const LIVES = ['abroad' => 'Outside Uganda', 'resident' => 'Foreign resident in Uganda', 'eac' => 'East African citizen'];
 
 function e($s): string { return htmlspecialchars((string)$s, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8'); }

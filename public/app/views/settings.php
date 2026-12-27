@@ -13,10 +13,10 @@ $oops = fn(string $p) => $part === $p && $error ? '<p class="notice bad" role="a
 
     <form method="post" action="/admin/?page=settings"><?= token() ?>
       <p><label for="m-user">System email address</label><input id="m-user" name="user" type="email" required value="<?= e($m['user'] ?? "system@$domain") ?>" aria-describedby="m-user-hint"><span class="hint" id="m-user-hint">All website emails are sent from here.</span></p>
-      <p><label for="m-pass">Password of the system address</label><input id="m-pass" name="password" type="password" autocomplete="off"<?= empty($m['pass']) ? ' required' : ' aria-describedby="m-pass-hint"' ?>><?php if (!empty($m['pass'])): ?><span class="hint" id="m-pass-hint">Leave empty to keep the saved one.</span><?php endif ?></p>
+      <p><label for="m-pass">Password of the system address</label><input id="m-pass" name="password" type="password" autocomplete="off" aria-describedby="m-pass-hint"><span class="hint" id="m-pass-hint"><?= empty($m['pass']) ? 'Leave empty to let the hosting send the emails without a password.' : 'Leave empty to keep the saved one.' ?></span></p>
       <p><label for="m-admin">Admin email address</label><input id="m-admin" name="admin" type="email" required value="<?= e($m['admin'] ?? "admin@$domain") ?>" aria-describedby="m-admin-hint"><span class="hint" id="m-admin-hint">Receives a copy of every request. Travellers' replies come here too.</span></p>
       <details<?= $part === 'mail' ? ' open' : '' ?>><summary>Mail server</summary>
-        <p><label for="m-host">Server</label><input id="m-host" name="host" value="<?= e($m['host'] ?? "mail.$domain") ?>"></p>
+        <p><label for="m-host">Server</label><input id="m-host" name="host" value="<?= e($m['host'] ?? MAIL_HOST) ?>"></p>
         <div class="row"><p><label for="m-sec">Security</label><select id="m-sec" name="secure"><option value="ssl">SSL/TLS (port 465)</option><option value="tls"<?= ($m['secure'] ?? '') === 'tls' ? ' selected' : '' ?>>STARTTLS (port 587)</option></select></p>
         <p><label for="m-port">Port</label><input id="m-port" name="port" inputmode="numeric" value="<?= e($m['port'] ?? 465) ?>"></p></div>
       </details>

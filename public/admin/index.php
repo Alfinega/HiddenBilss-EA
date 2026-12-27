@@ -89,7 +89,7 @@ if ($do === 'database') {
 }
 if (empty($c['db'])) view('settings', ['c' => $c, 'domain' => $domain, 'error' => '', 'part' => 'database', 'setup' => true]);
 if ($do === 'mail') {
-    $m = ['user' => $in('user', 150), 'pass' => $secret('password') !== '' ? $secret('password') : ($c['mail']['pass'] ?? ''), 'admin' => $in('admin', 150), 'host' => $in('host') ?: "mail.$domain", 'port' => (int)$in('port', 5) ?: 465, 'secure' => $in('secure', 3) === 'tls' ? 'tls' : 'ssl'];
+    $m = ['user' => $in('user', 150), 'pass' => $secret('password') !== '' ? $secret('password') : ($c['mail']['pass'] ?? ''), 'admin' => $in('admin', 150), 'host' => $in('host') ?: MAIL_HOST, 'port' => (int)$in('port', 5) ?: 465, 'secure' => $in('secure', 3) === 'tls' ? 'tls' : 'ssl'];
     if (!filter_var($m['user'], FILTER_VALIDATE_EMAIL) || !filter_var($m['admin'], FILTER_VALIDATE_EMAIL)) $error = 'Please check the two email addresses.';
     elseif (preg_match('/[^a-z0-9.-]/i', $m['host'])) $error = 'Please check the mail server name.';
     else {
