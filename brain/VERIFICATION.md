@@ -56,3 +56,5 @@
 - **NOT VERIFIED.** Rich Results and PageSpeed (T-HB-010), delivery to Outlook or Yahoo, and SMTP with the corrected server name.
 
 - **V-HB-034 VERIFIED, local only.** 53 pages build. Trip, safari list and team page checked at 1280, 1010 and 390 px: no sideways scroll. "Book now" preselects the new safari in the form. NOT VERIFIED on the live site.
+
+- **V-HB-035 VERIFIED.** Live: all 51 sitemap pages answer 200 with the team link and no noindex. Team page answers 200, noindex, "coming soon". The booking form preselects the new safari and the server accepts it (checked with an empty date, so nothing was saved). Closes the live part of V-HB-034.

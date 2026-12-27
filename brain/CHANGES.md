@@ -104,3 +104,5 @@ Asked for by Mullo. The client sent one itinerary, "Queen Elizabeth Expedition" 
 - `src/pages/team.php`, `src/content/team.json` (empty), menu and footer links. No names were supplied, so none are shown. The page is noindex until the file has people.
 - `src/pages/safaris.php`: "More safaris coming soon".
 - Not yet uploaded: the client's cPanel was signed out.
+
+- Amendment 2026-12-27 to C-HB-016: uploaded to the client's cPanel, 57 files. The site before it was copied to `/home/hiddkylz/backup-before-itinerary-2026-12-27` first.
