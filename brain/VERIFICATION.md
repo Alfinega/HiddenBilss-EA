@@ -35,3 +35,6 @@
 - **V-HB-021 NOT VERIFIED.** The client's own hosting: PostgreSQL, PHP extension, real mail delivery.
 - **V-HB-022 VERIFIED.** 51 pages: links, titles, descriptions, structured data, valid sitemap. Redirects for www, http and index.html on Apache.
 - **V-HB-023 NOT VERIFIED.** Google Rich Results, PageSpeed, and the sitemap in Search Console after upload.
+
+## 2026-12-27, contact details (C-HB-009)
+- **V-HB-024 VERIFIED.** Phone, WhatsApp and email links on all 51 pages, business data, link check 0 problems, axe-core 0 violations. NOT VERIFIED: that the mailbox exists or that the number answers on WhatsApp.

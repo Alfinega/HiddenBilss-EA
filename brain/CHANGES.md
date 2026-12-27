@@ -56,3 +56,9 @@ Asked for by Mullo: a dashboard for all requests, thank-you emails (with a refer
 - Sitemap: photos, and true change dates kept in `src/changed.json`.
 - Business data: other name "Hidden Bliss Adventure" (from the logo) and a booking action. `llms.txt`: contact, booking and every guide answer.
 - `checked` stays 2026-12-23, the last day the tariff was read. Checks V-HB-022, V-HB-023.
+
+## C-HB-009, 2026-12-27, contact details on the website
+Mullo confirmed +256 755 196813 is the client's number and asked for it, and a new email address, on the site.
+- `src/site.json`: phone, WhatsApp and `info@hiddenblissea.com`. They show in the footer, on `/plan/` and `/book/`, in the form fallback and in the business data.
+- Added `src/parts/contact.php`, shared by the plan and booking pages.
+- Decision D-HB-022. Risk R-HB-015. Check V-HB-024. Open: T-HB-017.

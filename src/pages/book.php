@@ -42,6 +42,7 @@
     <p class="note">Please do not send passport or card details here. See <a href="/privacy/">privacy</a>.</p>
   </form>
   <aside>
+    <?= part('contact') ?>
     <h2>What happens next</h2>
     <ol>
       <li>You get a reference number straight away.</li>

@@ -27,3 +27,6 @@
 - [ ] T-HB-015 Set up on the client's cPanel: database, two email accounts, upload, dashboard setup, real test of both forms. BLOCKED from the cloud browser: it cannot reach port 2083 or cpanel.hiddenblissea.com
 - [ ] T-HB-016 Submit the sitemap again in Search Console after upload
 - T-HB-012 is no longer needed: the forms run on the client's cPanel
+
+- [ ] T-HB-017 Create info@hiddenblissea.com (forwarder to admin@) before uploading the site, then send a test email to it
+- T-HB-001: phone, WhatsApp, email and domain received. Address and social links still missing.

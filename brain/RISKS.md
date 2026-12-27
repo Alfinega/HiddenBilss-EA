@@ -18,3 +18,5 @@
 - **R-HB-013, medium, 2026-12-27.** The site is open to search engines while photo permission (R-HB-001) and trip approval (R-HB-003) are still open.
 - **R-HB-014, low, 2026-12-27.** Gorilla group counts and the 95 percent chimpanzee figure come from travel publishers, not the wildlife authority. Both are named on the page.
 - Amendment 2026-12-27: R-HB-004 and R-HB-009 now apply to the Vercel preview only.
+
+- **R-HB-015, high, 2026-12-27.** info@hiddenblissea.com does not exist until someone creates it in the client's cPanel. Mail sent to it before then is lost.

@@ -37,18 +37,7 @@
     <p class="note">We use these details only to reply to you. See <a href="/privacy/">privacy</a>.</p>
   </form>
   <aside>
-<?php if ($whatsapp || $site['phone'] || $site['email']): ?>
-    <h2>Rather talk?</h2>
-    <ul>
-<?php if ($whatsapp): ?>
-      <li><a href="<?= $whatsapp ?>">WhatsApp us</a></li>
-<?php endif; if ($site['phone']): ?>
-      <li><a href="tel:<?= e(str_replace(' ', '', $site['phone'])) ?>">Call <?= e($site['phone']) ?></a></li>
-<?php endif; if ($site['email']): ?>
-      <li><a href="mailto:<?= e($site['email']) ?>"><?= e($site['email']) ?></a></li>
-<?php endif ?>
-    </ul>
-<?php endif ?>
+    <?= part('contact') ?>
     <h2>What happens next</h2>
     <ol>
       <li>We read your message and reply with questions or a first draft.</li>
