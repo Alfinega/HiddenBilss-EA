@@ -4,7 +4,7 @@
   <div><dt>Route</dt><dd><?= e($t['route']) ?></dd></div>
   <div><dt>Good for</dt><dd><?= e($t['best']) ?></dd></div>
 </dl>
-<p class="acts"><a class="btn" href="/book/?trip=<?= $t['slug'] ?>">Request to book</a> <a class="btn alt" href="/plan/?trip=<?= $t['slug'] ?>">Ask a question</a></p>
+<p class="acts"><a class="btn" href="/book/?trip=<?= $t['slug'] ?>">Book now</a> <a class="btn alt" href="/plan/?trip=<?= $t['slug'] ?>">Ask a question</a></p>
 <?php $more = ob_get_clean() ?>
 <?= part('intro', ['trail' => $trail, 'heading' => $t['title'], 'answer' => $t['answer'], 'picture' => $t['img'], 'more' => $more]) ?>
 
@@ -35,17 +35,17 @@
     <?= part('sources', ['sources' => [$common['tariff']]]) ?>
     <div class="inc">
       <div>
-        <h2>Usually included</h2>
+        <h2><?= isset($t['included']) ? 'Included' : 'Usually included' ?></h2>
         <ul>
-<?php foreach ($common['included'] as $x): ?>
+<?php foreach ($t['included'] ?? $common['included'] as $x): ?>
           <li><?= e($x) ?></li>
 <?php endforeach ?>
         </ul>
       </div>
       <div>
-        <h2>Usually extra</h2>
+        <h2><?= isset($t['extra']) ? 'Not included' : 'Usually extra' ?></h2>
         <ul>
-<?php foreach ($common['extra'] as $x): ?>
+<?php foreach ($t['extra'] ?? $common['extra'] as $x): ?>
           <li><?= e($x) ?></li>
 <?php endforeach ?>
         </ul>

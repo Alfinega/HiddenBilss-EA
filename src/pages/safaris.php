@@ -14,5 +14,9 @@
     </div>
   </div>
   <?= part('trips', ['trips' => $safaris]) ?>
+  <div class="soon">
+    <h2>More safaris coming soon</h2>
+    <p>We are adding new routes. If you already have one in mind, <a href="/plan/">tell us about it</a> and we will plan it with you.</p>
+  </div>
 </section>
 <?= part('call') ?>

@@ -7,3 +7,4 @@
 - **S-HB-004** 2026-12-23, commit 29ea83d on `alffy`: last version with the Python build.
 - **S-HB-005** 2026-12-27, commit eaf4de2 on `alffy`: first version with the dashboard live on hiddenblissea.com. The site before it is on the server in `backup-old-site-2026-12-27`.
 - **S-HB-006** 2026-12-27, the commit that adds C-HB-015 on `alffy`: first fully working live version.
+- **S-HB-007** 2026-12-27, branch `backup-2026-12-27` (commit 0c1ddb5): the site before the client's itinerary.

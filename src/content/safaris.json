@@ -1,5 +1,90 @@
 [
   {
+    "slug": "queen-elizabeth-expedition-4-days",
+    "title": "Queen Elizabeth Expedition, 4 days via Fort Portal",
+    "days": 4,
+    "need": "Wonder",
+    "parks": [
+      "semuliki",
+      "queen-elizabeth"
+    ],
+    "img": "elephants-kazinga-channel",
+    "route": "Entebbe, Fort Portal, Semuliki, Queen Elizabeth and back",
+    "line": "Crater lakes, boiling springs, then lions and hippos in one loop.",
+    "answer": "This four-day loop starts at Entebbe Airport and takes in Fort Portal, the Sempaya hot springs in Semuliki National Park, and Queen Elizabeth National Park. You see caves and crater lakes, watch eggs boil in a natural spring, take game drives and ride a boat among hippos on the Kazinga Channel.",
+    "best": "Active travellers who want culture, hot springs and big game in a short trip",
+    "gallery": [
+      "sempaya-male-spring",
+      "lion-yawning-in-tree"
+    ],
+    "plan": [
+      {
+        "title": "Entebbe Airport to Fort Portal",
+        "text": "Your driver-guide meets you at the airport and drives you west to Fort Portal, Uganda's tourism city. As time allows, visit the Amabeere ga Nyinamwiru caves, the crater lakes and the palace of the Tooro Kingdom. Breakfast, lunch and dinner are included.",
+        "night": "Kalya Courts, Fort Portal, or similar"
+      },
+      {
+        "title": "Sempaya hot springs",
+        "text": "Take a guided walk to the male and female springs in Semuliki National Park, where the water is hot enough to boil an egg. Then drive south to Queen Elizabeth National Park. All meals are included.",
+        "night": "Kazinga Wilderness Safari Camp, or similar"
+      },
+      {
+        "title": "Game drive, Ishasha and the Kazinga Channel",
+        "text": "Start early to look for buffalo, elephants and antelope. Visit the Ishasha sector, known for lions that rest in trees, and take a boat on the Kazinga Channel for hippos and water birds. It is a full day with long drives between the two parts of the park. All meals are included.",
+        "night": "Kazinga Wilderness Safari Camp, or similar"
+      },
+      {
+        "title": "Morning game drive and back to Entebbe",
+        "text": "One more early drive, then the road home through Mbarara, with lunch on the way and a stop at the equator in Kayabwe. We drop you at Entebbe International Airport.",
+        "night": ""
+      }
+    ],
+    "permits": [
+      {
+        "item": "Semuliki entry, per adult for 24 hours",
+        "price": "US$35"
+      },
+      {
+        "item": "Queen Elizabeth entry, per adult for 24 hours",
+        "price": "US$40"
+      },
+      {
+        "item": "Kazinga Channel launch",
+        "price": "US$30"
+      }
+    ],
+    "included": [
+      "Airport pick-up and drop-off",
+      "Park fees for visitors living outside Uganda",
+      "The activities in the plan, unless marked optional",
+      "Accommodation as listed, or similar",
+      "A professional driver-guide and all transport",
+      "Meals as listed for each day, and drinking water",
+      "Taxes"
+    ],
+    "extra": [
+      "International flights",
+      "Extra nights before or after the tour, which we can arrange",
+      "Tips. A guideline is US$10 per person per day",
+      "Souvenirs, travel insurance and visa fees",
+      "Any government increase in taxes or park fees"
+    ],
+    "faqs": [
+      {
+        "q": "What time should our flight home be?",
+        "a": "Late in the evening. The drive from Queen Elizabeth National Park to Entebbe takes most of the day, so plan a late flight or let us arrange an extra night near the airport."
+      },
+      {
+        "q": "Can we do this trip at a slower pace?",
+        "a": "Yes. A fifth day lets you see Ishasha without rushing and gives you more time around Fort Portal. Tell us when you write to us."
+      },
+      {
+        "q": "Will we see tree-climbing lions?",
+        "a": "Often, but not always. Ishasha is the best place in Uganda to look, and hot, dry days give the best chance."
+      }
+    ]
+  },
+  {
     "slug": "bwindi-gorilla-trek-3-days",
     "title": "3-day gorilla trek in Bwindi",
     "days": 3,

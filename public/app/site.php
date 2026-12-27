@@ -5,6 +5,7 @@ return array (
   'tagline' => 'Travel is remedy',
   'trips' => 
   array (
+    'queen-elizabeth-expedition-4-days' => 'Queen Elizabeth Expedition, 4 days via Fort Portal',
     'bwindi-gorilla-trek-3-days' => '3-day gorilla trek in Bwindi',
     'murchison-falls-safari-3-days' => '3-day Murchison Falls safari',
     'lake-mburo-family-safari-3-days' => '3-day family safari at Lake Mburo',

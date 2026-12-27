@@ -38,3 +38,5 @@
 - T-HB-001: address shown (C-HB-012). Only social links are missing.
 - 2026-12-27, T-HB-015 now needs only system@, the dashboard's email settings and the real tests. T-HB-017: forwarder made, test message still to send.
 - [x] T-HB-008, T-HB-014, T-HB-015 Live setup and real tests of both forms (V-HB-032)
+- [ ] T-HB-018 Back up the live site, upload C-HB-016, test on hiddenblissea.com
+- [ ] T-HB-019 From the client: team names, roles, photos; who owns the itinerary; price; the other itineraries

@@ -90,6 +90,7 @@
       </ul>
       <h2>More</h2>
       <ul>
+        <li><a href="/team/">Our team</a></li>
         <li><a href="/questions/">Questions</a></li>
         <li><a href="/gallery/">Photos</a></li>
         <li><a href="/privacy/">Privacy</a></li>

@@ -95,3 +95,12 @@ The dashboard refused system@'s password because the default mail server, mail.h
 Found in the live test: a browser that had visited the old site ran the old `site.js`, so no booking reference showed.
 - `src/layout.php`: script and style addresses carry a version taken from the file's contents. `public/.htaccess`: pages, scripts and styles are checked for changes on every visit. All pages rebuilt and uploaded.
 - Server: upload packages moved to cPanel's trash. The three test requests are marked Spam, not deleted.
+
+## C-HB-016, 2026-12-27, client's itinerary, team page, book now, coming soon
+Asked for by Mullo. The client sent one itinerary, "Queen Elizabeth Expedition" (4 days).
+- New safari `queen-elizabeth-expedition-4-days`, first in the list. Route, days, hotels, meals and included/excluded lists come from the client. Written in new words. Left out as wrong: "Uganda's biggest park", giraffes, boat past waterfalls, Kalya Courts near Bwindi. Lions are not promised.
+- `src/pages/safari.php`: a safari can now have its own `included` and `extra` lists.
+- `src/parts/call.php`: "Book now" section on every page that had the old one. Trip pages ask "Interested in this safari?", as the client requested.
+- `src/pages/team.php`, `src/content/team.json` (empty), menu and footer links. No names were supplied, so none are shown. The page is noindex until the file has people.
+- `src/pages/safaris.php`: "More safaris coming soon".
+- Not yet uploaded: the client's cPanel was signed out.

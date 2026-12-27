@@ -16,7 +16,7 @@ $out = getenv('OUT') ?: dirname(__DIR__) . '/public';
 $c = fn(string $name) => load(__DIR__ . "/content/$name.json");
 $places = $c('places'); $safaris = $c('safaris'); $activities = $c('things-to-do'); $guides = $c('guides');
 $needs = $c('needs'); $questions = $c('questions'); $sites = $c('sites'); $more_places = $c('more-places');
-$wildlife = $c('wildlife'); $common = $c('common'); $images = $c('images');
+$wildlife = $c('wildlife'); $common = $c('common'); $team = $c('team'); $images = $c('images');
 $outline = trim((string)file_get_contents(__DIR__ . '/uganda.path'));
 
 $base = rtrim($site['url'], '/');
@@ -26,7 +26,7 @@ $whatsapp = $site['whatsapp'] ? 'https://wa.me/' . preg_replace('/\D/', '', $sit
 $all_sites = array_merge(...array_column($sites, 'items'));
 $all_more = array_merge(...array_column($more_places, 'items'));
 $pages = [];
-$shared = compact('site', 'base', 'places', 'safaris', 'activities', 'guides', 'needs', 'questions', 'sites', 'more_places', 'all_sites', 'all_more', 'wildlife', 'common', 'images', 'outline', 'checked', 'whatsapp');
+$shared = compact('site', 'base', 'places', 'safaris', 'activities', 'guides', 'needs', 'questions', 'sites', 'more_places', 'all_sites', 'all_more', 'wildlife', 'common', 'team', 'images', 'outline', 'checked', 'whatsapp');
 
 /* ---------- home ---------- */
 $first = $needs[0]['img'];
@@ -103,6 +103,8 @@ foreach ($guides as $g) {
 $n = $site['name'];
 $single = function (string $template, string $name, array $page) { $page += ['path' => "/$template/", 'trail' => [$name => "/$template/"]]; save_page($page, render("pages/$template", ['trail' => $page['trail']])); };
 $single('about', 'About', ['title' => "About $n: safaris planned around you", 'picture' => 'ranger-at-waterfall', 'type' => 'AboutPage', 'description' => "$n plans safaris in Uganda around what travellers need: awe, quiet, a thrill or time together. See how we plan and what we care about."]);
+// Kept out of search engines until src/content/team.json has people in it: name, role, and optionally photo and about
+$single('team', 'Team', ['title' => "Our team at $n", 'picture' => 'ranger-guide-in-forest', 'type' => 'AboutPage', 'robots' => $team ? '' : 'noindex', 'description' => "Meet the people at $n who plan your Uganda safari and travel with you, and see who you meet along the way."]);
 $single('questions', 'Questions', ['title' => 'Uganda safari questions, answered', 'picture' => 'zebras-in-golden-grass', 'data' => [faq_data("$base/questions/", array_merge(...array_column($questions, 'items')))], 'description' => 'Answers to common Uganda safari questions: cost, how many days you need, the Big Five, food, phone signal, insurance and how to start planning.']);
 $single('gallery', 'Photos', ['title' => "Photos of Uganda's parks, wildlife and people", 'picture' => 'shoebill-calling', 'type' => 'ImageGallery', 'description' => count($images) . ' photographs of Uganda: mountain gorillas, golden monkeys, Murchison Falls, hot springs, tree-climbing lions, Karamojong homesteads and more.']);
 $single('plan', 'Plan a trip', ['title' => 'Plan a Uganda safari', 'picture' => 'table-for-two-at-sunset', 'type' => 'ContactPage', 'description' => "Send $n your rough dates and what you need from a Uganda safari. We reply with a draft route, lodge options and official permit prices."]);

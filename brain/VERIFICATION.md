@@ -54,3 +54,5 @@
 - **V-HB-032 VERIFIED.** Live site, one enquiry and two bookings: saved, listed in the dashboard, copies in admin@'s inbox. Both thank-you emails to a Gmail address arrived in the inbox, not spam. Second booking showed HB-TUG3Q6 on screen. Closes V-HB-027.
 - **V-HB-033 VERIFIED.** SPF, DKIM and reverse DNS valid in cPanel. Pages, script and style answer with no-cache; pages link the versioned script.
 - **NOT VERIFIED.** Rich Results and PageSpeed (T-HB-010), delivery to Outlook or Yahoo, and SMTP with the corrected server name.
+
+- **V-HB-034 VERIFIED, local only.** 53 pages build. Trip, safari list and team page checked at 1280, 1010 and 390 px: no sideways scroll. "Book now" preselects the new safari in the form. NOT VERIFIED on the live site.
