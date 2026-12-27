@@ -62,3 +62,10 @@ Mullo confirmed +256 755 196813 is the client's number and asked for it, and a n
 - `src/site.json`: phone, WhatsApp and `info@hiddenblissea.com`. They show in the footer, on `/plan/` and `/book/`, in the form fallback and in the business data.
 - Added `src/parts/contact.php`, shared by the plan and booking pages.
 - Decision D-HB-022. Risk R-HB-015. Check V-HB-024. Open: T-HB-017.
+
+## C-HB-010, 2026-12-27, new version live on the client's cPanel
+Asked for by Mullo ("upload the site and do everything"). Done in his Chrome, signed in by him.
+- No site code changed. Uploaded only the 77 files that differ from the old zip (commit 2254a75). Tested first: old version plus the package equals `public/` at eaf4de2.
+- Server: old site copied to `/home/hiddkylz/backup-old-site-2026-12-27`. `enquiry-config.php` and the public copy of the old zip moved to cPanel's trash. The package is still at `/home/hiddkylz/hidden-bliss-update.zip`.
+- Created the empty PostgreSQL database `hiddkylz_bliss`. PHP 8.3 with `pdo_pgsql` was already on.
+- Forwarder info@ to admin@ was refused because admin@ does not exist yet. Remaining: T-HB-015, T-HB-017.

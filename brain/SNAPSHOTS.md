@@ -5,3 +5,4 @@
 - **S-HB-002** 2026-12-23, commit 3b853cf on `alffy`: first production deployment.
 - **S-HB-003** 2026-12-23, commit d566136 on `alffy`: last version with the orange theme.
 - **S-HB-004** 2026-12-23, commit 29ea83d on `alffy`: last version with the Python build.
+- **S-HB-005** 2026-12-27, commit eaf4de2 on `alffy`: first version with the dashboard live on hiddenblissea.com. The site before it is on the server in `backup-old-site-2026-12-27`.

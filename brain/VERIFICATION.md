@@ -38,3 +38,8 @@
 
 ## 2026-12-27, contact details (C-HB-009)
 - **V-HB-024 VERIFIED.** Phone, WhatsApp and email links on all 51 pages, business data, link check 0 problems, axe-core 0 violations. NOT VERIFIED: that the mailbox exists or that the number answers on WhatsApp.
+
+## 2026-12-27, live on the client's hosting (C-HB-010)
+- **V-HB-025 VERIFIED.** On https://hiddenblissea.com, by fetching each address: all 50 sitemap pages answer 200, use the real domain, show info@ and carry no noindex. `/app/` answers 403, private and old files 404, unknown pages 404. `/admin/` opens its setup page and wrote `private/` beside the website folder.
+- **V-HB-026 FAILED.** Forwarder info@ to admin@: refused until admin@ exists. Retry.
+- **V-HB-027 NOT VERIFIED.** Database user, dashboard setup, both forms and real mail on the live site. Amends V-HB-021: PostgreSQL and the PHP extension are present.

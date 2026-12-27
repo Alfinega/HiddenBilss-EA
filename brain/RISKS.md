@@ -20,3 +20,5 @@
 - Amendment 2026-12-27: R-HB-004 and R-HB-009 now apply to the Vercel preview only.
 
 - **R-HB-015, high, 2026-12-27.** info@hiddenblissea.com does not exist until someone creates it in the client's cPanel. Mail sent to it before then is lost.
+
+- Amendment 2026-12-27: R-HB-011 is closed, the hosting offers PostgreSQL. R-HB-015 is now active: the live site shows info@ before the mailbox exists.

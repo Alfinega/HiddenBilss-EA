@@ -30,3 +30,5 @@
 
 - [ ] T-HB-017 Create info@hiddenblissea.com (forwarder to admin@) before uploading the site, then send a test email to it
 - T-HB-001: phone, WhatsApp, email and domain received. Address and social links still missing.
+
+- 2026-12-27, T-HB-015 partly done (C-HB-010): site uploaded, database created. Left: admin@ and system@, database user, dashboard setup, real test of both forms.
