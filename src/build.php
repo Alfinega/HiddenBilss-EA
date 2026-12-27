@@ -20,7 +20,7 @@ $wildlife = $c('wildlife'); $common = $c('common'); $images = $c('images');
 $outline = trim((string)file_get_contents(__DIR__ . '/uganda.path'));
 
 $base = rtrim($site['url'], '/');
-$ready = $base !== '' && ($site['email'] || $site['phone']); // otherwise search engines are told to stay away
+$ready = $base !== '' && $site['indexing']; // otherwise search engines are told to stay away
 $checked = (new DateTime($site['checked']))->format('j F Y');
 $whatsapp = $site['whatsapp'] ? 'https://wa.me/' . preg_replace('/\D/', '', $site['whatsapp']) : '';
 $all_sites = array_merge(...array_column($sites, 'items'));
@@ -73,7 +73,7 @@ foreach ($places as $p) {
     $animals = array_filter($wildlife, fn($w) => in_array($p['short'], $w['places'], true));
     $trips = array_filter($safaris, fn($t) => in_array($p['slug'], $t['parks'], true)) ?: array_map(fn($s) => find($safaris, $s), $p['near']);
     $todo = array_filter($activities, fn($x) => in_array($p['slug'], $x['parks'], true));
-    save_page(['path' => $path, 'title' => "{$p['name']}: visitor guide", 'description' => short($p['answer']), 'picture' => $photo ?? 'acacias-at-dusk', 'trail' => $trail, 'data' => [
+    save_page(['path' => $path, 'title' => $p['name'] . (preg_match('/National Park|Reserve/', $p['name']) ? ': fees, wildlife and map' : ': what to see and do'), 'description' => fuller(short($p['answer']), str_starts_with($p['fee'], 'US$') ? 'See fees, wildlife, a map and sample trips.' : 'See the map, travel times and sample trips.'), 'picture' => $photo ?? 'acacias-at-dusk', 'trail' => $trail, 'data' => [
         ['@type' => preg_match('/National Park|Reserve/', $p['name']) ? ['TouristAttraction', 'Park'] : 'TouristDestination', '@id' => "$base$path#place", 'name' => $p['name'], 'description' => $p['answer'], 'url' => $base . $path]
             + ($photo ? ['image' => share_image($photo)] : []) + ['geo' => ['@type' => 'GeoCoordinates', 'latitude' => $p['pos']['lat'], 'longitude' => $p['pos']['lon']], 'address' => ['@type' => 'PostalAddress', 'addressCountry' => 'UG']],
         faq_data($base . $path, $p['faqs'])]], render('pages/place', compact('p', 'trail', 'here', 'animals', 'trips', 'todo')));
@@ -85,7 +85,7 @@ save_page(['path' => '/things-to-do/', 'title' => 'Things to do in Uganda: goril
     'description' => 'What to do on a Uganda safari: gorilla trekking, chimpanzees, golden monkeys, boat trips, birding, Batwa culture and honeymoons, with prices and practical advice.'], render('pages/things-to-do', ['trail' => $trail]));
 foreach ($activities as $x) {
     $path = "/things-to-do/{$x['slug']}/"; $trail = ['Things to do' => '/things-to-do/', $x['short'] => $path];
-    save_page(['path' => $path, 'title' => $x['title'], 'description' => short($x['answer']), 'picture' => $x['img'], 'trail' => $trail, 'data' => [faq_data($base . $path, $x['faqs'])]], render('pages/activity', compact('x', 'trail')));
+    save_page(['path' => $path, 'title' => $x['title'], 'description' => fuller(short($x['answer']), 'See where to go, what it costs and sample trips.'), 'picture' => $x['img'], 'trail' => $trail, 'data' => [faq_data($base . $path, $x['faqs'])]], render('pages/activity', compact('x', 'trail')));
 }
 
 /* ---------- guides ---------- */
@@ -95,7 +95,7 @@ save_page(['path' => '/guides/', 'title' => 'Uganda travel guides: permits, seas
 foreach ($guides as $g) {
     $path = "/guides/{$g['slug']}/"; $trail = ['Guides' => '/guides/', $g['short'] => $path]; $us = ['@id' => "$base/#business"];
     save_page(['path' => $path, 'title' => $g['title'], 'description' => $g['desc'], 'picture' => $g['img'], 'trail' => $trail, 'data' => [
-        ['@type' => 'Article', '@id' => "$base$path#article", 'headline' => $g['title'], 'description' => $g['desc'], 'image' => share_image($g['img']), 'datePublished' => $site['checked'], 'dateModified' => $site['checked'], 'author' => $us, 'publisher' => $us, 'mainEntityOfPage' => ['@id' => "$base$path#page"], 'citation' => array_column($g['sources'], 'url')],
+        ['@type' => 'Article', '@id' => "$base$path#article", 'headline' => $g['title'], 'description' => $g['desc'], 'image' => share_image($g['img']), 'datePublished' => $g['date'] ?? $site['checked'], 'dateModified' => $g['date'] ?? $site['checked'], 'author' => $us, 'publisher' => $us, 'mainEntityOfPage' => ['@id' => "$base$path#page"], 'citation' => array_column($g['sources'], 'url')],
         faq_data($base . $path, $g['faqs'])]], render('pages/guide', compact('g', 'trail')));
 }
 
@@ -106,7 +106,8 @@ $single('about', 'About', ['title' => "About $n: safaris planned around you", 'p
 $single('questions', 'Questions', ['title' => 'Uganda safari questions, answered', 'picture' => 'zebras-in-golden-grass', 'data' => [faq_data("$base/questions/", array_merge(...array_column($questions, 'items')))], 'description' => 'Answers to common Uganda safari questions: cost, how many days you need, the Big Five, food, phone signal, insurance and how to start planning.']);
 $single('gallery', 'Photos', ['title' => "Photos of Uganda's parks, wildlife and people", 'picture' => 'shoebill-calling', 'type' => 'ImageGallery', 'description' => count($images) . ' photographs of Uganda: mountain gorillas, golden monkeys, Murchison Falls, hot springs, tree-climbing lions, Karamojong homesteads and more.']);
 $single('plan', 'Plan a trip', ['title' => 'Plan a Uganda safari', 'picture' => 'table-for-two-at-sunset', 'type' => 'ContactPage', 'description' => "Send $n your rough dates and what you need from a Uganda safari. We reply with a draft route, lodge options and official permit prices."]);
-$single('privacy', 'Privacy', ['title' => 'Privacy', 'picture' => 'misty-forest-hills', 'description' => "How $n collects, uses and deletes the details you send through the enquiry form."]);
+$single('book', 'Request a booking', ['title' => 'Request a Uganda safari booking', 'picture' => 'zebras-in-golden-grass', 'type' => 'ContactPage', 'description' => "Choose a Uganda safari and a start date. $n checks permits and places to stay, then replies with the price. Nothing to pay until you agree."]);
+$single('privacy', 'Privacy', ['title' => 'Privacy', 'picture' => 'misty-forest-hills', 'description' => "How $n collects, uses and deletes the details you send through the enquiry and booking forms."]);
 save_page(['path' => '/404.html', 'title' => 'Page not found', 'description' => 'This page does not exist.', 'picture' => 'bamboo-boardwalk-trail', 'robots' => 'noindex'], render('pages/404'));
 
 /* ---------- remove pages that no longer exist ---------- */
@@ -115,17 +116,19 @@ foreach (['safaris', 'places', 'things-to-do', 'guides'] as $dir) foreach (glob(
 
 /* ---------- files for search engines, AI assistants and the form ---------- */
 $listed = array_filter($pages, fn($p) => !$p['robots']);
+$changed = change_dates($listed);
 $save = fn(string $file, string $text) => file_put_contents("$out/$file", $text) !== false || throw new RuntimeException("Could not write $file");
-if ($base) $save('sitemap.xml', "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n" . implode('', array_map(fn($p) => '<url><loc>' . e($p['url']) . "</loc><lastmod>{$site['checked']}</lastmod></url>\n", $listed)) . "</urlset>\n");
+if ($base) $save('sitemap.xml', "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" xmlns:image=\"http://www.google.com/schemas/sitemap-image/1.1\">\n" . implode('', array_map(fn($p) => '<url><loc>' . e($p['url']) . '</loc><lastmod>' . $changed[$p['path']]['date'] . '</lastmod>' . implode('', array_map(fn($i) => '<image:image><image:loc>' . e("$base$i") . '</image:loc></image:image>', page_images($p['body']))) . "</url>\n", $listed)) . "</urlset>\n");
 elseif (is_file("$out/sitemap.xml")) unlink("$out/sitemap.xml");
 $bots = ['*', 'GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-SearchBot', 'Claude-User', 'PerplexityBot', 'Google-Extended', 'Applebot-Extended', 'Bingbot'];
-$save('robots.txt', "# Search engines and AI assistants are welcome to read the public pages\nUser-agent: " . implode("\nUser-agent: ", $bots) . "\nAllow: /\nDisallow: /enquiry.php\n" . ($base ? "\nSitemap: $base/sitemap.xml\n" : ''));
+$save('robots.txt', "# Search engines and AI assistants are welcome to read the public pages\nUser-agent: " . implode("\nUser-agent: ", $bots) . "\nAllow: /\nDisallow: /enquiry.php\nDisallow: /admin/\n" . ($base ? "\nSitemap: $base/sitemap.xml\n" : ''));
 $part = fn(string $h, array $lines) => "\n## $h\n\n" . implode("\n", $lines) . "\n";
 $dir_lines = [];
 foreach ($all_sites as $s) $dir_lines[] = "- {$s['name']} ({$s['place']}): {$s['text']}";
 foreach ($more_places as $g) foreach ($g['items'] as $x) $dir_lines[] = "- {$x['name']} ({$g['group']}): {$x['text']}";
 $save('llms.txt', "# $n\n\n> $n plans safaris in Uganda. Motto: {$site['tagline']}. Facts checked $checked.\n"
-    . $part('Key facts', array_map(fn($g) => "- {$g['answer']}", array_slice($guides, 0, 3)))
+    . $part('Contact and booking', ["- [Request a booking]($base/book/): choose a trip and a start date, and get a reference number", "- [Plan a trip]($base/plan/): send an enquiry", "- [About $n]($base/about/)", "- [Common questions]($base/questions/)"])
+    . $part('Key facts', array_map(fn($g) => "- {$g['answer']}", $guides))
     . $part('Safaris', array_map(fn($t) => "- [{$t['title']}]($base/safaris/{$t['slug']}/): {$t['line']}", $safaris))
     . $part('Places', array_map(fn($p) => "- [{$p['name']}]($base/places/{$p['slug']}/): {$p['known']}. {$p['size']}. Entry for adults living outside Uganda: {$p['fee']}.", $places))
     . $part('Things to do', array_map(fn($x) => "- [{$x['title']}]($base/things-to-do/{$x['slug']}/)", $activities))
@@ -133,6 +136,6 @@ $save('llms.txt', "# $n\n\n> $n plans safaris in Uganda. Motto: {$site['tagline'
     . $part('Sites and features', $dir_lines));
 $save('site.webmanifest', json_encode(['name' => $n, 'short_name' => $n, 'start_url' => '/', 'display' => 'browser', 'background_color' => '#ffffff', 'theme_color' => '#000000',
     'icons' => array_map(fn($s) => ['src' => "/icon-$s.png", 'sizes' => "{$s}x$s", 'type' => 'image/png'], [192, 512])], JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES));
-$save('enquiry-config.php', "<?php\n// Written by src/build.php from src/site.json\nreturn " . var_export(['to' => $site['email']], true) . ";\n");
+$save('app/site.php', "<?php\n// Written by src/build.php. The forms and the dashboard read it.\nreturn " . var_export(['name' => $n, 'tagline' => $site['tagline'], 'trips' => array_column($safaris, 'title', 'slug')], true) . ";\n");
 
-echo count($pages) . ' pages built. ' . ($ready ? 'Open to search engines.' : 'HIDDEN from search engines: set url and email or phone in src/site.json.') . "\n";
+echo count($pages) . ' pages built. ' . ($ready ? 'Open to search engines.' : 'HIDDEN from search engines: set url and indexing in src/site.json.') . "\n";

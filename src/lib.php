@@ -62,6 +62,25 @@ function short(string $s, int $max = 158): string {
     $cut = mb_substr($s, 0, $max - 1);
     return rtrim(mb_substr($cut, 0, (int)mb_strrpos($cut, ' ')), ',;') . '…';
 }
+/** Add a closing sentence to a short description when there is room for it. */
+function fuller(string $s, string $more, int $max = 158): string {
+    return mb_strlen($s) < 115 && mb_strlen("$s $more") <= $max && !str_ends_with($s, '…') ? "$s $more" : $s;
+}
+/** Largest version of every photo in a page, for the image part of the sitemap. */
+function page_images(string $html): array {
+    preg_match_all('~<img src="(/img/[^"]+\\.webp)"~', $html, $m);
+    return array_values(array_unique($m[1]));
+}
+/** When each page's words last changed, remembered in src/changed.json, so search engines get true dates. */
+function change_dates(array $list): array {
+    $file = __DIR__ . '/changed.json'; $old = is_file($file) ? load($file) : []; $new = []; $today = date('Y-m-d');
+    foreach ($list as $p) {
+        $mark = substr(hash('sha256', $p['title'] . $p['description'] . preg_replace('/\s+/', ' ', strip_tags($p['body']))), 0, 16);
+        $new[$p['path']] = ($old[$p['path']]['mark'] ?? '') === $mark ? $old[$p['path']] : ['mark' => $mark, 'date' => $today];
+    }
+    if (!getenv('OUT') && $new !== $old) file_put_contents($file, json_encode($new, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES));
+    return $new;
+}
 /** Numbered list for search engines. */
 function item_list(array $items, array $extra = []): array {
     return ['@type' => 'ItemList'] + $extra + ['itemListElement' => array_map(fn($i, $x) => ['@type' => 'ListItem', 'position' => $i + 1] + $x, array_keys($items), $items)];
@@ -78,9 +97,10 @@ function save_page(array $p, string $body): void {
     global $out, $pages, $site, $base, $ready;
     $p += ['trail' => [], 'data' => [], 'type' => 'WebPage', 'robots' => '', 'class' => '', 'preload' => ''];
     $url = $base . $p['path'];
-    $org = ['@type' => 'TravelAgency', '@id' => "$base/#business", 'name' => $site['name'], 'slogan' => $site['tagline'], 'url' => "$base/", 'logo' => "$base/img/logo-512.png", 'image' => "$base/img/logo-512.png",
+    $org = ['@type' => 'TravelAgency', '@id' => "$base/#business", 'name' => $site['name'], 'alternateName' => 'Hidden Bliss Adventure', 'slogan' => $site['tagline'], 'url' => "$base/", 'logo' => "$base/img/logo-512.png", 'image' => "$base/img/logo-512.png",
         'description' => 'Safaris in Uganda: gorilla trekking, boat safaris, wildlife and culture.', 'areaServed' => ['@type' => 'Country', 'name' => 'Uganda'],
-        'knowsAbout' => ['Gorilla trekking in Uganda', 'Uganda national parks', 'Boat safaris', 'Birding in Uganda', 'Batwa Trail']];
+        'knowsAbout' => ['Gorilla trekking in Uganda', 'Uganda national parks', 'Boat safaris', 'Birding in Uganda', 'Batwa Trail'],
+        'potentialAction' => ['@type' => 'ReserveAction', 'name' => 'Request a booking', 'target' => "$base/book/"]];
     if ($site['email']) $org['email'] = $site['email'];
     if ($site['phone']) $org['telephone'] = $site['phone'];
     if ($site['address']['city']) $org['address'] = ['@type' => 'PostalAddress', 'streetAddress' => $site['address']['street'], 'addressLocality' => $site['address']['city'], 'addressCountry' => $site['address']['country']];

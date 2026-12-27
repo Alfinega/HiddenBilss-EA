@@ -28,3 +28,10 @@
 
 ## 2026-12-23, cPanel zip (C-HB-006)
 - **V-HB-018 VERIFIED.** Zip unpacked on Apache with PHP: pages, 404 page, no folder listing, caching, form saving, and saved enquiries refused (403) when the folder is inside the public one. Email sending NOT VERIFIED, no address set. Not tested on the client's own cPanel.
+
+## 2026-12-27, dashboard, forms and search (C-HB-007, C-HB-008)
+- **V-HB-019 VERIFIED.** On Apache, PHP 8.3 and PostgreSQL 16 with an encrypted test mail server: setup, wrong and right passwords, both forms, both emails and their From, To and Reply-To, limits, bad input, foreign origin, script text shown as text, search, filters, status, notes, resend, export, delete, sign-out on password change, login guessing, closed folders, mail down, database down and recovery.
+- **V-HB-020 FAILED, then fixed.** Filters lost their values between tabs, a silent mail server could hold a page for minutes, booking details were shown out of order.
+- **V-HB-021 NOT VERIFIED.** The client's own hosting: PostgreSQL, PHP extension, real mail delivery.
+- **V-HB-022 VERIFIED.** 51 pages: links, titles, descriptions, structured data, valid sitemap. Redirects for www, http and index.html on Apache.
+- **V-HB-023 NOT VERIFIED.** Google Rich Results, PageSpeed, and the sitemap in Search Console after upload.

@@ -24,6 +24,7 @@
       <div><dt>By air</dt><dd><?= e($p['air']) ?></dd></div>
       <div><dt>How long to stay</dt><dd><?= e($p['stay']) ?></dd></div>
     </dl>
+    <?= part('guides', ['slug' => $p['slug']]) ?>
   </aside>
 </section>
 

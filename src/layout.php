@@ -86,6 +86,7 @@
         <li><?= e($contact_place) ?></li>
 <?php endif ?>
         <li><a href="/plan/">Plan a trip</a></li>
+        <li><a href="/book/">Request a booking</a></li>
       </ul>
       <h2>More</h2>
       <ul>

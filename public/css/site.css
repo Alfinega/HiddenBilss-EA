@@ -148,3 +148,4 @@ th,td{text-align:left;padding:.75rem 1rem .75rem 0;border-bottom:1px solid var(-
 .mapped .mapside{background:var(--black);display:grid;place-items:center;padding:1.5rem}.mapside .map{max-width:560px}.mapped h1{max-width:14ch}
 .dir>div{margin-bottom:2.25rem}.dir h3{font-size:1.3rem;padding-bottom:.6rem;border-bottom:2px solid var(--forest)}.dir dl{display:grid;grid-template-columns:1fr 1fr;gap:0 3rem;margin:0}.dir dl div{padding:.9rem 0;border-bottom:1px solid var(--line)}.dir dt{font:700 1.05rem/1.4 var(--head);color:var(--forest)}.dir dt span{font:italic 400 .97rem Literata,serif;color:#444;margin-left:.4rem}.dir dd{margin:.2rem 0 0}
 @media(max-width:640px){.dir dl{grid-template-columns:1fr}}
+.acts{display:flex;flex-wrap:wrap;gap:.6rem}.split .btn.alt{background:#fff}.row .checks{align-items:center;margin-bottom:1rem}

@@ -12,3 +12,9 @@
 - **R-HB-009, high, 2026-12-23.** The site is public but enquiries cannot reach anyone: no PHP on Vercel (R-HB-004) and no contact details to fall back on. The form says so honestly and offers "Copy my message". Fix with T-HB-001, then T-HB-012. R-HB-001 (photo permission) now also applies to a public site.
 
 - **R-HB-010, low, 2026-12-23.** Editing HTML in `public/` by hand is lost at the next build. The README says so.
+
+- **R-HB-011, high, 2026-12-27.** The client's hosting may not offer PostgreSQL. Check in cPanel. If not, a hosted PostgreSQL works if the host allows outgoing connections.
+- **R-HB-012, medium, 2026-12-27.** Emails can land in spam without SPF and DKIM. Check Email Deliverability in cPanel.
+- **R-HB-013, medium, 2026-12-27.** The site is open to search engines while photo permission (R-HB-001) and trip approval (R-HB-003) are still open.
+- **R-HB-014, low, 2026-12-27.** Gorilla group counts and the 95 percent chimpanzee figure come from travel publishers, not the wildlife authority. Both are named on the page.
+- Amendment 2026-12-27: R-HB-004 and R-HB-009 now apply to the Vercel preview only.

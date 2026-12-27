@@ -18,3 +18,10 @@
 - **D-HB-014, 2026-12-23.** Replaces the orange in D-HB-003. Both greens come from the logo: #4A9478 (hero, calls to action, map) and #0B3D2E (headings, buttons). Black #000 for the map band, footer and hero text. White for the page, with a very pale green tint (#EDF5F1) behind some panels.
 
 - **D-HB-015, 2026-12-23.** Replaces the Python part of D-HB-002. PHP templates are turned into plain HTML before publishing, instead of running PHP on every visit. Vercel does not run PHP, and plain HTML is faster and safer. The form is the one part that needs PHP on the server.
+
+- **D-HB-016, 2026-12-27.** PostgreSQL, chosen by Mullo. Requests are saved before emails are sent, and fall back to a file if the database is down, so none is lost.
+- **D-HB-017, 2026-12-27.** Ends D-HB-011. A dashboard was written for requests and settings. It does not edit pages. One login.
+- **D-HB-018, 2026-12-27.** First-time setup and forgotten passwords both need a code from a file on the server, so only someone with hosting access can claim the dashboard.
+- **D-HB-019, 2026-12-27.** Replaces the contact condition in D-HB-009. Indexing is now a switch. Main address is hiddenblissea.com. Vercel is a preview only, replacing D-HB-013.
+- **D-HB-020, 2026-12-27.** Thank-you emails never repeat free text, and are limited per address and per hour, so the form cannot be used to send adverts.
+- **D-HB-021, 2026-12-27.** Cost guide adds up official fees only, one entry per night in a savanna park. No Hidden Bliss prices, because none were supplied.

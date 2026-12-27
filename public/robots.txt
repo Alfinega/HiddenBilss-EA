@@ -12,5 +12,6 @@ User-agent: Applebot-Extended
 User-agent: Bingbot
 Allow: /
 Disallow: /enquiry.php
+Disallow: /admin/
 
-Sitemap: https://hiddenblissea.dev.alfinega.com/sitemap.xml
+Sitemap: https://hiddenblissea.com/sitemap.xml

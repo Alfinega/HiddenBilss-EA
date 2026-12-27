@@ -86,6 +86,13 @@
         "name": "Uganda Wildlife Authority conservation tariff, January 2027 to June 2028",
         "url": "https://ugandawildlife.org/wp-content/uploads/2026/10/UWA-Revised-Conservation-Tariff.pdf"
       }
+    ],
+    "for": [
+      "bwindi-impenetrable",
+      "mgahinga-gorilla",
+      "kibale-forest",
+      "gorilla-trekking",
+      "chimpanzee-tracking"
     ]
   },
   {
@@ -133,6 +140,14 @@
         "name": "Uganda Wildlife Authority conservation tariff, January 2027 to June 2028",
         "url": "https://ugandawildlife.org/wp-content/uploads/2026/10/UWA-Revised-Conservation-Tariff.pdf"
       }
+    ],
+    "for": [
+      "kidepo-valley",
+      "murchison-falls",
+      "birding",
+      "game-drives",
+      "rwenzori-mountains",
+      "pian-upe"
     ]
   },
   {
@@ -195,6 +210,11 @@
         "name": "Australian travel advice for Uganda",
         "url": "https://www.smartraveller.gov.au/destinations/africa/uganda"
       }
+    ],
+    "for": [
+      "kampala",
+      "kidepo-valley",
+      "jinja"
     ]
   },
   {
@@ -264,6 +284,268 @@
         "name": "Uganda Wildlife Authority conservation tariff, January 2027 to June 2028",
         "url": "https://ugandawildlife.org/wp-content/uploads/2026/10/UWA-Revised-Conservation-Tariff.pdf"
       }
+    ],
+    "for": [
+      "gorilla-trekking",
+      "bwindi-impenetrable"
     ]
+  },
+  {
+    "slug": "uganda-safari-cost",
+    "title": "What a Uganda safari costs: the fixed fees",
+    "short": "Uganda safari cost",
+    "img": "giraffe-and-kob-by-the-nile",
+    "for": [
+      "murchison-falls",
+      "lake-mburo",
+      "queen-elizabeth",
+      "game-drives",
+      "boat-safaris",
+      "honeymoons"
+    ],
+    "desc": "What a Uganda safari costs in official fees: gorilla permits, park entry and boat trips added up for four sample trips, and what changes the rest of the price.",
+    "answer": "The official fees on a three or four-day Uganda safari come to about US$110 to US$150 per adult in the savanna parks, or US$800 for a gorilla trek. The rest of the price is the vehicle, guide and lodges, which depend on your group size and comfort level.",
+    "table": {
+      "caption": "Official fees per adult living outside Uganda, 2027 to 2028",
+      "head": [
+        "Sample trip",
+        "What the fees cover",
+        "Fees per adult"
+      ],
+      "rows": [
+        [
+          "3-day Bwindi gorilla trek",
+          "One gorilla permit, with entry that day",
+          "US$800, or US$600 in April, May and November"
+        ],
+        [
+          "3-day Murchison Falls safari",
+          "Two 24-hour entries, launch trip, falls hike",
+          "US$135"
+        ],
+        [
+          "3-day Lake Mburo safari",
+          "Two 24-hour entries, boat ride",
+          "US$110"
+        ],
+        [
+          "4-day Queen Elizabeth safari",
+          "Three 24-hour entries, Kazinga Channel launch",
+          "US$150, or US$390 with Kyambura chimpanzees"
+        ]
+      ]
+    },
+    "body": [
+      {
+        "heading": "How we counted",
+        "text": "Park entry is charged per 24 hours, so we counted one entry for each night in a savanna park. Your own total changes if you arrive late, stay longer or add an activity."
+      },
+      {
+        "heading": "What changes the rest of the price",
+        "text": "The vehicle and guide cost the same whether two or six people share them, so larger groups pay less each. Lodges are the biggest choice you make. Distance matters too, because Bwindi and Kidepo are long drives or a paid flight."
+      },
+      {
+        "heading": "Three ways to spend less",
+        "text": "Trek gorillas in April, May or November and save US$200 each. Visit fewer parks and stay longer in each. Travel with friends or family and share the vehicle."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Why does Hidden Bliss not list a price for each trip?",
+        "a": "Because the price depends on your dates, group size and lodges. We quote each trip and show the official fees separately."
+      },
+      {
+        "q": "What is the most expensive part of a Uganda safari?",
+        "a": "For most people it is the gorilla permit, at US$800 for visitors living outside Uganda, followed by lodges."
+      },
+      {
+        "q": "Do children pay less?",
+        "a": "Often, yes. At Lake Mburo, for example, children aged 5 to 15 pay US$20 for 24 hours instead of US$40. Children under 15 cannot trek gorillas."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Uganda Wildlife Authority conservation tariff, January 2027 to June 2028",
+        "url": "https://ugandawildlife.org/wp-content/uploads/2026/10/UWA-Revised-Conservation-Tariff.pdf"
+      }
+    ],
+    "date": "2026-12-27"
+  },
+  {
+    "slug": "bwindi-or-mgahinga",
+    "title": "Bwindi or Mgahinga for gorilla trekking?",
+    "short": "Bwindi or Mgahinga?",
+    "img": "young-gorilla-in-mossy-tree",
+    "for": [
+      "bwindi-impenetrable",
+      "mgahinga-gorilla",
+      "gorilla-trekking",
+      "golden-monkeys"
+    ],
+    "desc": "Bwindi or Mgahinga for gorilla trekking in Uganda? Compare gorilla groups, permit price, travel time and what else to do, with a clear answer for each trip.",
+    "answer": "Choose Bwindi if gorillas are the point of your trip. It has more than 20 gorilla groups used to visitors, so permits are easier to get. Choose Mgahinga if you also want golden monkeys, volcanoes and the Batwa Trail. The gorilla permit costs the same in both.",
+    "table": {
+      "caption": "Bwindi and Mgahinga compared",
+      "head": [
+        "Compare",
+        "Bwindi",
+        "Mgahinga"
+      ],
+      "rows": [
+        [
+          "Gorilla groups used to visitors",
+          "More than 20",
+          "One, called Nyakagezi"
+        ],
+        [
+          "Gorilla permit, visitors living outside Uganda",
+          "US$800, or US$600 in April, May and November",
+          "The same"
+        ],
+        [
+          "Minimum age",
+          "15",
+          "15"
+        ],
+        [
+          "Park size",
+          "321 km²",
+          "About 34 km²"
+        ],
+        [
+          "Drive from Kampala or Entebbe",
+          "8 to 10 hours",
+          "9 to 10 hours"
+        ],
+        [
+          "Also there",
+          "Waterfall walks, forest birds, community visits",
+          "Golden monkeys, three volcanoes, the Batwa Trail"
+        ]
+      ]
+    },
+    "body": [
+      {
+        "heading": "Why permits are easier in Bwindi",
+        "text": "Each gorilla group takes a small number of visitors a day. With one group, Mgahinga fills quickly. Bwindi has groups in four areas, so there are more places to go around."
+      },
+      {
+        "heading": "You can do both parks",
+        "text": "Trek gorillas from Rushaga or Nkuringo in southern Bwindi, then spend a day or two in Mgahinga for golden monkeys or a volcano. Both are near Kisoro."
+      },
+      {
+        "heading": "Which walk is harder?",
+        "text": "Both are mountain forest with steep, muddy ground, and the length depends on where the gorillas slept. Tell the rangers at the briefing if you need a gentler walk, and hire a porter."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is Mgahinga cheaper than Bwindi for gorillas?",
+        "a": "No. The Uganda Wildlife Authority charges the same gorilla permit price in both parks."
+      },
+      {
+        "q": "Can I see gorillas and golden monkeys on the same trip?",
+        "a": "Yes. Golden monkeys live only in Mgahinga in Uganda. Trek gorillas in southern Bwindi or Mgahinga and track golden monkeys the day before or after."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Uganda Wildlife Authority conservation tariff, January 2027 to June 2028",
+        "url": "https://ugandawildlife.org/wp-content/uploads/2026/10/UWA-Revised-Conservation-Tariff.pdf"
+      },
+      {
+        "name": "Lonely Planet on gorilla trekking in Uganda",
+        "url": "https://www.lonelyplanet.com/articles/gorillas-uganda"
+      }
+    ],
+    "date": "2026-12-27"
+  },
+  {
+    "slug": "kibale-or-kyambura",
+    "title": "Kibale or Kyambura for chimpanzees?",
+    "short": "Kibale or Kyambura?",
+    "img": "chimpanzee-calling",
+    "for": [
+      "kibale-forest",
+      "queen-elizabeth",
+      "chimpanzee-tracking"
+    ],
+    "desc": "Kibale or Kyambura Gorge for chimpanzee tracking in Uganda? Compare the odds of seeing them, permit prices, the walk and how each fits into your route.",
+    "answer": "Choose Kibale if seeing chimpanzees matters most. It has around 1,500 of them, and one Uganda tour specialist puts the chance of a sighting at about 95 percent. Choose Kyambura Gorge if you are already in Queen Elizabeth National Park and want a beautiful walk with lower odds.",
+    "table": {
+      "caption": "Kibale and Kyambura Gorge compared",
+      "head": [
+        "Compare",
+        "Kibale",
+        "Kyambura Gorge"
+      ],
+      "rows": [
+        [
+          "Chance of seeing chimpanzees",
+          "High",
+          "Lower, because the group is small"
+        ],
+        [
+          "Permit, visitors living outside Uganda",
+          "US$250, or US$200 in April, May and November",
+          "US$240 all year"
+        ],
+        [
+          "Full-day habituation visit",
+          "US$400",
+          "None listed in the tariff"
+        ],
+        [
+          "Minimum age",
+          "12",
+          "12"
+        ],
+        [
+          "The walk",
+          "Forest floor, brisk at times",
+          "Steep way in and out of a gorge"
+        ],
+        [
+          "Fits with",
+          "Fort Portal, crater lakes, Semuliki",
+          "Queen Elizabeth game drives, then Bwindi"
+        ]
+      ]
+    },
+    "body": [
+      {
+        "heading": "The price is nearly the same",
+        "text": "Kyambura saves US$10 for most of the year. In April, May and November Kibale is the cheaper one, so price alone is not a reason to choose Kyambura."
+      },
+      {
+        "heading": "When Kyambura is the right choice",
+        "text": "It adds no extra driving if you are staying in Queen Elizabeth National Park. You walk from hot grassland down into cool rainforest, and you often hear chimpanzees even when you do not see them."
+      },
+      {
+        "heading": "When to go to Kibale",
+        "text": "Go if you would be disappointed to miss them, if you want photographs, or if you want the full-day visit. Give it two nights so that you are not rushing for an early start."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Are chimpanzee sightings guaranteed in Uganda?",
+        "a": "No. They are wild and move fast. Kibale gives you the best chance."
+      },
+      {
+        "q": "How old must children be to track chimpanzees?",
+        "a": "Twelve, in both places, under the current Uganda Wildlife Authority tariff."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Uganda Wildlife Authority conservation tariff, January 2027 to June 2028",
+        "url": "https://ugandawildlife.org/wp-content/uploads/2026/10/UWA-Revised-Conservation-Tariff.pdf"
+      },
+      {
+        "name": "Responsible Travel on chimpanzee tracking in Uganda",
+        "url": "https://www.responsibletravel.com/holidays/uganda/travel-guide/chimpanzee-tracking"
+      }
+    ],
+    "date": "2026-12-27"
   }
 ]

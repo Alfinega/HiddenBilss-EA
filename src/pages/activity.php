@@ -12,6 +12,7 @@
       <li><a href="/places/<?= $s ?>/"><?= e(find($places, $s)['name']) ?></a></li>
 <?php endforeach ?>
     </ul>
+    <?= part('guides', ['slug' => $x['slug']]) ?>
   </aside>
 </section>
 <?= part('faq', ['faqs' => $x['faqs']]) ?>

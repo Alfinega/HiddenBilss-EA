@@ -1,47 +1,57 @@
 <?php
-// Receives the plan-a-trip form. Saves each enquiry outside the public folder, then emails it.
+// Receives both website forms: enquiries (plan a trip) and booking requests.
+// Order: check, save, answer the visitor, then send the emails.
 declare(strict_types=1);
-ini_set('display_errors', '0');
-header('X-Content-Type-Options: nosniff'); header('Cache-Control: no-store');
+require __DIR__ . '/app/core.php';
+header('X-Content-Type-Options: nosniff'); header('Cache-Control: no-store'); header('X-Robots-Tag: noindex');
 $json = str_contains($_SERVER['HTTP_ACCEPT'] ?? '', 'application/json');
-function done(int $code, bool $ok, string $msg = ''): never {
-    global $json; http_response_code($code);
-    if ($json) { header('Content-Type: application/json'); echo json_encode($ok ? ['ok' => true] : ['ok' => false] + ($msg !== '' ? ['error' => $msg] : [])); exit; }
-    header('Content-Type: text/html; charset=utf-8');
-    echo '<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Enquiry</title><link rel="stylesheet" href="/css/site.css"><main class="wrap" style="padding:4rem 0"><h1>' . ($ok ? 'Enquiry sent' : 'Enquiry not sent') . '</h1><p>' . htmlspecialchars($ok ? 'We will reply by email.' : ($msg ?: 'Something went wrong on our side. Please go back and try again.')) . '</p><p><a href="/">Back to the website</a></p></main>'; exit;
+
+/** Show the result, but do not stop: emails may still have to go out. */
+function answer(int $code, string $msg, array $extra = []): void {
+    global $json; $ok = $code === 200; http_response_code($code);
+    header('Content-Type: ' . ($json ? 'application/json' : 'text/html; charset=utf-8'));
+    if ($json) echo json_encode(['ok' => $ok, $ok ? 'message' : 'error' => $msg] + $extra, JSON_UNESCAPED_UNICODE);
+    else echo '<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>', $ok ? 'Sent' : 'Not sent', '</title><link rel="stylesheet" href="/css/site.css"><main class="wrap" style="padding:4rem 0"><h1>', $ok ? 'Sent' : 'Not sent', '</h1><p>', e($msg ?: 'Something went wrong on our side. Please go back and try again.'), '</p><p><a href="/">Back to the website</a></p></main></html>';
 }
-if (($_SERVER['REQUEST_METHOD'] ?? '') !== 'POST') { header('Allow: POST'); done(405, false); }
+function stop(int $code, string $msg): never { answer($code, $msg); exit; }
+
+if (($_SERVER['REQUEST_METHOD'] ?? '') !== 'POST') { header('Allow: POST'); stop(405, 'Please use the form on the website.'); }
 $origin = $_SERVER['HTTP_ORIGIN'] ?? '';
-if ($origin !== '' && parse_url($origin, PHP_URL_HOST) !== parse_url('http://' . ($_SERVER['HTTP_HOST'] ?? ''), PHP_URL_HOST)) done(403, false);
-if (!empty($_POST['website'])) done(200, true); // only robots fill in the hidden field
-$cut = fn(string $s, int $n) => function_exists('mb_substr') ? mb_substr($s, 0, $n, 'UTF-8') : substr($s, 0, $n);
-$get = function (string $k, int $max, bool $multi = false) use ($cut): string {
-    $v = $_POST[$k] ?? ''; if (!is_string($v)) return '';
-    return $cut(trim((string)preg_replace($multi ? '/[^\P{C}\n]+/u' : '/[\p{C}\s]+/u', $multi ? '' : ' ', str_replace("\r", '', $v))), $max);
-};
-$d = ['name' => $get('name', 100), 'email' => $get('email', 150), 'phone' => $get('phone', 40), 'when' => $get('when', 100), 'who' => $get('who', 150), 'trip' => $get('trip', 100), 'message' => $get('message', 4000, true)];
-// PHP keeps only the last of several same-named boxes, so read the raw list when it is there
-$d['need'] = $get('need_all', 200) ?: $get('need', 60);
-if ($d['name'] === '' || $d['message'] === '') done(422, false, 'Please add your name and a message.');
-if (!filter_var($d['email'], FILTER_VALIDATE_EMAIL)) done(422, false, 'That email address does not look right. Please check it.');
-$dir = dirname(__DIR__) . '/private';
-if (!is_dir($dir) && !@mkdir($dir, 0700, true)) { error_log('enquiry: cannot create ' . $dir); done(500, false); }
-// Keep the folder closed to visitors, even if the host placed it inside the public folder
-if (!is_file("$dir/.htaccess") && @file_put_contents("$dir/.htaccess", "<IfModule mod_authz_core.c>\nRequire all denied\n</IfModule>\n<IfModule !mod_authz_core.c>\nDeny from all\n</IfModule>\n") === false) { error_log('enquiry: cannot protect the private folder'); done(500, false); }
-$ip = substr(hash('sha256', ($_SERVER['REMOTE_ADDR'] ?? '') . date('Y-m-d')), 0, 16);
-$fh = @fopen("$dir/limits.json", 'c+');
-if (!$fh || !flock($fh, LOCK_EX)) { error_log('enquiry: private folder not writable'); done(500, false); }
-$now = time(); $lim = json_decode((string)stream_get_contents($fh), true) ?: [];
-foreach ($lim as $k => $t) { $lim[$k] = array_values(array_filter($t, fn($x) => $x > $now - 900)); if (!$lim[$k]) unset($lim[$k]); }
-$full = count($lim[$ip] ?? []) >= 5; if (!$full) $lim[$ip][] = $now;
-ftruncate($fh, 0); rewind($fh); fwrite($fh, json_encode($lim)); fclose($fh);
-if ($full) done(429, false, 'You have sent several enquiries already. Please wait 15 minutes and try again.');
-$line = json_encode(['at' => date('c')] + $d, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_INVALID_UTF8_SUBSTITUTE) . "\n";
-if (@file_put_contents("$dir/enquiries.jsonl", $line, FILE_APPEND | LOCK_EX) !== strlen($line)) { error_log('enquiry: could not save'); done(500, false); }
-$to = (string)((require __DIR__ . '/enquiry-config.php')['to'] ?? '');
-if ($to !== '' && function_exists('mail')) {
-    $host = preg_replace('/[^a-z0-9.-]/i', '', preg_replace('/^www\./', '', explode(':', $_SERVER['HTTP_HOST'] ?? 'localhost')[0]));
-    $body = ''; foreach ($d as $k => $v) if ($v !== '') $body .= ucfirst($k) . ": $v\n";
-    if (!@mail($to, 'New safari enquiry', $body, "From: website@$host\r\nReply-To: {$d['email']}\r\nContent-Type: text/plain; charset=utf-8")) error_log('enquiry: saved but email failed');
+if ($origin !== '' && parse_url($origin, PHP_URL_HOST) !== parse_url('http://' . ($_SERVER['HTTP_HOST'] ?? ''), PHP_URL_HOST)) stop(403, 'Please use the form on the website.');
+if (!empty($_POST['website'])) stop(200, 'Thank you.'); // only robots fill in the hidden field
+
+$f = fn(string $k, int $max, bool $lines = false) => clean($_POST[$k] ?? '', $max, $lines);
+$booking = $f('kind', 10) === 'booking'; $trips = site()['trips']; $trip = $f('trip', 100);
+$r = ['uid' => bin2hex(random_bytes(16)), 'kind' => $booking ? 'booking' : 'enquiry', 'ref' => $booking ? new_ref() : null, 'at' => date('c'),
+    'name' => $f('name', 100), 'email' => $f('email', 150), 'phone' => $f('phone', 40), 'message' => $f('message', 4000, true)];
+if ($r['name'] === '') stop(422, 'Please add your name.');
+if (!filter_var($r['email'], FILTER_VALIDATE_EMAIL)) stop(422, 'That email address does not look right. Please check it.');
+if ($booking) {
+    $day = DateTimeImmutable::createFromFormat('!Y-m-d', $f('start', 10)); $adults = (int)$f('adults', 3); $children = (int)$f('children', 3);
+    if ($trip !== 'custom' && !isset($trips[$trip])) stop(422, 'Please choose a trip.');
+    if (!$day || $day->format('Y-m-d') !== $f('start', 10)) stop(422, 'Please choose a start date.');
+    if ($day < new DateTimeImmutable('today')) stop(422, 'The start date has already passed. Please choose a later one.');
+    if ($day > new DateTimeImmutable('+3 years')) stop(422, 'Please choose a start date within the next three years.');
+    if ($adults < 1 || $adults > 50 || $children < 0 || $children > 50) stop(422, 'Please check the number of travellers. For groups over 50, send us an enquiry.');
+    if (!isset(LIVES[$f('lives', 10)])) stop(422, 'Please tell us where the travellers live, because permit prices depend on it.');
+    $r['details'] = ['Trip' => $trips[$trip] ?? 'A trip made for me', 'Start date' => $day->format('j F Y'), 'Dates can move' => $f('flexible', 3) === 'yes' ? 'Yes' : 'No', 'Adults' => (string)$adults, 'Children' => (string)$children, 'Travellers live' => LIVES[$f('lives', 10)], 'Country' => $f('country', 60)];
+} else {
+    if ($r['message'] === '') stop(422, 'Please add a message.');
+    // PHP keeps only the last of several same-named boxes, so the page also sends them as one list
+    $r['details'] = ['Trip' => $trips[$trip] ?? '', 'When' => $f('when', 100), 'Who' => $f('who', 150), 'Needs' => $f('need_all', 200) ?: $f('need', 60)];
 }
-done(200, true);
+$r['details'] = array_filter($r['details'], fn($v) => $v !== '');
+
+try {
+    if (!allow('form' . visitor(), 5, 900)) stop(429, 'You have sent several messages already. Please wait 15 minutes and try again.');
+    $id = store($r);
+} catch (Throwable $x) { error_log('hidden bliss: form not saved: ' . $x->getMessage()); stop(500, ''); }
+
+ignore_user_abort(true); set_time_limit(90);
+$mail = false; try { $mail = !empty(config()['mail']); } catch (Throwable) {}
+$copy = $mail ? " We are also sending a thank-you email to {$r['email']}." : '';
+answer(200, $booking ? "Your booking request has been sent. Your reference is {$r['ref']}. Please keep it. The trip is not confirmed until we reply.$copy" : "Thank you. Your enquiry has been sent and we will reply by email.$copy", $booking ? ['ref' => $r['ref']] : []);
+if (!$mail) exit;
+if (function_exists('fastcgi_finish_request')) fastcgi_finish_request(); elseif (function_exists('litespeed_finish_request')) litespeed_finish_request();
+require __DIR__ . '/app/mail.php';
+deliver('alert', $r, $id); deliver('thanks', $r, $id);

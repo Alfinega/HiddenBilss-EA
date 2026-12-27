@@ -40,3 +40,19 @@ Mullo asked for HTML, CSS and JS, with PHP where necessary. The live pages alrea
 - `hidden-bliss-cpanel.zip` made from the contents of `public/` and given to Mullo. Not stored in the repo.
 - The zip still carries the hiddenblissea.dev.alfinega.com address, no contact details, and the search block. Remake it once T-HB-001 is answered.
 - Check V-HB-018. Open: T-HB-014.
+
+## C-HB-007, 2026-12-27, dashboard, booking form, emails, real domain
+Asked for by Mullo: a dashboard for all requests, thank-you emails (with a reference for bookings), a copy of everything to admin@ through system@, PostgreSQL, on the client's own hosting. He also sent Search Console's "URL not allowed" error for hiddenblissea.com/sitemap.xml.
+- Added: `public/admin/`, `public/app/` (core, mail, views, PHPMailer 7.5.0), `public/css/admin.css`, `src/pages/book.php`.
+- Changed: `public/enquiry.php` (both forms, PostgreSQL, emails), `public/js/site.js`, `site.css`, `public/.htaccess`, `src/build.php`, `layout.php`, plan, safari and privacy pages, `.vercelignore`, `vercel.json` (noindex on Vercel), README.
+- Removed: `enquiry-config.php`, replaced by `app/site.php` (no secrets) and `private/config.php` on the server.
+- `src/site.json`: `url` is now https://hiddenblissea.com, which fixes the sitemap. New `indexing` switch, set to true because the site is being submitted to Google.
+- Decisions D-HB-016 to D-HB-020. Risks R-HB-011 to R-HB-013. Checks V-HB-019 to V-HB-021.
+
+## C-HB-008, 2026-12-27, SEO, AEO and GEO pass
+- One address per page: https, no www, no index.html, by 301 in `public/.htaccess`. www and index.html were serving copies.
+- Three guides: `uganda-safari-cost`, `bwindi-or-mgahinga`, `kibale-or-kyambura`. Each opens with a direct answer and a comparison table.
+- Place titles say what is on the page. Thin descriptions filled. Guides linked from places and activities (`for` in `guides.json`, `src/parts/guides.php`).
+- Sitemap: photos, and true change dates kept in `src/changed.json`.
+- Business data: other name "Hidden Bliss Adventure" (from the logo) and a booking action. `llms.txt`: contact, booking and every guide answer.
+- `checked` stays 2026-12-23, the last day the tariff was read. Checks V-HB-022, V-HB-023.

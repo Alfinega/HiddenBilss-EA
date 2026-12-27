@@ -16,3 +16,6 @@ Links: [[DECISIONS]] [[PHOTO-EVIDENCE]]
 
 ## Amendment, 2026-12-23 (C-HB-005)
 Replaces the file list above where they differ. Build: `php src/build.php`. Words are in `src/content/*.json`, templates in `src/pages` and `src/parts`, page frame in `src/layout.php`, helpers in `src/lib.php`. Photos: list in `tools/photos.json`, run `php tools/images.php <folder>`, which writes `src/content/images.json`. A place with an `img` has a photo; one without leads with the map. `SITE_CONFIG` and `OUT` still work for test copies.
+
+## Amendment, 2026-12-27 (C-HB-007)
+Form, then `enquiry.php`, then PostgreSQL (`hb_requests`, `hb_events`), then two emails by SMTP. `app/core.php` holds settings, database and limits. `app/mail.php` holds the emails. `admin/index.php` is the dashboard, with pages in `app/views/`. Settings live in `private/config.php` beside the website folder. `enquiry-config.php` no longer exists.

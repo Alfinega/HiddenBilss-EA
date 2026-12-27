@@ -1,8 +1,9 @@
 {
- "_help": "Fill in the blanks, then run: python3 src/build.py. Search engines are told to stay away until url and either email or phone are set.",
+ "_help": "Fill in the blanks, then run: php src/build.php. Set indexing to false to keep search engines away.",
  "name": "Hidden Bliss",
  "tagline": "Travel is remedy",
- "url": "https://hiddenblissea.dev.alfinega.com",
+ "url": "https://hiddenblissea.com",
+ "indexing": true,
  "email": "",
  "phone": "",
  "whatsapp": "",

@@ -20,3 +20,10 @@
 - [ ] T-HB-012 Make the enquiry form deliver on Vercel (function plus an email service), once the client's email is known
 - [ ] T-HB-013 Connect the client's domain and update `url`
 - [ ] T-HB-014 After upload to the client's cPanel: check PHP is 8.1 or newer, send a test enquiry, then remake the zip with the client's domain and contacts
+
+## Added 2026-12-27
+- [x] T-HB-011 Admin panel built (C-HB-007)
+- [x] T-HB-013 Main address is hiddenblissea.com
+- [ ] T-HB-015 Set up on the client's cPanel: database, two email accounts, upload, dashboard setup, real test of both forms. BLOCKED from the cloud browser: it cannot reach port 2083 or cpanel.hiddenblissea.com
+- [ ] T-HB-016 Submit the sitemap again in Search Console after upload
+- T-HB-012 is no longer needed: the forms run on the client's cPanel
