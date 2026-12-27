@@ -43,3 +43,5 @@
 - **V-HB-025 VERIFIED.** On https://hiddenblissea.com, by fetching each address: all 50 sitemap pages answer 200, use the real domain, show info@ and carry no noindex. `/app/` answers 403, private and old files 404, unknown pages 404. `/admin/` opens its setup page and wrote `private/` beside the website folder.
 - **V-HB-026 FAILED.** Forwarder info@ to admin@: refused until admin@ exists. Retry.
 - **V-HB-027 NOT VERIFIED.** Database user, dashboard setup, both forms and real mail on the live site. Amends V-HB-021: PostgreSQL and the PHP extension are present.
+
+- **V-HB-028 VERIFIED.** Search Console: sitemap status Success, 50 pages found (it was 46 errors). "Indexing requested" shown for the home page. NOT VERIFIED: that Google has indexed it. Its last crawl, 26 December, saw the old noindex tag.

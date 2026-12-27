@@ -69,3 +69,8 @@ Asked for by Mullo ("upload the site and do everything"). Done in his Chrome, si
 - Server: old site copied to `/home/hiddkylz/backup-old-site-2026-12-27`. `enquiry-config.php` and the public copy of the old zip moved to cPanel's trash. The package is still at `/home/hiddkylz/hidden-bliss-update.zip`.
 - Created the empty PostgreSQL database `hiddkylz_bliss`. PHP 8.3 with `pdo_pgsql` was already on.
 - Forwarder info@ to admin@ was refused because admin@ does not exist yet. Remaining: T-HB-015, T-HB-017.
+
+## C-HB-011, 2026-12-27, Google Search Console
+No files changed. In Mullo's Chrome, signed in to the client's Google account, at his request.
+- Sitemap submitted again for the domain property hiddenblissea.com. Indexing requested for the home page.
+- Google Business Profile read only, nothing changed: "Hidden Bliss EA", verified, category Tours, Kulambilo road, Kisaasi, Monday to Friday 09:00 to 17:00, phone, WhatsApp, website and description filled. Social profiles and service area are empty.
