@@ -47,3 +47,5 @@
 - **V-HB-028 VERIFIED.** Search Console: sitemap status Success, 50 pages found (it was 46 errors). "Indexing requested" shown for the home page. NOT VERIFIED: that Google has indexed it. Its last crawl, 26 December, saw the old noindex tag.
 
 - **V-HB-029 VERIFIED.** All 50 sitemap pages on hiddenblissea.com show the address in the footer and in the business data.
+
+- **V-HB-030 VERIFIED.** Live dashboard says "The database is connected" and lists requests (none yet). The forwarder info@ to admin@ is listed in cPanel, which closes V-HB-026. NOT VERIFIED: a message actually arriving through it, and both forms.

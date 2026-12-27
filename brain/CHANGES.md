@@ -80,3 +80,7 @@ Mullo asked for the client's address, as listed on their Google Business Profile
 - `src/site.json`: Kulambilo Road, Kisaasi, Kampala. "Kampala" was added by Claude: the profile stops at Kisaasi. `src/parts/contact.php` now shows the address too. All pages rebuilt.
 - 51 changed files uploaded to the client's cPanel. Check V-HB-029.
 - Not done: mailboxes, database user and dashboard login. Claude does not create or type passwords, so Mullo does this step.
+
+## C-HB-013, 2026-12-27, database and dashboard connected on the live site
+No code changed. On the client's cPanel: Mullo created admin@, the database user `hiddkylz_web` and the dashboard login. Claude gave that user access to `hiddkylz_bliss`, added the forwarder info@ to admin@, and connected the dashboard with the password Mullo had entered.
+- Remaining: system@ mailbox, email settings in the dashboard, then real tests of both forms.
