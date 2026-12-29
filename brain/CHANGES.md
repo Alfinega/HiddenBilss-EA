@@ -113,3 +113,7 @@ Mullo forwarded the client's email with seven itineraries and asked for them to 
 - Written in new words. Fixed: black rhinos at Ziwa, wildebeest in Kidepo, Uganda kob at Lake Mburo, Jinja and other hotels "outside Bwindi", the two Kidepo days in the wrong order, night 2 in both Jinja and Sipi, the old US$15 porter price. No sighting is promised. Other company's name removed.
 - `src/pages/safari.php`, `src/parts/trips.php`: handle 1-day trips and trips with no park fee. `src/pages/safaris.php`, `src/build.php`: "1 to 15 days".
 - Not uploaded yet: Claude in Chrome is not connected.
+
+## C-HB-018, 2026-12-29, the name is "Hidden Bliss EA"
+Asked for by Mullo. `src/site.json` holds the name, so every page, the forms' emails and the dashboard follow. Also `src/content/guides.json`, the old alternate name in `src/lib.php`, and the phone header in `public/css/site.css` so the name stays on one line. The logo picture is unchanged.
+- Packed with C-HB-017 in one upload. Not live yet: cPanel needs Mullo's sign-in.

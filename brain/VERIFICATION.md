@@ -60,3 +60,5 @@
 - **V-HB-035 VERIFIED.** Live: all 51 sitemap pages answer 200 with the team link and no noindex. Team page answers 200, noindex, "coming soon". The booking form preselects the new safari and the server accepts it (checked with an empty date, so nothing was saved). Closes the live part of V-HB-034.
 
 - **V-HB-036 VERIFIED, local only.** 59 pages, 57 in the sitemap. The six trips and the list at 1280 and 390 px: no sideways scroll, no broken pictures, right number of days, all 54 internal links answer 200, booking form preselects each trip. NOT VERIFIED on the live site.
+
+- **V-HB-037 VERIFIED, local only.** No page, form file or text file has the name without "EA", and none names an itinerary's origin. Header fits at 1280, 1010, 390 and 360 px.

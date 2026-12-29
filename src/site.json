@@ -1,6 +1,6 @@
 {
  "_help": "Fill in the blanks, then run: php src/build.php. Set indexing to false to keep search engines away.",
- "name": "Hidden Bliss",
+ "name": "Hidden Bliss EA",
  "tagline": "Travel is remedy",
  "url": "https://hiddenblissea.com",
  "indexing": true,

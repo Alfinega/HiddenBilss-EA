@@ -29,3 +29,5 @@
 
 - Amendment 2026-12-29 to R-HB-016: the forwarded emails show the itineraries were sent in February 2024 as "stone city tours" packages by the same person who sent them to the client. Two of the seven (3-day Murchison, 5-day Kibale and Bwindi) carry the Hidden Bliss name, March 2026. Mullo chose to add all. The right to use the other five is still not confirmed.
 - **R-HB-018, medium, 2026-12-29.** Hotels, inclusions and permits in the six trips are the client's word and have not been checked with the hotels. No prices were supplied. Jinja has no photos of its own.
+
+- Amendment 2026-12-29: R-HB-016 closed. The client confirmed through Mullo that all seven itineraries may be used on this website.

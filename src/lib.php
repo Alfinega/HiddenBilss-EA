@@ -97,7 +97,7 @@ function save_page(array $p, string $body): void {
     global $out, $pages, $site, $base, $ready;
     $p += ['trail' => [], 'data' => [], 'type' => 'WebPage', 'robots' => '', 'class' => '', 'preload' => ''];
     $url = $base . $p['path'];
-    $org = ['@type' => 'TravelAgency', '@id' => "$base/#business", 'name' => $site['name'], 'alternateName' => 'Hidden Bliss Adventure', 'slogan' => $site['tagline'], 'url' => "$base/", 'logo' => "$base/img/logo-512.png", 'image' => "$base/img/logo-512.png",
+    $org = ['@type' => 'TravelAgency', '@id' => "$base/#business", 'name' => $site['name'], 'slogan' => $site['tagline'], 'url' => "$base/", 'logo' => "$base/img/logo-512.png", 'image' => "$base/img/logo-512.png",
         'description' => 'Safaris in Uganda: gorilla trekking, boat safaris, wildlife and culture.', 'areaServed' => ['@type' => 'Country', 'name' => 'Uganda'],
         'knowsAbout' => ['Gorilla trekking in Uganda', 'Uganda national parks', 'Boat safaris', 'Birding in Uganda', 'Batwa Trail'],
         'potentialAction' => ['@type' => 'ReserveAction', 'name' => 'Request a booking', 'target' => "$base/book/"]];

@@ -1,7 +1,7 @@
 <?php
 // Written by src/build.php. The forms and the dashboard read it.
 return array (
-  'name' => 'Hidden Bliss',
+  'name' => 'Hidden Bliss EA',
   'tagline' => 'Travel is remedy',
   'trips' => 
   array (
