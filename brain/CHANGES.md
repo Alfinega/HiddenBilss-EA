@@ -155,3 +155,5 @@ Asked for by Mullo. Amos Wekesa has the first row alone, with a larger photo, a 
 - `public/img/team/amos-wekesa.webp`: the same photo at 530 px instead of 360, so it stays sharp.
 - `src/pages/team.php`: photo addresses carry a version from the file's contents, as the styles do (C-HB-015), so visitors get a changed photo.
 - Every page is rebuilt, because the style file's version changed. The backup for C-HB-021 is also the way back from this one.
+
+- Amendment 2026-12-29 to C-HB-022: uploaded to the client's cPanel, 53 files. Space added above the first row before the upload.

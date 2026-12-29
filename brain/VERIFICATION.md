@@ -71,3 +71,5 @@
 
 - **V-HB-041 VERIFIED.** Live team page shows nine people with the right names, titles and photos, on desktop and at 500 px wide. NOT VERIFIED: a real phone.
 - **V-HB-042 PARTIALLY VERIFIED, 2026-12-29.** `php src/build.php`: 50 pages built. Local server: the team page lists ten people and all ten photos answer 200. NOT VERIFIED: the live site (C-HB-021 is not uploaded yet).
+- Amendment 2026-12-29 to V-HB-042: VERIFIED live. The team page showed Donald Wabwire after the upload of C-HB-021.
+- **V-HB-043 VERIFIED, 2026-12-29 (C-HB-022).** Live: all 49 sitemap pages answer 200 with the new style file. The team page shows ten people, no broken photo, the CEO and founder first with the larger photo, looked at on desktop and at 500 px wide. The upload packages are off the site. NOT VERIFIED: a real phone.
