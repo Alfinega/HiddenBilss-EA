@@ -17,7 +17,14 @@
 </section>
 <?= part('faq', ['faqs' => $x['faqs']]) ?>
 <section class="wrap">
+<?php if ($x['trips']): ?>
   <h2>Safaris that include this</h2>
   <?= part('trips', ['trips' => array_map(fn($s) => find($safaris, $s), $x['trips'])]) ?>
+<?php else: ?>
+  <div class="soon">
+    <h2>Planned for you</h2>
+    <p>None of our set safaris is built around this yet. <a href="/plan/">Tell us your dates</a> and we will plan a trip that is.</p>
+  </div>
+<?php endif ?>
 </section>
 <?= part('call') ?>

@@ -1,70 +1,34 @@
 {
     "/": {
-        "mark": "c3cbd69bb72d99a9",
+        "mark": "f77051f454e7a0b2",
         "date": "2026-12-29"
     },
     "/safaris/": {
-        "mark": "639a67630cfeacdb",
+        "mark": "e918582c036ab364",
         "date": "2026-12-29"
     },
     "/safaris/gorilla-trek-1-day/": {
-        "mark": "c412579959cf92bb",
+        "mark": "bbfe2d36e15733b6",
         "date": "2026-12-29"
     },
     "/safaris/jinja-adventure-2-days/": {
-        "mark": "a7690cf7d0f4c8c0",
+        "mark": "952dd2d17a79767e",
         "date": "2026-12-29"
     },
     "/safaris/murchison-falls-rhino-safari-3-days/": {
-        "mark": "55481e0711b47d2c",
-        "date": "2026-12-29"
-    },
-    "/safaris/bwindi-gorilla-trek-3-days/": {
-        "mark": "8eea2f8a4ace41fa",
-        "date": "2026-12-29"
-    },
-    "/safaris/murchison-falls-safari-3-days/": {
-        "mark": "ab73bc716b87c082",
-        "date": "2026-12-29"
-    },
-    "/safaris/lake-mburo-family-safari-3-days/": {
-        "mark": "38d5365f5286aa75",
+        "mark": "df9db3085ff32dfb",
         "date": "2026-12-29"
     },
     "/safaris/queen-elizabeth-expedition-4-days/": {
-        "mark": "91faf284eb70d019",
-        "date": "2026-12-27"
-    },
-    "/safaris/queen-elizabeth-safari-4-days/": {
-        "mark": "815b29f2cd3bc399",
-        "date": "2026-12-27"
-    },
-    "/safaris/mgahinga-volcanoes-golden-monkeys-4-days/": {
-        "mark": "dcb61cc1b0a2afa8",
-        "date": "2026-12-27"
-    },
-    "/safaris/semuliki-hot-springs-shoebill-4-days/": {
-        "mark": "771c6b24005dd30a",
-        "date": "2026-12-27"
-    },
-    "/safaris/pian-upe-karamoja-safari-4-days/": {
-        "mark": "fb14cb9db802bf1c",
+        "mark": "358d58f3b291d218",
         "date": "2026-12-29"
     },
     "/safaris/kibale-bwindi-primates-5-days/": {
-        "mark": "4bcd422aa1d47163",
+        "mark": "32b8ce76044b25ae",
         "date": "2026-12-29"
     },
     "/safaris/chimps-and-big-game-6-days/": {
-        "mark": "5a776888adbf91d7",
-        "date": "2026-12-29"
-    },
-    "/safaris/uganda-honeymoon-safari-7-days/": {
-        "mark": "6df38d19b2abd6ad",
-        "date": "2026-12-29"
-    },
-    "/safaris/best-of-western-uganda-10-days/": {
-        "mark": "9be48b34eedba9d8",
+        "mark": "4a352edecab47320",
         "date": "2026-12-29"
     },
     "/safaris/all-uganda-parks-15-days/": {
@@ -76,63 +40,63 @@
         "date": "2026-12-27"
     },
     "/places/bwindi-impenetrable/": {
-        "mark": "7dbce5b3afbda952",
+        "mark": "22fa489dff98293c",
         "date": "2026-12-29"
     },
     "/places/mgahinga-gorilla/": {
-        "mark": "eeae5c18b82f88ba",
-        "date": "2026-12-27"
+        "mark": "f4adc4ecc5c09f50",
+        "date": "2026-12-29"
     },
     "/places/queen-elizabeth/": {
-        "mark": "30d4a9fe6b67274b",
+        "mark": "d93784378eb62fc1",
         "date": "2026-12-29"
     },
     "/places/murchison-falls/": {
-        "mark": "edeb5cb97ec6efa4",
+        "mark": "b50f34b9729c34d0",
         "date": "2026-12-29"
     },
     "/places/lake-mburo/": {
-        "mark": "3676311c7c19786a",
+        "mark": "df06bb6020bb9ce6",
         "date": "2026-12-29"
     },
     "/places/semuliki/": {
-        "mark": "5e22ad348fcacbf6",
-        "date": "2026-12-27"
+        "mark": "64b4f3a54f42971f",
+        "date": "2026-12-29"
     },
     "/places/toro-semliki/": {
-        "mark": "bcc1895ef9336a29",
-        "date": "2026-12-27"
+        "mark": "77a9c807c562870b",
+        "date": "2026-12-29"
     },
     "/places/pian-upe/": {
-        "mark": "ff0a7427155d67d4",
-        "date": "2026-12-27"
+        "mark": "de2784e0a62f1008",
+        "date": "2026-12-29"
     },
     "/places/kibale-forest/": {
-        "mark": "d6d68cd7138b1b8e",
+        "mark": "60af627f095d44e4",
         "date": "2026-12-29"
     },
     "/places/kidepo-valley/": {
-        "mark": "f59f7772c0f62d53",
+        "mark": "76e73ced45672255",
         "date": "2026-12-29"
     },
     "/places/rwenzori-mountains/": {
-        "mark": "639766533455123d",
-        "date": "2026-12-27"
+        "mark": "0db20f619586aff1",
+        "date": "2026-12-29"
     },
     "/places/jinja/": {
-        "mark": "c9e1e351a7add964",
+        "mark": "72d89df340662dca",
         "date": "2026-12-29"
     },
     "/places/mount-elgon-sipi-falls/": {
-        "mark": "fea01e194d99066b",
+        "mark": "2d27d1d8ee3f7e68",
         "date": "2026-12-29"
     },
     "/places/lake-bunyonyi/": {
-        "mark": "6faf0ee46a595b87",
+        "mark": "d980657d0e59a4c2",
         "date": "2026-12-29"
     },
     "/places/kampala/": {
-        "mark": "e573b759e5ce37e5",
+        "mark": "cfa3d6345a334012",
         "date": "2026-12-29"
     },
     "/things-to-do/": {
@@ -140,36 +104,36 @@
         "date": "2026-12-27"
     },
     "/things-to-do/gorilla-trekking/": {
-        "mark": "c2c91eee4e1d7db4",
-        "date": "2026-12-27"
+        "mark": "7c8478313f6b634b",
+        "date": "2026-12-29"
     },
     "/things-to-do/chimpanzee-tracking/": {
-        "mark": "25a905b9064fcab7",
-        "date": "2026-12-27"
+        "mark": "f74009b89b5d9435",
+        "date": "2026-12-29"
     },
     "/things-to-do/golden-monkeys/": {
-        "mark": "def49a8efe1e2026",
-        "date": "2026-12-27"
+        "mark": "8857e7bdbb74ceec",
+        "date": "2026-12-29"
     },
     "/things-to-do/boat-safaris/": {
-        "mark": "dd4fc2bc2c5e65bf",
-        "date": "2026-12-27"
+        "mark": "24943419157bc8ad",
+        "date": "2026-12-29"
     },
     "/things-to-do/game-drives/": {
-        "mark": "8d91703ac89ccfc2",
-        "date": "2026-12-27"
+        "mark": "591360b849b4384f",
+        "date": "2026-12-29"
     },
     "/things-to-do/birding/": {
-        "mark": "6956769ac3863856",
-        "date": "2026-12-27"
+        "mark": "c5d8d0183be64b93",
+        "date": "2026-12-29"
     },
     "/things-to-do/culture/": {
-        "mark": "7241dae06685d543",
-        "date": "2026-12-27"
+        "mark": "5ecffbf4b216bf51",
+        "date": "2026-12-29"
     },
     "/things-to-do/honeymoons/": {
-        "mark": "35709bda7c141237",
-        "date": "2026-12-27"
+        "mark": "540c8de01344dbce",
+        "date": "2026-12-29"
     },
     "/guides/": {
         "mark": "aea8b65bf8b9df75",
@@ -192,7 +156,7 @@
         "date": "2026-12-27"
     },
     "/guides/uganda-safari-cost/": {
-        "mark": "29b70abd793709b0",
+        "mark": "69db647d608b73df",
         "date": "2026-12-29"
     },
     "/guides/bwindi-or-mgahinga/": {
@@ -207,6 +171,10 @@
         "mark": "358d5baef86d5808",
         "date": "2026-12-29"
     },
+    "/team/": {
+        "mark": "cd703522fd61c317",
+        "date": "2026-12-29"
+    },
     "/questions/": {
         "mark": "1a93de055fccbb38",
         "date": "2026-12-27"
@@ -216,11 +184,11 @@
         "date": "2026-12-27"
     },
     "/plan/": {
-        "mark": "95252e1eb0e93b3a",
+        "mark": "f00262ddab9b7f83",
         "date": "2026-12-29"
     },
     "/book/": {
-        "mark": "83f9936763663fb8",
+        "mark": "181034e4f5637d43",
         "date": "2026-12-29"
     },
     "/privacy/": {

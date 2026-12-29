@@ -31,3 +31,5 @@
 - **R-HB-018, medium, 2026-12-29.** Hotels, inclusions and permits in the six trips are the client's word and have not been checked with the hotels. No prices were supplied. Jinja has no photos of its own.
 
 - Amendment 2026-12-29: R-HB-016 closed. The client confirmed through Mullo that all seven itineraries may be used on this website.
+
+- **R-HB-019, medium, 2026-12-29.** With the nine gone, no set safari covers Mgahinga, Toro-Semliki, Pian Upe or honeymoons. Their pages stay and lead to the plan page or to the nearest trip.

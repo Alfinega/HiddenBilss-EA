@@ -44,7 +44,7 @@
 <?php endif ?>
 
 <section class="wrap">
-  <h2><?= $photo ? 'Safaris that go to ' . e($p['short']) : 'Trips we can build this into' ?></h2>
+  <h2><?= $direct ? 'Safaris that go to ' . e($p['short']) : 'Trips we can build this into' ?></h2>
   <?= part('trips', ['trips' => $trips]) ?>
 </section>
 <?php if ($todo): ?>

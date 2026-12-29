@@ -64,3 +64,5 @@
 - **V-HB-037 VERIFIED, local only.** No page, form file or text file has the name without "EA", and none names an itinerary's origin. Header fits at 1280, 1010, 390 and 360 px.
 
 - **V-HB-038 VERIFIED.** Live: 57 sitemap pages plus the team page, llms.txt, manifest and dashboard answer 200, all say "Hidden Bliss EA", none names an itinerary's origin. 16 safaris listed. The booking form accepts all six new ones (checked with an empty date, nothing saved). NOT VERIFIED: a real email with the new name.
+
+- **V-HB-039 VERIFIED, local only.** 50 pages build. A crawl of 401 addresses finds no broken link or picture. Safari list, forms and dashboard list have the seven only.

@@ -13,6 +13,11 @@ RewriteCond %{HTTP_HOST} !^(localhost|127\.0\.0\.1)(:\d+)?$
 RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
 RewriteCond %{THE_REQUEST} \s/+(.*/)?index\.html[\s?]
 RewriteRule ^(.*/)?index\.html$ /$1 [R=301,L]
+# Safaris taken off on 29 December 2026: old links lead to the closest one, or to the list
+RewriteRule ^safaris/bwindi-gorilla-trek-3-days(/.*)?$ /safaris/gorilla-trek-1-day/ [R=301,L]
+RewriteRule ^safaris/murchison-falls-safari-3-days(/.*)?$ /safaris/murchison-falls-rhino-safari-3-days/ [R=301,L]
+RewriteRule ^safaris/queen-elizabeth-safari-4-days(/.*)?$ /safaris/queen-elizabeth-expedition-4-days/ [R=301,L]
+RewriteRule ^safaris/(lake-mburo-family-safari-3-days|mgahinga-volcanoes-golden-monkeys-4-days|semuliki-hot-springs-shoebill-4-days|pian-upe-karamoja-safari-4-days|uganda-honeymoon-safari-7-days|best-of-western-uganda-10-days)(/.*)?$ /safaris/ [R=301,L]
 </IfModule>
 DirectoryIndex index.html index.php
 Options -Indexes

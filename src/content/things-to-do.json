@@ -9,9 +9,9 @@
       "mgahinga-gorilla"
     ],
     "trips": [
-      "bwindi-gorilla-trek-3-days",
-      "uganda-honeymoon-safari-7-days",
-      "best-of-western-uganda-10-days"
+      "gorilla-trek-1-day",
+      "kibale-bwindi-primates-5-days",
+      "all-uganda-parks-15-days"
     ],
     "answer": "Gorilla trekking in Uganda costs US$800 per permit for visitors living outside the country, or US$600 in April, May and November. You need to be at least 15, you walk with rangers in a group of up to eight, and you spend up to one hour with the gorillas once you find them.",
     "body": [
@@ -52,8 +52,9 @@
       "queen-elizabeth"
     ],
     "trips": [
-      "queen-elizabeth-safari-4-days",
-      "best-of-western-uganda-10-days"
+      "kibale-bwindi-primates-5-days",
+      "chimps-and-big-game-6-days",
+      "all-uganda-parks-15-days"
     ],
     "answer": "Kyambura Gorge is a strip of rainforest sunk into the savanna of Queen Elizabeth National Park, with a small group of chimpanzees living in it. Tracking costs US$240 for visitors living outside Uganda, and the minimum age is 12.",
     "body": [
@@ -89,9 +90,7 @@
     "parks": [
       "mgahinga-gorilla"
     ],
-    "trips": [
-      "mgahinga-volcanoes-golden-monkeys-4-days"
-    ],
+    "trips": [],
     "answer": "Mgahinga is the only place in Uganda to track golden monkeys, a bright orange primate that lives in bamboo on the Virunga volcanoes. Tracking costs US$60 plus US$40 park entry for visitors living outside Uganda, and usually takes a morning.",
     "body": [
       {
@@ -129,9 +128,9 @@
       "lake-mburo"
     ],
     "trips": [
-      "murchison-falls-safari-3-days",
-      "queen-elizabeth-safari-4-days",
-      "lake-mburo-family-safari-3-days"
+      "murchison-falls-rhino-safari-3-days",
+      "queen-elizabeth-expedition-4-days",
+      "chimps-and-big-game-6-days"
     ],
     "answer": "Uganda's two classic boat safaris are the Kazinga Channel in Queen Elizabeth National Park, best for elephants and hippos, and the Nile trip to the foot of Murchison Falls. The Uganda Wildlife Authority launch costs US$30 on each for visitors living outside Uganda.",
     "body": [
@@ -172,9 +171,9 @@
       "pian-upe"
     ],
     "trips": [
-      "murchison-falls-safari-3-days",
-      "queen-elizabeth-safari-4-days",
-      "pian-upe-karamoja-safari-4-days"
+      "murchison-falls-rhino-safari-3-days",
+      "queen-elizabeth-expedition-4-days",
+      "chimps-and-big-game-6-days"
     ],
     "answer": "The best all-round game drives in Uganda are on the north bank of Murchison Falls National Park, for giraffe, elephant and buffalo, and in Queen Elizabeth National Park, for lion and leopard. Go at first light. Park entry is US$35 to US$45 a day for adults living outside Uganda.",
     "body": [
@@ -214,8 +213,9 @@
       "murchison-falls"
     ],
     "trips": [
-      "semuliki-hot-springs-shoebill-4-days",
-      "murchison-falls-safari-3-days"
+      "murchison-falls-rhino-safari-3-days",
+      "kibale-bwindi-primates-5-days",
+      "chimps-and-big-game-6-days"
     ],
     "answer": "Uganda has recorded more than 1,000 bird species in a country about the size of the United Kingdom. The birds people travel for are the shoebill, the grey crowned crane, and the Albertine Rift endemics found in the forests of the south-west.",
     "body": [
@@ -254,8 +254,8 @@
       "pian-upe"
     ],
     "trips": [
-      "mgahinga-volcanoes-golden-monkeys-4-days",
-      "pian-upe-karamoja-safari-4-days"
+      "queen-elizabeth-expedition-4-days",
+      "kibale-bwindi-primates-5-days"
     ],
     "answer": "The best cultural visits in Uganda are led by the people themselves. In Mgahinga, Batwa guides walk visitors through their ancestral forest on the Batwa Trail, which costs US$80 including park entry. Near Pian Upe, Karamojong families welcome visitors by arrangement.",
     "body": [
@@ -297,10 +297,7 @@
       "queen-elizabeth",
       "bwindi-impenetrable"
     ],
-    "trips": [
-      "uganda-honeymoon-safari-7-days",
-      "pian-upe-karamoja-safari-4-days"
-    ],
+    "trips": [],
     "answer": "Uganda suits couples who want an adventure and proper rest in the same week. Six to eight days is enough for a gorilla trek, a boat safari and two or three nights with nothing booked. Stay two nights in each place, and fly one leg if the budget allows.",
     "body": [
       {

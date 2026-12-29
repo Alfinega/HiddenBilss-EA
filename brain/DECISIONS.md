@@ -31,3 +31,5 @@
 - **D-HB-023, 2026-12-27.** Email leaves through the hosting's own mail service, with no password stored on the website. Amends the SMTP part of C-HB-007. If the site moves to another host, set the mail server and password in the dashboard.
 
 - **D-HB-024, 2026-12-29.** Business name everywhere: "Hidden Bliss EA". The website never says where an itinerary came from.
+
+- **D-HB-025, 2026-12-29.** The client's "Meet the Team" picture is not used. All eight names and job titles in it are on another Ugandan operator's own public team page. They stay off until the client confirms they work for Hidden Bliss EA.

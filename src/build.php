@@ -71,12 +71,13 @@ foreach ($places as $p) {
     $path = "/places/{$p['slug']}/"; $trail = ['Places' => '/places/', $p['short'] => $path]; $photo = $p['img'] ?? null;
     $here = array_values(array_filter($all_sites, fn($s) => $s['place'] === $p['short']));
     $animals = array_filter($wildlife, fn($w) => in_array($p['short'], $w['places'], true));
-    $trips = array_filter($safaris, fn($t) => in_array($p['slug'], $t['parks'], true)) ?: array_map(fn($s) => find($safaris, $s), $p['near']);
+    $direct = array_filter($safaris, fn($t) => in_array($p['slug'], $t['parks'], true));
+    $trips = $direct ?: array_map(fn($s) => find($safaris, $s), $p['near']);
     $todo = array_filter($activities, fn($x) => in_array($p['slug'], $x['parks'], true));
     save_page(['path' => $path, 'title' => $p['name'] . (preg_match('/National Park|Reserve/', $p['name']) ? ': fees, wildlife and map' : ': what to see and do'), 'description' => fuller(short($p['answer']), str_starts_with($p['fee'], 'US$') ? 'See fees, wildlife, a map and sample trips.' : 'See the map, travel times and sample trips.'), 'picture' => $photo ?? 'acacias-at-dusk', 'trail' => $trail, 'data' => [
         ['@type' => preg_match('/National Park|Reserve/', $p['name']) ? ['TouristAttraction', 'Park'] : 'TouristDestination', '@id' => "$base$path#place", 'name' => $p['name'], 'description' => $p['answer'], 'url' => $base . $path]
             + ($photo ? ['image' => share_image($photo)] : []) + ['geo' => ['@type' => 'GeoCoordinates', 'latitude' => $p['pos']['lat'], 'longitude' => $p['pos']['lon']], 'address' => ['@type' => 'PostalAddress', 'addressCountry' => 'UG']],
-        faq_data($base . $path, $p['faqs'])]], render('pages/place', compact('p', 'trail', 'here', 'animals', 'trips', 'todo')));
+        faq_data($base . $path, $p['faqs'])]], render('pages/place', compact('p', 'trail', 'here', 'animals', 'trips', 'direct', 'todo')));
 }
 
 /* ---------- things to do ---------- */
@@ -85,7 +86,7 @@ save_page(['path' => '/things-to-do/', 'title' => 'Things to do in Uganda: goril
     'description' => 'What to do on a Uganda safari: gorilla trekking, chimpanzees, golden monkeys, boat trips, birding, Batwa culture and honeymoons, with prices and practical advice.'], render('pages/things-to-do', ['trail' => $trail]));
 foreach ($activities as $x) {
     $path = "/things-to-do/{$x['slug']}/"; $trail = ['Things to do' => '/things-to-do/', $x['short'] => $path];
-    save_page(['path' => $path, 'title' => $x['title'], 'description' => fuller(short($x['answer']), 'See where to go, what it costs and sample trips.'), 'picture' => $x['img'], 'trail' => $trail, 'data' => [faq_data($base . $path, $x['faqs'])]], render('pages/activity', compact('x', 'trail')));
+    save_page(['path' => $path, 'title' => $x['title'], 'description' => fuller(short($x['answer']), $x['trips'] ? 'See where to go, what it costs and sample trips.' : 'See where to go and what it costs.'), 'picture' => $x['img'], 'trail' => $trail, 'data' => [faq_data($base . $path, $x['faqs'])]], render('pages/activity', compact('x', 'trail')));
 }
 
 /* ---------- guides ---------- */

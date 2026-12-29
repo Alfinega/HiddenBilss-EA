@@ -1,12 +1,20 @@
-<?php $now = $needs[0]; ?>
+<?php
+$now = $needs[0];
+// Each need leads to a safari, or to a place or activity when no set safari fits it
+$goal = function (array $n) use ($safaris, $places, $activities): array {
+    if (isset($n['trip'])) return ["/safaris/{$n['trip']}/", find($safaris, $n['trip'])['title']];
+    if (isset($n['place'])) return ["/places/{$n['place']}/", find($places, $n['place'])['name']];
+    return ["/things-to-do/{$n['activity']}/", find($activities, $n['activity'])['title']];
+};
+?>
 <section class="hero">
   <div class="wrap">
     <div class="say">
       <h1>Uganda safaris for whatever you need most</h1>
       <p class="lead" id="need-label">Right now I could use some</p>
       <div class="needs" role="group" aria-labelledby="need-label">
-<?php foreach ($needs as $n): ?>
-        <a href="/safaris/<?= $n['trip'] ?>/" data-img="<?= $n['img'] ?>" data-w="<?= $images[$n['img']]['w'] ?>" data-line="<?= e($n['line']) ?>" data-trip="<?= e(find($safaris, $n['trip'])['title']) ?>" data-alt="<?= e($images[$n['img']]['alt']) ?>"<?= $n === $now ? ' aria-current="true"' : '' ?>><?= e($n['label']) ?></a>
+<?php foreach ($needs as $n): [$link, $label] = $goal($n); ?>
+        <a href="<?= $link ?>" data-img="<?= $n['img'] ?>" data-w="<?= $images[$n['img']]['w'] ?>" data-line="<?= e($n['line']) ?>" data-trip="<?= e($label) ?>" data-alt="<?= e($images[$n['img']]['alt']) ?>"<?= $n === $now ? ' aria-current="true"' : '' ?>><?= e($n['label']) ?></a>
 <?php endforeach ?>
       </div>
       <p class="line" aria-live="polite"><?= e($now['line']) ?></p>
@@ -14,7 +22,7 @@
     <div class="roundel">
       <div class="lens"><?= img($now['img'], '(max-width:900px) 84vw, 520px', true) ?></div>
       <svg class="rings" viewBox="0 0 600 600" aria-hidden="true"><circle cx="300" cy="300" r="290" pathLength="100" stroke-dasharray="33 17" stroke-dashoffset="-8.5"/><circle cx="300" cy="300" r="270"/></svg>
-      <a class="ribbon" href="/safaris/<?= $now['trip'] ?>/"><?= e(find($safaris, $now['trip'])['title']) ?></a>
+      <a class="ribbon" href="<?= $goal($now)[0] ?>"><?= e($goal($now)[1]) ?></a>
     </div>
   </div>
   <svg class="ridge" viewBox="0 0 1440 170" preserveAspectRatio="none" aria-hidden="true">
@@ -45,7 +53,7 @@
     <h2>Safaris to start from</h2>
     <p>Every plan can be stretched, shortened or slowed down.</p>
   </div>
-  <?= part('trips', ['trips' => array_map(fn($s) => find($safaris, $s), ['bwindi-gorilla-trek-3-days', 'murchison-falls-safari-3-days', 'queen-elizabeth-safari-4-days', 'semuliki-hot-springs-shoebill-4-days', 'uganda-honeymoon-safari-7-days', 'best-of-western-uganda-10-days'])]) ?>
+  <?= part('trips', ['trips' => array_slice($safaris, 0, 6)]) ?>
   <p><a class="more" href="/safaris/">All <?= count($safaris) ?> safaris</a></p>
 </section>
 

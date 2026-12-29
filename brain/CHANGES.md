@@ -119,3 +119,13 @@ Asked for by Mullo. `src/site.json` holds the name, so every page, the forms' em
 - Packed with C-HB-017 in one upload. Not live yet: cPanel needs Mullo's sign-in.
 
 - Amendment 2026-12-29 to C-HB-017 and C-HB-018: uploaded to the client's cPanel, 68 files. The site before it is in `/home/hiddkylz/backup-before-rename-2026-12-29`.
+
+## C-HB-019, 2026-12-29, nine first safaris removed, first team member added
+Asked for by the client, confirmed by Mullo. The nine safaris written at the start are gone. The client's own seven stay (C-HB-016, C-HB-017).
+- `src/content/safaris.json`: removed `bwindi-gorilla-trek-3-days`, `murchison-falls-safari-3-days`, `lake-mburo-family-safari-3-days`, `queen-elizabeth-safari-4-days`, `mgahinga-volcanoes-golden-monkeys-4-days`, `semuliki-hot-springs-shoebill-4-days`, `pian-upe-karamoja-safari-4-days`, `uganda-honeymoon-safari-7-days`, `best-of-western-uganda-10-days`. Git history keeps them.
+- Home: shows the first six of the seven. Moods in `needs.json` can now lead to a `trip`, a `place` or an `activity`. Quiet leads to Pian Upe, Family time to Lake Mburo, Romance to the honeymoon page, because none of the seven fits them.
+- `places.json` `near` lists and `things-to-do.json` `trips` point to the seven. An activity with no safari (golden monkeys, honeymoons) shows "Planned for you" with a link to the plan page.
+- `guides.json`: the cost guide's rows are examples now, not named trips. Fees unchanged.
+- `public/.htaccess` and `vercel.json`: old addresses redirect to the closest safari or the list.
+- `src/content/team.json`: Kasirye Adam Kad, with the photo and words the client sent on WhatsApp. `public/img/team/`. The team page is now open to search engines.
+- Decision D-HB-025. Risk R-HB-019.

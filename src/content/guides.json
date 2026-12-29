@@ -303,33 +303,33 @@
       "boat-safaris",
       "honeymoons"
     ],
-    "desc": "What a Uganda safari costs in official fees: gorilla permits, park entry and boat trips added up for four sample trips, and what changes the rest of the price.",
+    "desc": "What a Uganda safari costs in official fees: gorilla permits, park entry and boat trips added up for four examples, and what changes the rest of the price.",
     "answer": "The official fees on a three or four-day Uganda safari come to about US$110 to US$150 per adult in the savanna parks, or US$800 for a gorilla trek. The rest of the price is the vehicle, guide and lodges, which depend on your group size and comfort level.",
     "table": {
       "caption": "Official fees per adult living outside Uganda, 2027 to 2028",
       "head": [
-        "Sample trip",
+        "Example",
         "What the fees cover",
         "Fees per adult"
       ],
       "rows": [
         [
-          "3-day Bwindi gorilla trek",
+          "A gorilla trek in Bwindi",
           "One gorilla permit, with entry that day",
           "US$800, or US$600 in April, May and November"
         ],
         [
-          "3-day Murchison Falls safari",
+          "Three days at Murchison Falls",
           "Two 24-hour entries, launch trip, falls hike",
           "US$135"
         ],
         [
-          "3-day Lake Mburo safari",
+          "Three days at Lake Mburo",
           "Two 24-hour entries, boat ride",
           "US$110"
         ],
         [
-          "4-day Queen Elizabeth safari",
+          "Four days in Queen Elizabeth",
           "Three 24-hour entries, Kazinga Channel launch",
           "US$150, or US$390 with Kyambura chimpanzees"
         ]

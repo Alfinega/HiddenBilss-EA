@@ -89,6 +89,10 @@
         "q": "How much is golden monkey tracking?",
         "a": "US$60 for visitors who live outside Uganda, plus US$40 park entry, on the 2027 to 2028 tariff."
       }
+    ],
+    "near": [
+      "kibale-bwindi-primates-5-days",
+      "all-uganda-parks-15-days"
     ]
   },
   {
@@ -323,6 +327,9 @@
         "q": "Is Toro-Semliki good for a first safari?",
         "a": "It is better as a second stop. Choose Murchison Falls or Queen Elizabeth first for large numbers of animals, then come here to slow down."
       }
+    ],
+    "near": [
+      "queen-elizabeth-expedition-4-days"
     ]
   },
   {
@@ -369,6 +376,9 @@
         "q": "Is it safe to visit Karamoja?",
         "a": "Many visitors go with an operator who knows the area. Several governments publish specific advice for Karamoja, so read yours before booking and travel in daylight."
       }
+    ],
+    "near": [
+      "all-uganda-parks-15-days"
     ]
   },
   {
@@ -385,10 +395,6 @@
     "road": "5 to 6 hours",
     "air": "About 1 hour to Kasese, then a road transfer",
     "stay": "2 nights",
-    "near": [
-      "semuliki-hot-springs-shoebill-4-days",
-      "queen-elizabeth-safari-4-days"
-    ],
     "answer": "Kibale is the best place in Uganda to track chimpanzees. The forest near Fort Portal has around 1,500 of them and 13 kinds of primate in all, and it sits beside a district of green crater lakes.",
     "body": [
       {
@@ -435,9 +441,6 @@
     "road": "10 to 12 hours, best split over two days",
     "air": "About 1½ to 2 hours to Apoka",
     "stay": "3 nights",
-    "near": [
-      "pian-upe-karamoja-safari-4-days"
-    ],
     "answer": "Kidepo is a semi-arid valley in Uganda's far north-east. It is remote, has few visitors, and holds animals that are hard to find in the western parks, including cheetah and ostrich. Rhinos returned in March 2026 after 43 years.",
     "body": [
       {
@@ -488,9 +491,6 @@
     "road": "6 to 7 hours to Kasese",
     "air": "About 1 hour to Kasese",
     "stay": "1 day for the foothills, 7 to 9 for the summit",
-    "near": [
-      "queen-elizabeth-safari-4-days"
-    ],
     "answer": "The Rwenzori, often called the Mountains of the Moon, rise to 5,109 metres at Margherita Peak, the third highest summit in Africa. The park is a UNESCO World Heritage Site, with glaciers, lakes, waterfalls and forests of giant heather on the equator.",
     "body": [
       {
@@ -525,6 +525,10 @@
         "name": "Uganda Wildlife Authority conservation tariff, January 2027 to June 2028",
         "url": "https://ugandawildlife.org/wp-content/uploads/2026/10/UWA-Revised-Conservation-Tariff.pdf"
       }
+    ],
+    "near": [
+      "queen-elizabeth-expedition-4-days",
+      "chimps-and-big-game-6-days"
     ]
   },
   {
@@ -541,10 +545,6 @@
     "road": "2 to 3 hours",
     "air": "Not usually flown",
     "stay": "1 to 2 nights",
-    "near": [
-      "murchison-falls-safari-3-days",
-      "pian-upe-karamoja-safari-4-days"
-    ],
     "answer": "Jinja is the town where the Nile leaves Lake Victoria, about 80 kilometres east of Kampala. It is Uganda's adventure capital, with grade 5 white-water rafting, kayaking and bungee jumping, and quieter boat trips to the source itself.",
     "body": [
       {
@@ -591,9 +591,6 @@
     "road": "5 to 6 hours",
     "air": "Not usually flown",
     "stay": "2 nights",
-    "near": [
-      "pian-upe-karamoja-safari-4-days"
-    ],
     "answer": "Sipi Falls is a set of three waterfalls on the foothills of Mount Elgon in eastern Uganda, with walking trails, coffee farms and wide views over the plains. Above it stands Mount Elgon, an extinct volcano that reaches 4,321 metres at Wagagai.",
     "body": [
       {
@@ -640,10 +637,6 @@
     "road": "8 to 9 hours",
     "air": "Fly to Kisoro, then about 2 hours by road",
     "stay": "1 to 2 nights",
-    "near": [
-      "bwindi-gorilla-trek-3-days",
-      "mgahinga-volcanoes-golden-monkeys-4-days"
-    ],
     "answer": "Lake Bunyonyi is a deep, winding lake in the terraced hills of south-west Uganda, dotted with 29 islands. It lies close to the road to Bwindi and Mgahinga, which makes it the natural place to rest before or after a gorilla trek.",
     "body": [
       {
@@ -690,10 +683,6 @@
     "road": "About 1 hour from Entebbe airport, more in traffic",
     "air": "Fly into Entebbe",
     "stay": "1 day",
-    "near": [
-      "lake-mburo-family-safari-3-days",
-      "murchison-falls-safari-3-days"
-    ],
     "answer": "Kampala is worth a day before or after a safari. The main sight is the Kasubi Tombs, burial place of four kings of Buganda and a UNESCO World Heritage Site, which has reopened after the 2010 fire. Add the view from the Uganda National Mosque and an evening of music and dance.",
     "body": [
       {
