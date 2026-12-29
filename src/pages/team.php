@@ -4,7 +4,7 @@
   <h2 class="mid">Meet the team</h2>
   <ul class="team">
 <?php foreach ($team as $m): ?>
-    <li><?php if (!empty($m['photo'])): ?><img src="/img/team/<?= e($m['photo']) ?>" alt="<?= e($m['name']) ?>" width="360" height="360"><?php endif ?><strong><?= e($m['name']) ?></strong><?php if (!empty($m['role'])): ?><span><?= e($m['role']) ?></span><?php endif ?><?php if (!empty($m['about'])): ?><p><?= e($m['about']) ?></p><?php endif ?></li>
+    <li<?= empty($m['lead']) ? '' : ' class="lead"' ?>><?php if (!empty($m['photo'])): ?><img src="/img/team/<?= e($m['photo']) ?>?v=<?= substr(md5_file(__DIR__ . '/../../public/img/team/' . $m['photo']), 0, 8) ?>" alt="<?= e($m['name']) ?>" width="360" height="360"><?php endif ?><strong><?= e($m['name']) ?></strong><?php if (!empty($m['role'])): ?><span><?= e($m['role']) ?></span><?php endif ?><?php if (!empty($m['about'])): ?><p><?= e($m['about']) ?></p><?php endif ?></li>
 <?php endforeach ?>
   </ul>
 <?php else: ?>

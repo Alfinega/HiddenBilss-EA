@@ -146,3 +146,12 @@ Asked for by the client, who sent the photo, name and titles. Donald Wabwire is 
 - Decision: his titles "COO/ Cofounder" and "Tour operator" are shown as "COO and cofounder" with "Tour operator." under it, the same layout as Kasirye Adam Kad.
 - Risk: none new. To undo, remove his entry from `team.json` and build.
 - Not live yet: cPanel needs Mullo's sign-in.
+
+- Amendment 2026-12-29 to C-HB-021: `team/index.html`, `sitemap.xml` and the photo uploaded to the client's cPanel. The site before it is in `/home/hiddkylz/backup-before-donald-2026-12-29`.
+
+## C-HB-022, 2026-12-29, the CEO and founder comes first on the team page
+Asked for by Mullo. Amos Wekesa has the first row alone, with a larger photo, a green ring and a larger name and title. Kasirye Adam Kad, Donald Wabwire and the others follow in the same order. No words added.
+- `src/content/team.json`: `"lead": true` marks the person shown this way. `src/pages/team.php` and `.team .lead` in `public/css/site.css` do the rest.
+- `public/img/team/amos-wekesa.webp`: the same photo at 530 px instead of 360, so it stays sharp.
+- `src/pages/team.php`: photo addresses carry a version from the file's contents, as the styles do (C-HB-015), so visitors get a changed photo.
+- Every page is rebuilt, because the style file's version changed. The backup for C-HB-021 is also the way back from this one.

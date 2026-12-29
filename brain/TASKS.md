@@ -49,3 +49,4 @@
 - [x] T-HB-022 The other team members added (C-HB-020)
 - [ ] T-HB-023 Get Great Lakes Safaris' written consent for its people's names and photos
 - [ ] T-HB-024 Back up, upload and test C-HB-021 on the client's cPanel
+- [ ] T-HB-025 Upload and test C-HB-022 on the client's cPanel

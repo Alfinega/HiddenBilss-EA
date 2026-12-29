@@ -1,5 +1,11 @@
 [
   {
+    "name": "Amos Wekesa",
+    "role": "CEO & Founder",
+    "photo": "amos-wekesa.webp",
+    "lead": true
+  },
+  {
     "name": "Kasirye Adam Kad",
     "role": "Team leader and cofounder",
     "about": "Art and tourism enthusiast, and content creator for art tourism.",
@@ -10,11 +16,6 @@
     "role": "COO and cofounder",
     "about": "Tour operator.",
     "photo": "donald-wabwire.webp"
-  },
-  {
-    "name": "Amos Wekesa",
-    "role": "CEO & Founder",
-    "photo": "amos-wekesa.webp"
   },
   {
     "name": "Jourdan Otis Wasikye",
