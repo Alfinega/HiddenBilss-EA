@@ -66,3 +66,5 @@
 - **V-HB-038 VERIFIED.** Live: 57 sitemap pages plus the team page, llms.txt, manifest and dashboard answer 200, all say "Hidden Bliss EA", none names an itinerary's origin. 16 safaris listed. The booking form accepts all six new ones (checked with an empty date, nothing saved). NOT VERIFIED: a real email with the new name.
 
 - **V-HB-039 VERIFIED, local only.** 50 pages build. A crawl of 401 addresses finds no broken link or picture. Safari list, forms and dashboard list have the seven only.
+
+- **V-HB-040 VERIFIED.** Live: 49 sitemap pages plus llms.txt, manifest and dashboard answer 200. No page mentions a removed safari, and 124 other links and files answer. All nine old addresses redirect. The booking form accepts a current safari and refuses a removed one (checked with an empty date, nothing saved). Team, home and safari pages looked at on desktop, team and home at 500 px wide. NOT VERIFIED: a real phone, a real booking email.

@@ -22,3 +22,6 @@ Live at https://hiddenblissea.com on the client's own cPanel (older zip). The re
 
 ## Amendment, 2026-12-27 (C-HB-010 to C-HB-015)
 The new version is live on https://hiddenblissea.com: pages, both forms, PostgreSQL, dashboard and emails. Still open: licence, trip approval, social links.
+
+## Amendment, 2026-12-29 (C-HB-019)
+Live with 7 safaris, all from the client's own itineraries, and a team page with one person. 50 pages. Still open: the other team members, prices, licence, social links.

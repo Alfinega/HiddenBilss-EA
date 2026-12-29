@@ -45,3 +45,4 @@
 - [x] T-HB-020 Live backup, upload and test of C-HB-017 and C-HB-018 (V-HB-038)
 - [ ] T-HB-021 Back up the live site, upload C-HB-019, test on hiddenblissea.com
 - [ ] T-HB-022 Real names, roles and photos of the other team members, from the client
+- [x] T-HB-021 Live backup, upload and test of C-HB-019 (V-HB-040)
