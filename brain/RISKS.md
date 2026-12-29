@@ -26,3 +26,6 @@
 
 - **R-HB-016, medium, 2026-12-27.** The itinerary file names "Stone City Tours", another Ugandan operator, as author. Ownership not confirmed by the client. Our page uses new words, but the route and hotels come from it.
 - **R-HB-017, medium, 2026-12-27.** Days 3 and 4 of that trip are very full. The page says so and advises a late flight. Hotels and inclusions not confirmed as bookable.
+
+- Amendment 2026-12-29 to R-HB-016: the forwarded emails show the itineraries were sent in February 2024 as "stone city tours" packages by the same person who sent them to the client. Two of the seven (3-day Murchison, 5-day Kibale and Bwindi) carry the Hidden Bliss name, March 2026. Mullo chose to add all. The right to use the other five is still not confirmed.
+- **R-HB-018, medium, 2026-12-29.** Hotels, inclusions and permits in the six trips are the client's word and have not been checked with the hotels. No prices were supplied. Jinja has no photos of its own.

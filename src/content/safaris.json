@@ -1,55 +1,166 @@
 [
   {
-    "slug": "queen-elizabeth-expedition-4-days",
-    "title": "Queen Elizabeth Expedition, 4 days via Fort Portal",
-    "days": 4,
-    "need": "Wonder",
+    "slug": "gorilla-trek-1-day",
+    "title": "1-day gorilla trek in Bwindi",
+    "days": 1,
+    "need": "Awe",
     "parks": [
-      "semuliki",
-      "queen-elizabeth"
+      "bwindi-impenetrable"
     ],
-    "img": "elephants-kazinga-channel",
-    "route": "Entebbe, Fort Portal, Semuliki, Queen Elizabeth and back",
-    "line": "Crater lakes, boiling springs, then lions and hippos in one loop.",
-    "answer": "This four-day loop starts at Entebbe Airport and takes in Fort Portal, the Sempaya hot springs in Semuliki National Park, and Queen Elizabeth National Park. You see caves and crater lakes, watch eggs boil in a natural spring, take game drives and ride a boat among hippos on the Kazinga Channel.",
-    "best": "Active travellers who want culture, hot springs and big game in a short trip",
+    "img": "silverback-gorilla-in-forest",
+    "route": "Kabale, Kisoro, Lake Bunyonyi or a lodge near Bwindi, and back",
+    "line": "For travellers with a single free day in the south-west.",
+    "answer": "This day trip is for people with a small window to see mountain gorillas. We collect you early from Kabale, Kisoro, Lake Bunyonyi or a lodge near Bwindi, take you to the ranger briefing, and drive you back after your hour with a gorilla family.",
+    "best": "Solo travellers, couples and groups who are already near Bwindi",
     "gallery": [
-      "sempaya-male-spring",
-      "lion-yawning-in-tree"
+      "gorilla-face-close-up",
+      "forest-footbridge"
     ],
     "plan": [
       {
-        "title": "Entebbe Airport to Fort Portal",
-        "text": "Your driver-guide meets you at the airport and drives you west to Fort Portal, Uganda's tourism city. As time allows, visit the Amabeere ga Nyinamwiru caves, the crater lakes and the palace of the Tooro Kingdom. Breakfast, lunch and dinner are included.",
-        "night": "Kalya Courts, Fort Portal, or similar"
-      },
-      {
-        "title": "Sempaya hot springs",
-        "text": "Take a guided walk to the male and female springs in Semuliki National Park, where the water is hot enough to boil an egg. Then drive south to Queen Elizabeth National Park. All meals are included.",
-        "night": "Kazinga Wilderness Safari Camp, or similar"
-      },
-      {
-        "title": "Game drive, Ishasha and the Kazinga Channel",
-        "text": "Start early to look for buffalo, elephants and antelope. Visit the Ishasha sector, known for lions that rest in trees, and take a boat on the Kazinga Channel for hippos and water birds. It is a full day with long drives between the two parts of the park. All meals are included.",
-        "night": "Kazinga Wilderness Safari Camp, or similar"
-      },
-      {
-        "title": "Morning game drive and back to Entebbe",
-        "text": "One more early drive, then the road home through Mbarara, with lunch on the way and a stop at the equator in Kayabwe. We drop you at Entebbe International Airport.",
+        "title": "Trek to a gorilla family",
+        "text": "Leave before dawn with a packed lunch, plenty of water and a rain jacket. After the briefing, a ranger leads your group of up to eight visitors into the forest. The walk can take one hour or most of the day. When you find the gorillas you stay with them for one hour. You can hire a porter to carry your bag and help you on steep ground. Afterwards we drive you back to Kabale or Kisoro.",
         "night": ""
       }
     ],
     "permits": [
       {
-        "item": "Semuliki entry, per adult for 24 hours",
-        "price": "US$35"
+        "item": "Gorilla tracking permit, includes park entry that day",
+        "price": "US$800, or US$600 in April, May and November"
+      }
+    ],
+    "included": [
+      "Gorilla permit for visitors living outside Uganda",
+      "Park fees",
+      "The activities in the plan, unless marked optional",
+      "A professional driver-guide and all transport",
+      "Breakfast, lunch, dinner and drinking water",
+      "Taxes"
+    ],
+    "extra": [
+      "Accommodation, before or after the trek",
+      "Domestic flights, if you come from Kampala or Entebbe",
+      "International flights",
+      "Porter hire and tips",
+      "Souvenirs, travel insurance and visa fees",
+      "Any government increase in taxes or park fees"
+    ],
+    "faqs": [
+      {
+        "q": "Can we do this from Kampala in one day?",
+        "a": "Not by road. Bwindi is a full day's drive from Kampala. Come the day before, or take a domestic flight, which costs extra."
       },
       {
-        "item": "Queen Elizabeth entry, per adult for 24 hours",
-        "price": "US$40"
+        "q": "What is the minimum age?",
+        "a": "Fifteen. The rule applies to every gorilla trek in Uganda."
       },
       {
-        "item": "Kazinga Channel launch",
+        "q": "Is this a private trip?",
+        "a": "The vehicle and guide are yours alone. In the forest you join a ranger-led group of up to eight visitors, as everyone does."
+      }
+    ]
+  },
+  {
+    "slug": "jinja-adventure-2-days",
+    "title": "2-day Jinja adventure on the Nile",
+    "days": 2,
+    "need": "A thrill",
+    "parks": [
+      "jinja"
+    ],
+    "img": "nile-bridge-aerial",
+    "route": "Kampala, Ssezibwa Falls, Mabira Forest, Jinja and back",
+    "line": "Zip lines, white water and quad bikes, two hours from Kampala.",
+    "answer": "Two days of adventure close to Kampala. Stop at Ssezibwa Falls, zip-line through Mabira Forest and take a boat to the source of the Nile. The next day, raft the rapids and ride quad bikes before driving home.",
+    "best": "Friends, active couples and anyone with a free weekend",
+    "gallery": [
+      "forest-waterfall",
+      "sunset-over-water"
+    ],
+    "plan": [
+      {
+        "title": "Ssezibwa, Mabira and the source of the Nile",
+        "text": "Drive east past tea and sugar cane, with stops at Ssezibwa Falls and Mabira Forest for zip-lining. In Jinja, take a boat to the place where the Nile leaves Lake Victoria. All meals are included.",
+        "night": "Source of the Nile Suites, Jinja, or similar"
+      },
+      {
+        "title": "Rafting and quad bikes",
+        "text": "After breakfast, meet the rafting team for a safety briefing and a run down the rapids. Have lunch, then ride quad bikes before the drive back to Kampala, or to Entebbe Airport if you are flying out. All meals are included.",
+        "night": ""
+      }
+    ],
+    "permits": [],
+    "included": [
+      "Airport pick-up and drop-off",
+      "The activities in the plan, unless marked optional",
+      "Accommodation as listed, or similar",
+      "A professional driver-guide and all transport",
+      "Meals as listed for each day, and drinking water",
+      "Taxes"
+    ],
+    "extra": [
+      "International flights",
+      "Extra nights before or after the tour, which we can arrange",
+      "Tips. A guideline is US$10 per person per day",
+      "Souvenirs, travel insurance and visa fees",
+      "Any government increase in taxes or park fees"
+    ],
+    "faqs": [
+      {
+        "q": "Do we need rafting experience?",
+        "a": "No. Guides take first-timers and brief you before you start, and you can ask for gentler water. You need to be comfortable swimming. Tell us about any health condition, pregnancy or young children in your group before you book."
+      },
+      {
+        "q": "Can we skip an activity?",
+        "a": "Yes. Tell us what you would rather not do and we will plan the day around it."
+      },
+      {
+        "q": "Can we fly out on the evening of day 2?",
+        "a": "Choose a late flight. Traffic between Jinja, Kampala and Entebbe can be slow."
+      }
+    ]
+  },
+  {
+    "slug": "murchison-falls-rhino-safari-3-days",
+    "title": "Murchison Falls and rhinos, 3 days",
+    "days": 3,
+    "need": "A thrill",
+    "parks": [
+      "murchison-falls"
+    ],
+    "img": "murchison-falls-nile-aerial",
+    "route": "Entebbe or Kampala, Ziwa Rhino Sanctuary, Murchison Falls and back",
+    "line": "Track rhinos on foot, then watch the Nile burst through a gap.",
+    "answer": "Walk with rangers to find rhinos at Ziwa, then continue to Murchison Falls, Uganda's largest national park. You see the falls from the top and from the river, with a morning game drive and an afternoon boat trip in between.",
+    "best": "First-time visitors who want big animals and the Nile in a short trip",
+    "gallery": [
+      "giraffe-herd-with-calf",
+      "nile-crocodile-on-bank"
+    ],
+    "plan": [
+      {
+        "title": "Rhinos, then the top of the falls",
+        "text": "Your driver-guide collects you at about 7 am. Stop at Ziwa Rhino Sanctuary to track rhinos on foot with rangers, have lunch in Masindi, then drive into the park. Stand at the top of the falls, where the whole river pushes through a narrow gap in the rock.",
+        "night": "Red Chilli Rest Camp, or similar"
+      },
+      {
+        "title": "Game drive and boat to the falls",
+        "text": "Set out early to look for giraffes, elephants, buffalo, antelope and lions. Rest over lunch, then take the afternoon boat towards the bottom of the falls, past hippos, crocodiles and many water birds.",
+        "night": "Red Chilli Rest Camp, or similar"
+      },
+      {
+        "title": "Morning in the park and the road home",
+        "text": "Take a last game drive after breakfast, then leave the park with a lunch stop in Masindi. You reach Kampala in the evening, and we can continue to Entebbe Airport.",
+        "night": ""
+      }
+    ],
+    "permits": [
+      {
+        "item": "Murchison Falls entry, per adult for 24 hours",
+        "price": "US$45"
+      },
+      {
+        "item": "Launch trip to the bottom of the falls",
         "price": "US$30"
       }
     ],
@@ -71,16 +182,16 @@
     ],
     "faqs": [
       {
+        "q": "How close do we get to the rhinos?",
+        "a": "You walk with rangers who keep the group at a safe distance. Wear closed shoes and dull colours. Rhino tracking at Ziwa is run by the sanctuary, not the parks authority, so its fee is not in the table above. It is part of your quote."
+      },
+      {
+        "q": "Will we see a shoebill?",
+        "a": "Perhaps. They live in the papyrus near the delta, but a sighting on this trip would be a bonus."
+      },
+      {
         "q": "What time should our flight home be?",
-        "a": "Late in the evening. The drive from Queen Elizabeth National Park to Entebbe takes most of the day, so plan a late flight or let us arrange an extra night near the airport."
-      },
-      {
-        "q": "Can we do this trip at a slower pace?",
-        "a": "Yes. A fifth day lets you see Ishasha without rushing and gives you more time around Fort Portal. Tell us when you write to us."
-      },
-      {
-        "q": "Will we see tree-climbing lions?",
-        "a": "Often, but not always. Ishasha is the best place in Uganda to look, and hot, dry days give the best chance."
+        "a": "Plan a late-night flight, or stay one more night. The drive back takes most of the day."
       }
     ]
   },
@@ -246,6 +357,91 @@
       {
         "q": "Do under-fives pay park entry?",
         "a": "No. Children under five are exempt on the current tariff."
+      }
+    ]
+  },
+  {
+    "slug": "queen-elizabeth-expedition-4-days",
+    "title": "Queen Elizabeth Expedition, 4 days via Fort Portal",
+    "days": 4,
+    "need": "Wonder",
+    "parks": [
+      "semuliki",
+      "queen-elizabeth"
+    ],
+    "img": "elephants-kazinga-channel",
+    "route": "Entebbe, Fort Portal, Semuliki, Queen Elizabeth and back",
+    "line": "Crater lakes, boiling springs, then lions and hippos in one loop.",
+    "answer": "This four-day loop starts at Entebbe Airport and takes in Fort Portal, the Sempaya hot springs in Semuliki National Park, and Queen Elizabeth National Park. You see caves and crater lakes, watch eggs boil in a natural spring, take game drives and ride a boat among hippos on the Kazinga Channel.",
+    "best": "Active travellers who want culture, hot springs and big game in a short trip",
+    "gallery": [
+      "sempaya-male-spring",
+      "lion-yawning-in-tree"
+    ],
+    "plan": [
+      {
+        "title": "Entebbe Airport to Fort Portal",
+        "text": "Your driver-guide meets you at the airport and drives you west to Fort Portal, Uganda's tourism city. As time allows, visit the Amabeere ga Nyinamwiru caves, the crater lakes and the palace of the Tooro Kingdom. Breakfast, lunch and dinner are included.",
+        "night": "Kalya Courts, Fort Portal, or similar"
+      },
+      {
+        "title": "Sempaya hot springs",
+        "text": "Take a guided walk to the male and female springs in Semuliki National Park, where the water is hot enough to boil an egg. Then drive south to Queen Elizabeth National Park. All meals are included.",
+        "night": "Kazinga Wilderness Safari Camp, or similar"
+      },
+      {
+        "title": "Game drive, Ishasha and the Kazinga Channel",
+        "text": "Start early to look for buffalo, elephants and antelope. Visit the Ishasha sector, known for lions that rest in trees, and take a boat on the Kazinga Channel for hippos and water birds. It is a full day with long drives between the two parts of the park. All meals are included.",
+        "night": "Kazinga Wilderness Safari Camp, or similar"
+      },
+      {
+        "title": "Morning game drive and back to Entebbe",
+        "text": "One more early drive, then the road home through Mbarara, with lunch on the way and a stop at the equator in Kayabwe. We drop you at Entebbe International Airport.",
+        "night": ""
+      }
+    ],
+    "permits": [
+      {
+        "item": "Semuliki entry, per adult for 24 hours",
+        "price": "US$35"
+      },
+      {
+        "item": "Queen Elizabeth entry, per adult for 24 hours",
+        "price": "US$40"
+      },
+      {
+        "item": "Kazinga Channel launch",
+        "price": "US$30"
+      }
+    ],
+    "included": [
+      "Airport pick-up and drop-off",
+      "Park fees for visitors living outside Uganda",
+      "The activities in the plan, unless marked optional",
+      "Accommodation as listed, or similar",
+      "A professional driver-guide and all transport",
+      "Meals as listed for each day, and drinking water",
+      "Taxes"
+    ],
+    "extra": [
+      "International flights",
+      "Extra nights before or after the tour, which we can arrange",
+      "Tips. A guideline is US$10 per person per day",
+      "Souvenirs, travel insurance and visa fees",
+      "Any government increase in taxes or park fees"
+    ],
+    "faqs": [
+      {
+        "q": "What time should our flight home be?",
+        "a": "Late in the evening. The drive from Queen Elizabeth National Park to Entebbe takes most of the day, so plan a late flight or let us arrange an extra night near the airport."
+      },
+      {
+        "q": "Can we do this trip at a slower pace?",
+        "a": "Yes. A fifth day lets you see Ishasha without rushing and gives you more time around Fort Portal. Tell us when you write to us."
+      },
+      {
+        "q": "Will we see tree-climbing lions?",
+        "a": "Often, but not always. Ishasha is the best place in Uganda to look, and hot, dry days give the best chance."
       }
     ]
   },
@@ -503,6 +699,203 @@
     ]
   },
   {
+    "slug": "kibale-bwindi-primates-5-days",
+    "title": "5 days of chimpanzees and gorillas",
+    "days": 5,
+    "need": "Awe",
+    "parks": [
+      "kibale-forest",
+      "queen-elizabeth",
+      "bwindi-impenetrable"
+    ],
+    "img": "chimpanzee-portrait",
+    "route": "Entebbe or Kampala, Kibale, Ishasha, Bwindi and back",
+    "line": "Two great apes, two forests, with lions on the road between them.",
+    "answer": "Track chimpanzees in Kibale and mountain gorillas in Bwindi on one five-day trip. Between the two forests you cross the Ishasha plains to look for lions in the trees, and you spend time with communities at Bigodi and with the Batwa.",
+    "best": "Travellers who come to Uganda mainly for its primates",
+    "gallery": [
+      "gorilla-mother-and-infant",
+      "batwa-community-fire"
+    ],
+    "plan": [
+      {
+        "title": "Kampala to Kibale",
+        "text": "Drive west through Mityana, with stops at roadside markets to eat and talk with the sellers. All meals are included.",
+        "night": "Wild Tracks Overland Camp, or similar"
+      },
+      {
+        "title": "Chimpanzees and Bigodi",
+        "text": "Follow a ranger into the forest to find chimpanzees. Later, walk the Bigodi wetland with a local guide and meet people from the community that looks after it.",
+        "night": "Kibale Guest Cottages, or similar"
+      },
+      {
+        "title": "Ishasha to Bwindi",
+        "text": "Drive south through Queen Elizabeth National Park. Take a guided game drive at Ishasha, known for lions that rest in trees, then continue to Ruhija on the edge of Bwindi.",
+        "night": "Ruhija Gorilla Lodge, or similar"
+      },
+      {
+        "title": "Mountain gorillas",
+        "text": "Join the ranger briefing and trek to a gorilla family, where you have one hour with them. Later, if the trek ends in good time, visit a Batwa community.",
+        "night": "Ruhija Gorilla Lodge, or similar"
+      },
+      {
+        "title": "The road home",
+        "text": "Drive back through Mbarara, with a stop at the equator in Kayabwe. We drop you in Kampala or at Entebbe Airport.",
+        "night": ""
+      }
+    ],
+    "permits": [
+      {
+        "item": "Chimpanzee tracking permit, Kibale",
+        "price": "US$250, or US$200 in April, May and November"
+      },
+      {
+        "item": "Gorilla tracking permit, includes park entry that day",
+        "price": "US$800, or US$600 in April, May and November"
+      },
+      {
+        "item": "Queen Elizabeth entry, per adult for 24 hours",
+        "price": "US$40"
+      }
+    ],
+    "included": [
+      "Gorilla and chimpanzee permits for visitors living outside Uganda",
+      "Airport pick-up and drop-off",
+      "Park fees for visitors living outside Uganda",
+      "The activities in the plan, unless marked optional",
+      "Accommodation as listed, or similar",
+      "A professional driver-guide and all transport",
+      "Meals as listed for each day, and drinking water",
+      "Taxes"
+    ],
+    "extra": [
+      "International flights",
+      "Extra nights before or after the tour, which we can arrange",
+      "Tips. A guideline is US$10 per person per day",
+      "Souvenirs, travel insurance and visa fees",
+      "Any government increase in taxes or park fees"
+    ],
+    "faqs": [
+      {
+        "q": "Are there age limits?",
+        "a": "Yes. You must be at least 12 to track chimpanzees and 15 to track gorillas."
+      },
+      {
+        "q": "How fit do we need to be?",
+        "a": "You should be able to walk uphill for several hours. Gorilla treks can be steep, wet and long. A porter helps a great deal."
+      },
+      {
+        "q": "Can we fly home on day 5?",
+        "a": "Only on a late-night flight. The drive from Bwindi takes the whole day, so an extra night near Entebbe is safer."
+      }
+    ]
+  },
+  {
+    "slug": "chimps-and-big-game-6-days",
+    "title": "6 days of chimpanzees and big game",
+    "days": 6,
+    "need": "Wonder",
+    "parks": [
+      "murchison-falls",
+      "kibale-forest",
+      "queen-elizabeth"
+    ],
+    "img": "chimpanzee-calling",
+    "route": "Entebbe, Ziwa, Murchison Falls, Kibale, Queen Elizabeth and back",
+    "line": "Rhinos, the Nile, chimpanzees and the Kazinga Channel in six days.",
+    "answer": "This loop joins three of Uganda's best-known parks. Track rhinos at Ziwa, see Murchison Falls from the river, follow chimpanzees through Kibale, and finish with a game drive and boat trip in Queen Elizabeth National Park.",
+    "best": "First-time visitors with a week, who want variety more than rest",
+    "gallery": [
+      "murchison-falls-gorge",
+      "elephant-swimming"
+    ],
+    "plan": [
+      {
+        "title": "Rhinos on the way north",
+        "text": "Your driver-guide meets you in Entebbe. Track rhinos on foot at Ziwa Rhino Sanctuary, stop for lunch in Masindi and reach your camp at Murchison Falls by evening.",
+        "night": "Red Chilli Rest Camp, or similar"
+      },
+      {
+        "title": "Game drive and the Nile",
+        "text": "Look for elephants, giraffes, buffalo, kob and lions on the northern side of the park, then take the boat towards the falls. If you like, hike from the river to the top. It is steep, and the view is worth it.",
+        "night": "Red Chilli Rest Camp, or similar"
+      },
+      {
+        "title": "The long road to Kibale",
+        "text": "See the top of the falls if you did not hike, then drive south to the forest. It is mostly a travel day, with time to rest when you arrive.",
+        "night": "Isunga Lodge, or similar"
+      },
+      {
+        "title": "Chimpanzees and Bigodi",
+        "text": "The briefing starts at about 8 am. Once you find the chimpanzees you have up to an hour with them. Walk the Bigodi wetland, have lunch, then drive to Queen Elizabeth National Park.",
+        "night": "Kazinga Wilderness Safari Camp, or similar"
+      },
+      {
+        "title": "Plains and the Kazinga Channel",
+        "text": "Go out early for lions, elephants, buffalo and antelope. After lunch, take a boat on the channel among hippos, crocodiles and water birds.",
+        "night": "Kazinga Wilderness Safari Camp, or similar"
+      },
+      {
+        "title": "Back to Entebbe",
+        "text": "If your flight is late enough, visit the Katwe salt lake or drive among the explosion craters first. Lunch is on the road, and we drop you at the airport or your hotel.",
+        "night": ""
+      }
+    ],
+    "permits": [
+      {
+        "item": "Murchison Falls entry, per adult for 24 hours",
+        "price": "US$45"
+      },
+      {
+        "item": "Launch trip to the bottom of the falls",
+        "price": "US$30"
+      },
+      {
+        "item": "Chimpanzee tracking permit, Kibale",
+        "price": "US$250, or US$200 in April, May and November"
+      },
+      {
+        "item": "Queen Elizabeth entry, per adult for 24 hours",
+        "price": "US$40"
+      },
+      {
+        "item": "Kazinga Channel launch",
+        "price": "US$30"
+      }
+    ],
+    "included": [
+      "Chimpanzee permit for visitors living outside Uganda",
+      "Airport pick-up and drop-off",
+      "Park fees for visitors living outside Uganda",
+      "The activities in the plan, unless marked optional",
+      "Accommodation as listed, or similar",
+      "A professional driver-guide and all transport",
+      "Meals as listed for each day, and drinking water",
+      "Taxes"
+    ],
+    "extra": [
+      "International flights",
+      "Extra nights before or after the tour, which we can arrange",
+      "Tips. A guideline is US$10 per person per day",
+      "Souvenirs, travel insurance and visa fees",
+      "Any government increase in taxes or park fees"
+    ],
+    "faqs": [
+      {
+        "q": "Will we see the Big Five?",
+        "a": "You have a chance. Rhinos live at Ziwa, and lion, elephant, buffalo and leopard live in the parks. Leopards are the hardest to find, and no sighting is certain. Rhino tracking at Ziwa is run by the sanctuary, not the parks authority, so its fee is not in the table above. It is part of your quote."
+      },
+      {
+        "q": "Can we add gorillas?",
+        "a": "Yes. Allow at least two more days for Bwindi, and book the permit early."
+      },
+      {
+        "q": "Is there a minimum age?",
+        "a": "Yes, 12 for tracking chimpanzees."
+      }
+    ]
+  },
+  {
     "slug": "uganda-honeymoon-safari-7-days",
     "title": "7-day Uganda honeymoon safari",
     "days": 7,
@@ -686,6 +1079,171 @@
       {
         "q": "Can we do it in reverse?",
         "a": "Yes. Starting with gorillas works well if permits are only available early in your dates."
+      }
+    ]
+  },
+  {
+    "slug": "all-uganda-parks-15-days",
+    "title": "15 days around Uganda",
+    "days": 15,
+    "need": "Wonder",
+    "parks": [
+      "kampala",
+      "jinja",
+      "mount-elgon-sipi-falls",
+      "kidepo-valley",
+      "murchison-falls",
+      "kibale-forest",
+      "queen-elizabeth",
+      "bwindi-impenetrable",
+      "lake-bunyonyi",
+      "lake-mburo"
+    ],
+    "img": "giraffe-and-acacia",
+    "route": "Entebbe, Kampala, Jinja, Sipi Falls, Kidepo, Murchison Falls, Kibale, Queen Elizabeth, Bwindi, Lake Bunyonyi, Lake Mburo and back",
+    "line": "The whole country in one loop, with gorillas and chimpanzees.",
+    "answer": "Fifteen days take you right around Uganda: the source of the Nile, Sipi Falls, remote Kidepo, Murchison Falls, chimpanzees in Kibale, the Kazinga Channel, gorillas in Bwindi, Lake Bunyonyi and the zebras of Lake Mburo.",
+    "best": "Travellers with two full weeks who enjoy life on the road",
+    "gallery": [
+      "baby-gorilla-hanging-from-branch",
+      "lioness-walking"
+    ],
+    "plan": [
+      {
+        "title": "Arrive and see Kampala",
+        "text": "Your guide meets you at the airport, goes through the trip with you and takes you to your hotel. Then see the city, including the Uganda National Mosque on Old Kampala hill.",
+        "night": "Dolphin Suites, Kampala, or similar"
+      },
+      {
+        "title": "The source of the Nile",
+        "text": "Drive to Jinja for lunch, then take an afternoon boat to the place where the Nile leaves Lake Victoria.",
+        "night": "Source of the Nile Suites, Jinja, or similar"
+      },
+      {
+        "title": "Sipi Falls",
+        "text": "Drive to the foothills of Mount Elgon and walk to the three waterfalls with a local guide. The tallest drops about 100 metres.",
+        "night": "Sipi River Lodge, or similar"
+      },
+      {
+        "title": "North to Kidepo",
+        "text": "A long and beautiful drive through Karamoja to Uganda's far north-east. If you arrive in time, take a short game drive in the Narus Valley.",
+        "night": "Kidepo Savannah Lodge, or similar"
+      },
+      {
+        "title": "Kidepo Valley",
+        "text": "A full day in the park. Look for buffalo herds, elephants, zebras, lions and antelope in the Narus Valley. If the route is open, drive towards the hot springs near the South Sudan border.",
+        "night": "Kidepo Savannah Lodge, or similar"
+      },
+      {
+        "title": "Across to Murchison Falls",
+        "text": "Drive west to Uganda's largest national park and settle in beside the Nile.",
+        "night": "Red Chilli Rest Camp, or similar"
+      },
+      {
+        "title": "Game drive and boat trip",
+        "text": "Start early on the northern plains, among giraffes, elephants and kob. After lunch, take the boat upstream towards the falls.",
+        "night": "Red Chilli Rest Camp, or similar"
+      },
+      {
+        "title": "South to Kibale",
+        "text": "A whole day on the road, with lunch on the way and an easy evening at the lodge.",
+        "night": "Isunga Lodge, or similar"
+      },
+      {
+        "title": "Chimpanzees",
+        "text": "Follow a ranger into the forest to find chimpanzees and spend up to an hour with them. Kibale has 13 kinds of primate, so look up often.",
+        "night": "Isunga Lodge, or similar"
+      },
+      {
+        "title": "Bigodi and Queen Elizabeth",
+        "text": "Walk the Bigodi wetland for birds and monkeys, then drive about two hours to Queen Elizabeth National Park. Take an afternoon game drive or see the explosion craters.",
+        "night": "Kazinga Wilderness Safari Camp, or similar"
+      },
+      {
+        "title": "Kasenyi plains and the Kazinga Channel",
+        "text": "Spend the morning on the Kasenyi plains looking for lions, elephants, hyenas and kob. In the afternoon, take a boat among hippos, crocodiles and water birds.",
+        "night": "Kazinga Wilderness Safari Camp, or similar"
+      },
+      {
+        "title": "Ishasha to Bwindi",
+        "text": "Look for tree-climbing lions at Ishasha, where the chance is about even, then continue to the edge of Bwindi and rest before the trek.",
+        "night": "Ruhondeza Lodge and Campsite, or similar"
+      },
+      {
+        "title": "Gorillas, then Lake Bunyonyi",
+        "text": "Trek with rangers to a gorilla family and spend one hour with them. Afterwards, drive to Lake Bunyonyi and its 29 islands.",
+        "night": "Bunyonyi Safaris Resort, or similar"
+      },
+      {
+        "title": "Lake Mburo",
+        "text": "Drive through Mbarara to Lake Mburo National Park. An afternoon game drive looks for zebra, eland, impala and topi.",
+        "night": "Leopard Rest Camp, or similar"
+      },
+      {
+        "title": "A walk among zebras, then home",
+        "text": "Walk in the park with an armed ranger, with a view over the lakes. Then drive to Entebbe Airport, with a stop at the equator.",
+        "night": ""
+      }
+    ],
+    "permits": [
+      {
+        "item": "Gorilla tracking permit, includes park entry that day",
+        "price": "US$800, or US$600 in April, May and November"
+      },
+      {
+        "item": "Chimpanzee tracking permit, Kibale",
+        "price": "US$250, or US$200 in April, May and November"
+      },
+      {
+        "item": "Kidepo entry, per adult for 24 hours",
+        "price": "US$40"
+      },
+      {
+        "item": "Murchison Falls entry, per adult for 24 hours",
+        "price": "US$45"
+      },
+      {
+        "item": "Launch trip to the bottom of the falls",
+        "price": "US$30"
+      },
+      {
+        "item": "Queen Elizabeth and Lake Mburo entry, per adult for 24 hours",
+        "price": "US$40 each"
+      },
+      {
+        "item": "Kazinga Channel launch",
+        "price": "US$30"
+      }
+    ],
+    "included": [
+      "Gorilla and chimpanzee permits for visitors living outside Uganda",
+      "Airport pick-up and drop-off",
+      "Park fees for visitors living outside Uganda",
+      "The activities in the plan, unless marked optional",
+      "Accommodation as listed, or similar",
+      "A professional driver-guide and all transport",
+      "Meals as listed for each day, and drinking water",
+      "Taxes"
+    ],
+    "extra": [
+      "International flights",
+      "Extra nights before or after the tour, which we can arrange",
+      "Tips. A guideline is US$10 per person per day",
+      "Souvenirs, travel insurance and visa fees",
+      "Any government increase in taxes or park fees"
+    ],
+    "faqs": [
+      {
+        "q": "Is it a lot of driving?",
+        "a": "Yes. Days 4, 6 and 8 are long drives. Flying to or from Kidepo saves time at extra cost, and we can also cut a stop so you stay longer elsewhere."
+      },
+      {
+        "q": "Is it safe to travel to Kidepo?",
+        "a": "Several governments publish specific advice for Karamoja and the northern border. Read yours before you book. We can plan a route without Kidepo if you prefer."
+      },
+      {
+        "q": "Are there age limits?",
+        "a": "Yes. You must be at least 12 to track chimpanzees and 15 to track gorillas."
       }
     ]
   }

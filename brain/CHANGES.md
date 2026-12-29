@@ -106,3 +106,10 @@ Asked for by Mullo. The client sent one itinerary, "Queen Elizabeth Expedition" 
 - Not yet uploaded: the client's cPanel was signed out.
 
 - Amendment 2026-12-27 to C-HB-016: uploaded to the client's cPanel, 57 files. The site before it was copied to `/home/hiddkylz/backup-before-itinerary-2026-12-27` first.
+
+## C-HB-017, 2026-12-29, six more safaris from the client
+Mullo forwarded the client's email with seven itineraries and asked for them to be added. The seventh is the Queen Elizabeth one from C-HB-016.
+- New in `src/content/safaris.json`: `gorilla-trek-1-day`, `jinja-adventure-2-days`, `murchison-falls-rhino-safari-3-days`, `kibale-bwindi-primates-5-days`, `chimps-and-big-game-6-days`, `all-uganda-parks-15-days`. 16 safaris in all, sorted by length, the client's first within each length.
+- Written in new words. Fixed: black rhinos at Ziwa, wildebeest in Kidepo, Uganda kob at Lake Mburo, Jinja and other hotels "outside Bwindi", the two Kidepo days in the wrong order, night 2 in both Jinja and Sipi, the old US$15 porter price. No sighting is promised. Other company's name removed.
+- `src/pages/safari.php`, `src/parts/trips.php`: handle 1-day trips and trips with no park fee. `src/pages/safaris.php`, `src/build.php`: "1 to 15 days".
+- Not uploaded yet: Claude in Chrome is not connected.

@@ -41,3 +41,4 @@
 - [ ] T-HB-018 Back up the live site, upload C-HB-016, test on hiddenblissea.com
 - [ ] T-HB-019 From the client: team names, roles, photos; who owns the itinerary; price; the other itineraries
 - [x] T-HB-018 Live backup, upload and test of C-HB-016 (V-HB-035)
+- [ ] T-HB-020 Back up the live site, upload C-HB-017, test on hiddenblissea.com

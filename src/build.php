@@ -41,8 +41,8 @@ save_page(['path' => '/', 'title' => "{$site['name']} | Uganda safaris, gorilla 
 
 /* ---------- safaris ---------- */
 $trail = ['Safaris' => '/safaris/'];
-save_page(['path' => '/safaris/', 'title' => 'Uganda safaris: 3 to 10 day itineraries', 'picture' => 'giraffe-and-kob-by-the-nile', 'trail' => $trail, 'type' => 'CollectionPage',
-    'description' => 'Sample Uganda safari itineraries from 3 to 10 days, with day-by-day plans, maps and official permit prices for gorillas, boat trips and parks.',
+save_page(['path' => '/safaris/', 'title' => 'Uganda safaris: 1 to 15 day itineraries', 'picture' => 'giraffe-and-kob-by-the-nile', 'trail' => $trail, 'type' => 'CollectionPage',
+    'description' => 'Sample Uganda safari itineraries from 1 to 15 days, with day-by-day plans, maps and official permit prices for gorillas, boat trips and parks.',
     'data' => [item_list(array_map(fn($t) => ['url' => "$base/safaris/{$t['slug']}/", 'name' => $t['title']], $safaris))],
 ], render('pages/safaris', ['trail' => $trail]));
 

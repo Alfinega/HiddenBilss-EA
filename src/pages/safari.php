@@ -1,6 +1,6 @@
 <?php ob_start() ?>
 <dl class="facts">
-  <div><dt>Length</dt><dd><?= $t['days'] ?> days, <?= $t['days'] - 1 ?> nights</dd></div>
+  <div><dt>Length</dt><dd><?= $t['days'] === 1 ? '1 day' : "{$t['days']} days, " . ($t['days'] - 1) . ($t['days'] === 2 ? ' night' : ' nights') ?></dd></div>
   <div><dt>Route</dt><dd><?= e($t['route']) ?></dd></div>
   <div><dt>Good for</dt><dd><?= e($t['best']) ?></dd></div>
 </dl>
@@ -10,7 +10,7 @@
 
 <section class="wrap two">
   <div class="main">
-    <h2>Day by day</h2>
+    <h2><?= $t['days'] === 1 ? 'The day' : 'Day by day' ?></h2>
     <ol class="plan">
 <?php foreach ($t['plan'] as $i => $d): ?>
       <li>
@@ -22,6 +22,7 @@
       </li>
 <?php endforeach ?>
     </ol>
+<?php if ($t['permits']): ?>
     <div class="scroll" tabindex="0" role="region" aria-label="Table">
       <table>
         <caption>Official fees on this trip, for adults living outside Uganda</caption>
@@ -33,6 +34,8 @@
       </table>
     </div>
     <?= part('sources', ['sources' => [$common['tariff']]]) ?>
+
+<?php endif ?>
     <div class="inc">
       <div>
         <h2><?= isset($t['included']) ? 'Included' : 'Usually included' ?></h2>
