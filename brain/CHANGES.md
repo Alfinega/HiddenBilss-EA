@@ -129,3 +129,5 @@ Asked for by the client, confirmed by Mullo. The nine safaris written at the sta
 - `public/.htaccess` and `vercel.json`: old addresses redirect to the closest safari or the list.
 - `src/content/team.json`: Kasirye Adam Kad, with the photo and words the client sent on WhatsApp. `public/img/team/`. The team page is now open to search engines.
 - Decision D-HB-025. Risk R-HB-019.
+
+- Amendment 2026-12-29 to C-HB-019: the team page is laid out like the client's example, with round photos in centred rows (`.team` in `public/css/site.css`, `src/pages/team.php`). To add a person, add a line to `src/content/team.json` and a photo to `public/img/team/`, then build. No empty profiles are shown.
