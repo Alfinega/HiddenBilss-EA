@@ -117,3 +117,5 @@ Mullo forwarded the client's email with seven itineraries and asked for them to 
 ## C-HB-018, 2026-12-29, the name is "Hidden Bliss EA"
 Asked for by Mullo. `src/site.json` holds the name, so every page, the forms' emails and the dashboard follow. Also `src/content/guides.json`, the old alternate name in `src/lib.php`, and the phone header in `public/css/site.css` so the name stays on one line. The logo picture is unchanged.
 - Packed with C-HB-017 in one upload. Not live yet: cPanel needs Mullo's sign-in.
+
+- Amendment 2026-12-29 to C-HB-017 and C-HB-018: uploaded to the client's cPanel, 68 files. The site before it is in `/home/hiddkylz/backup-before-rename-2026-12-29`.
