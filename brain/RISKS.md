@@ -33,3 +33,5 @@
 - Amendment 2026-12-29: R-HB-016 closed. The client confirmed through Mullo that all seven itineraries may be used on this website.
 
 - **R-HB-019, medium, 2026-12-29.** With the nine gone, no set safari covers Mgahinga, Toro-Semliki, Pian Upe or honeymoons. Their pages stay and lead to the plan page or to the nearest trip.
+
+- **R-HB-020, high, 2026-12-29.** The merger and the right to show the eight people rest on Mullo's word. Claude found no public announcement and has seen no agreement from Great Lakes Safaris. Keep its written consent with the client's records.

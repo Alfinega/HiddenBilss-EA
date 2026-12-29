@@ -35,3 +35,5 @@
 - **D-HB-025, 2026-12-29.** The client's "Meet the Team" picture is not used. All eight names and job titles in it are on another Ugandan operator's own public team page. They stay off until the client confirms they work for Hidden Bliss EA.
 
 - Amendment 2026-12-29 to D-HB-025: Mullo traced the picture to the other operator's team page, which confirms it. Those people are not shown as Hidden Bliss EA's team.
+
+- **D-HB-026, 2026-12-29.** Replaces D-HB-025. Mullo says Great Lakes Safaris and Hidden Bliss EA are merging into one company, that the eight people keep their titles, and that this may be shown publicly.

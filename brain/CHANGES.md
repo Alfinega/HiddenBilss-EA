@@ -135,3 +135,6 @@ Asked for by the client, confirmed by Mullo. The nine safaris written at the sta
 - Amendment 2026-12-29 to C-HB-019: uploaded to the client's cPanel, 56 files. The nine old folders are in cPanel's trash. The site before it is in `/home/hiddkylz/backup-before-safari-cleanup-2026-12-29`.
 
 - Amendment 2026-12-29 to C-HB-019: a title in `team.json` is now optional (`src/pages/team.php`). The pages come out the same.
+
+## C-HB-020, 2026-12-29, eight more people on the team page
+Asked for by Mullo. Names, photos and job titles come from https://greatlakessafaris.com/our-team/, the page Mullo gave. No descriptions. `src/content/team.json`, `public/img/team/`. One spelling fixed: "Procurement".
