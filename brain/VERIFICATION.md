@@ -68,3 +68,5 @@
 - **V-HB-039 VERIFIED, local only.** 50 pages build. A crawl of 401 addresses finds no broken link or picture. Safari list, forms and dashboard list have the seven only.
 
 - **V-HB-040 VERIFIED.** Live: 49 sitemap pages plus llms.txt, manifest and dashboard answer 200. No page mentions a removed safari, and 124 other links and files answer. All nine old addresses redirect. The booking form accepts a current safari and refuses a removed one (checked with an empty date, nothing saved). Team, home and safari pages looked at on desktop, team and home at 500 px wide. NOT VERIFIED: a real phone, a real booking email.
+
+- **V-HB-041 VERIFIED.** Live team page shows nine people with the right names, titles and photos, on desktop and at 500 px wide. NOT VERIFIED: a real phone.

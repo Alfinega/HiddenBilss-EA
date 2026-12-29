@@ -25,3 +25,6 @@ The new version is live on https://hiddenblissea.com: pages, both forms, Postgre
 
 ## Amendment, 2026-12-29 (C-HB-019)
 Live with 7 safaris, all from the client's own itineraries, and a team page with one person. 50 pages. Still open: the other team members, prices, licence, social links.
+
+## Amendment, 2026-12-29 (C-HB-020)
+The team page now has nine people.

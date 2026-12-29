@@ -46,3 +46,5 @@
 - [ ] T-HB-021 Back up the live site, upload C-HB-019, test on hiddenblissea.com
 - [ ] T-HB-022 Real names, roles and photos of the other team members, from the client
 - [x] T-HB-021 Live backup, upload and test of C-HB-019 (V-HB-040)
+- [x] T-HB-022 The other team members added (C-HB-020)
+- [ ] T-HB-023 Get Great Lakes Safaris' written consent for its people's names and photos

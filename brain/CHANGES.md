@@ -138,3 +138,5 @@ Asked for by the client, confirmed by Mullo. The nine safaris written at the sta
 
 ## C-HB-020, 2026-12-29, eight more people on the team page
 Asked for by Mullo. Names, photos and job titles come from https://greatlakessafaris.com/our-team/, the page Mullo gave. No descriptions. `src/content/team.json`, `public/img/team/`. One spelling fixed: "Procurement".
+
+- Amendment 2026-12-29 to C-HB-020: uploaded to the client's cPanel, 11 files. The backup for C-HB-019 is also the way back from this one.
