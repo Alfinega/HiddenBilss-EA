@@ -140,3 +140,9 @@ Asked for by the client, confirmed by Mullo. The nine safaris written at the sta
 Asked for by Mullo. Names, photos and job titles come from https://greatlakessafaris.com/our-team/, the page Mullo gave. No descriptions. `src/content/team.json`, `public/img/team/`. One spelling fixed: "Procurement".
 
 - Amendment 2026-12-29 to C-HB-020: uploaded to the client's cPanel, 11 files. The backup for C-HB-019 is also the way back from this one.
+
+## C-HB-021, 2026-12-29, one more person on the team page
+Asked for by the client, who sent the photo, name and titles. Donald Wabwire is second on the page, after Kasirye Adam Kad. `src/content/team.json`, `public/img/team/donald-wabwire.webp` (cropped to head and shoulders), page and sitemap rebuilt.
+- Decision: his titles "COO/ Cofounder" and "Tour operator" are shown as "COO and cofounder" with "Tour operator." under it, the same layout as Kasirye Adam Kad.
+- Risk: none new. To undo, remove his entry from `team.json` and build.
+- Not live yet: cPanel needs Mullo's sign-in.
