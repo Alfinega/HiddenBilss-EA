@@ -133,3 +133,5 @@ Asked for by the client, confirmed by Mullo. The nine safaris written at the sta
 - Amendment 2026-12-29 to C-HB-019: the team page is laid out like the client's example, with round photos in centred rows (`.team` in `public/css/site.css`, `src/pages/team.php`). To add a person, add a line to `src/content/team.json` and a photo to `public/img/team/`, then build. No empty profiles are shown.
 
 - Amendment 2026-12-29 to C-HB-019: uploaded to the client's cPanel, 56 files. The nine old folders are in cPanel's trash. The site before it is in `/home/hiddkylz/backup-before-safari-cleanup-2026-12-29`.
+
+- Amendment 2026-12-29 to C-HB-019: a title in `team.json` is now optional (`src/pages/team.php`). The pages come out the same.
