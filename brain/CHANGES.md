@@ -164,3 +164,5 @@ Asked for by Mullo. Kasirye Adam Kad and Donald Wabwire stay. The other eight pe
 - Every page is rebuilt, because the style file's version changed.
 - To undo: restore the entries and photos from commit 0feea01 and build.
 - Not live yet.
+
+- Amendment 2026-12-30 to C-HB-023: live. 52 files uploaded to the client's cPanel, and the eight photo files moved to cPanel's trash. The site before it is in `/home/hiddkylz/backup-before-two-people-2026-12-30`.
