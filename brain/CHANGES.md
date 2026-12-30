@@ -157,3 +157,10 @@ Asked for by Mullo. Amos Wekesa has the first row alone, with a larger photo, a 
 - Every page is rebuilt, because the style file's version changed. The backup for C-HB-021 is also the way back from this one.
 
 - Amendment 2026-12-29 to C-HB-022: uploaded to the client's cPanel, 53 files. Space added above the first row before the upload.
+
+## C-HB-023, 2026-12-30, the team page shows two people
+Asked for by Mullo. Kasirye Adam Kad and Donald Wabwire stay. The other eight people are off the page, and their photos are removed from `public/img/team/`. Supersedes the eight entries of C-HB-020 and the first row of C-HB-022.
+- `src/content/team.json`: two entries. `src/pages/team.php` and `.team.few` in `public/css/site.css`: with fewer than four people the photos and names are larger. The `lead` style stays in the code, unused.
+- Every page is rebuilt, because the style file's version changed.
+- To undo: restore the entries and photos from commit 0feea01 and build.
+- Not live yet.

@@ -1,11 +1,5 @@
 [
   {
-    "name": "Amos Wekesa",
-    "role": "CEO & Founder",
-    "photo": "amos-wekesa.webp",
-    "lead": true
-  },
-  {
     "name": "Kasirye Adam Kad",
     "role": "Team leader and cofounder",
     "about": "Art and tourism enthusiast, and content creator for art tourism.",
@@ -16,40 +10,5 @@
     "role": "COO and cofounder",
     "about": "Tour operator.",
     "photo": "donald-wabwire.webp"
-  },
-  {
-    "name": "Jourdan Otis Wasikye",
-    "role": "Head of Corporate Services",
-    "photo": "jourdan-otis-wasikye.webp"
-  },
-  {
-    "name": "Lagrima Klein-Byamugisha",
-    "role": "Business Development Manager",
-    "photo": "lagrima-klein-byamugisha.webp"
-  },
-  {
-    "name": "Adele Cutler",
-    "role": "PR & Marketing Specialist",
-    "photo": "adele-cutler.webp"
-  },
-  {
-    "name": "Jenny Paliakkara Lona",
-    "role": "Head of Finance",
-    "photo": "jenny-paliakkara-lona.webp"
-  },
-  {
-    "name": "Nick Kasirye",
-    "role": "Procurement & Logistics Manager",
-    "photo": "nick-kasirye.webp"
-  },
-  {
-    "name": "Paul Kasami",
-    "role": "Sales Manager",
-    "photo": "paul-kasami.webp"
-  },
-  {
-    "name": "Sylvia Mutesi",
-    "role": "Tour Consultant/Rwanda",
-    "photo": "sylvia-mutesi.webp"
   }
 ]

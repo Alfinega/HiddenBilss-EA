@@ -50,3 +50,5 @@
 - [ ] T-HB-023 Get Great Lakes Safaris' written consent for its people's names and photos
 - [x] T-HB-024 Back up, upload and test C-HB-021 on the client's cPanel
 - [x] T-HB-025 Upload and test C-HB-022 on the client's cPanel
+- [ ] T-HB-026 Back up, upload and test C-HB-023 on the client's cPanel, and remove the eight photo files there
+- [x] T-HB-023 No longer needed: the eight people are off the site (C-HB-023)
