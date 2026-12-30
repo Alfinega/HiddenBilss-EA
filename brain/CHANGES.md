@@ -174,3 +174,4 @@ Asked for by Mullo. Decision D-HB-027, risk R-HB-021.
 - Redirects in `public/.htaccess` and `vercel.json`: every old address, those from C-HB-019 included, goes straight to its new one.
 - To undo: build from commit 8a08349.
 - On the preview only. Not live yet: cPanel needs Mullo's sign-in. The old `safaris` and `guides/uganda-safari-cost` folders must be moved to the trash there after the upload.
+- **C-HB-024, amendment, 2026-12-30.** Live since 11:25 AM Kampala. Backup on the hosting: `backup-before-itineraries-2026-12-30`. The old `safaris` and `guides/uganda-safari-cost` folders are in the hosting trash. Test: V-HB-046.
