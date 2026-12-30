@@ -1,8 +1,8 @@
-<?= part('intro', ['trail' => $trail, 'heading' => 'Travel is remedy', 'answer' => $site['name'] . ' plans safaris in Uganda. Our motto is on the badge: travel is remedy. We ask what you need first, then choose the place, the pace and the season to match.', 'picture' => 'ranger-at-waterfall']) ?>
+<?= part('intro', ['trail' => $trail, 'heading' => 'Travel is remedy', 'answer' => $site['name'] . ' plans itineraries in Uganda. Our motto is on the badge: travel is remedy. We ask what you need first, then choose the place, the pace and the season to match.', 'picture' => 'ranger-at-waterfall']) ?>
 <section class="wrap two">
   <div class="main">
     <h2>How we plan</h2>
-    <p>Most safari websites start with a park. We start with you. Someone who has not slept properly in months needs a different Uganda from someone chasing a gorilla photograph, even when their dates and budget are the same.</p>
+    <p>Most itineraries start with a park. We start with you. Someone who has not slept properly in months needs a different Uganda from someone chasing a gorilla photograph, even when their dates and budget are the same.</p>
     <ol class="steps">
       <li><h3>You tell us what you need</h3><p>Rough dates, who is coming, and what you hope to feel on the last day.</p></li>
       <li><h3>We send a draft</h3><p>A route with drive times, lodge options, and official fees shown separately so you can see what each part costs.</p></li>

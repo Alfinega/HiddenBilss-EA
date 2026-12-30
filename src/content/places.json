@@ -612,7 +612,7 @@
         "a": "Two nights is right: one afternoon for coffee, one full day for the falls."
       },
       {
-        "q": "Can you combine Sipi Falls with a safari?",
+        "q": "Can you add Sipi Falls to an itinerary?",
         "a": "Yes. It breaks the drive between Jinja and Pian Upe or Kidepo."
       }
     ],
@@ -683,7 +683,7 @@
     "road": "About 1 hour from Entebbe airport, more in traffic",
     "air": "Fly into Entebbe",
     "stay": "1 day",
-    "answer": "Kampala is worth a day before or after a safari. The main sight is the Kasubi Tombs, burial place of four kings of Buganda and a UNESCO World Heritage Site, which has reopened after the 2010 fire. Add the view from the Uganda National Mosque and an evening of music and dance.",
+    "answer": "Kampala is worth a day at the start or end of an itinerary. The main sight is the Kasubi Tombs, burial place of four kings of Buganda and a UNESCO World Heritage Site, which has reopened after the 2010 fire. Add the view from the Uganda National Mosque and an evening of music and dance.",
     "body": [
       {
         "heading": "The Kasubi Tombs",

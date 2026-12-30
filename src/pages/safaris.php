@@ -1,6 +1,6 @@
 <section class="wrap intro">
   <?= part('trail', ['trail' => $trail]) ?>
-  <h1>Uganda safaris, from 1 to 15 days</h1>
+  <h1>Uganda itineraries, from 1 to 15 days</h1>
   <p class="answer">These <?= count($safaris) ?> private trips cover the parks, lakes and towns we visit in Uganda. Use one as it is or treat it as a first draft. Each page lists the route, the overnight stops and any official permit and park fees.</p>
 </section>
 <section class="wrap">
@@ -15,7 +15,7 @@
   </div>
   <?= part('trips', ['trips' => $safaris]) ?>
   <div class="soon">
-    <h2>More safaris coming soon</h2>
+    <h2>More itineraries coming soon</h2>
     <p>We are adding new routes. If you already have one in mind, <a href="/plan/">tell us about it</a> and we will plan it with you.</p>
   </div>
 </section>

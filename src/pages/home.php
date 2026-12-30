@@ -1,8 +1,8 @@
 <?php
 $now = $needs[0];
-// Each need leads to a safari, or to a place or activity when no set safari fits it
+// Each need leads to an itinerary, or to a place or activity when no set itinerary fits it
 $goal = function (array $n) use ($safaris, $places, $activities): array {
-    if (isset($n['trip'])) return ["/safaris/{$n['trip']}/", find($safaris, $n['trip'])['title']];
+    if (isset($n['trip'])) return ["/itineraries/{$n['trip']}/", find($safaris, $n['trip'])['title']];
     if (isset($n['place'])) return ["/places/{$n['place']}/", find($places, $n['place'])['name']];
     return ["/things-to-do/{$n['activity']}/", find($activities, $n['activity'])['title']];
 };
@@ -10,7 +10,7 @@ $goal = function (array $n) use ($safaris, $places, $activities): array {
 <section class="hero">
   <div class="wrap">
     <div class="say">
-      <h1>Uganda safaris for whatever you need most</h1>
+      <h1>Uganda itineraries for whatever you need most</h1>
       <p class="lead" id="need-label">Right now I could use some</p>
       <div class="needs" role="group" aria-labelledby="need-label">
 <?php foreach ($needs as $n): [$link, $label] = $goal($n); ?>
@@ -50,11 +50,11 @@ $goal = function (array $n) use ($safaris, $places, $activities): array {
 
 <section class="wrap">
   <div class="head">
-    <h2>Safaris to start from</h2>
+    <h2>Itineraries to start from</h2>
     <p>Every plan can be stretched, shortened or slowed down.</p>
   </div>
   <?= part('trips', ['trips' => array_slice($safaris, 0, 6)]) ?>
-  <p><a class="more" href="/safaris/">All <?= count($safaris) ?> safaris</a></p>
+  <p><a class="more" href="/itineraries/">All <?= count($safaris) ?> itineraries</a></p>
 </section>
 
 <section class="permit">

@@ -23,7 +23,7 @@
     a.addEventListener('click', pick);
     a.addEventListener('keydown', function (ev) { if (ev.key === ' ') pick(ev); });
   });
-  // Filters on the safaris and places pages
+  // Filters on the itineraries and places pages
   $('.filter').forEach(function (f) {
     f.hidden = false;
     $('button', f).forEach(function (b) {

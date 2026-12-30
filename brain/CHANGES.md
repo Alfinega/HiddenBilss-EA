@@ -166,3 +166,11 @@ Asked for by Mullo. Kasirye Adam Kad and Donald Wabwire stay. The other eight pe
 - Not live yet.
 
 - Amendment 2026-12-30 to C-HB-023: live. 52 files uploaded to the client's cPanel, and the eight photo files moved to cPanel's trash. The site before it is in `/home/hiddkylz/backup-before-two-people-2026-12-30`.
+
+## C-HB-024, 2026-12-30, "safaris" become "itineraries"
+Asked for by Mullo. Decision D-HB-027, risk R-HB-021.
+- Words: menu, footer, headings, buttons, page titles and descriptions, search data, forms, `llms.txt`. Files in `src/pages`, `src/parts`, `src/content`, `src/build.php`, `src/layout.php`, `src/lib.php`. A few sentences were reworded so they still read well.
+- Addresses: `/safaris/` is `/itineraries/`, with every trip page under it. `murchison-falls-rhino-safari-3-days` is `murchison-falls-and-rhinos-3-days`. `/guides/uganda-safari-cost/` is `/guides/uganda-itinerary-cost/`.
+- Redirects in `public/.htaccess` and `vercel.json`: every old address, those from C-HB-019 included, goes straight to its new one.
+- To undo: build from commit 8a08349.
+- On the preview only. Not live yet: cPanel needs Mullo's sign-in. The old `safaris` and `guides/uganda-safari-cost` folders must be moved to the trash there after the upload.

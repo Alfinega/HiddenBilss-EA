@@ -52,3 +52,4 @@
 - [x] T-HB-025 Upload and test C-HB-022 on the client's cPanel
 - [x] T-HB-026 Back up, upload and test C-HB-023 on the client's cPanel, and remove the eight photo files there
 - [x] T-HB-023 No longer needed: the eight people are off the site (C-HB-023)
+- [ ] T-HB-027 Back up, upload and test C-HB-024 on the client's cPanel, and remove the two old folders there

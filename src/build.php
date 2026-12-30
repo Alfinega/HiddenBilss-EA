@@ -33,21 +33,21 @@ $first = $needs[0]['img'];
 $faqs = [$questions[0]['items'][0], $questions[0]['items'][1], $questions[1]['items'][0],
     ['q' => 'When is the best time to visit Uganda?', 'a' => find($guides, 'best-time-to-visit-uganda')['answer']],
     ['q' => 'What does Travel is remedy mean?', 'a' => $questions[2]['items'][0]['a']]];
-save_page(['path' => '/', 'title' => "{$site['name']} | Uganda safaris, gorilla treks and wild places", 'picture' => $first, 'class' => 'home',
-    'description' => 'Plan a private safari in Uganda: mountain gorillas, Nile boat trips, hot springs and quiet savanna. See sample trips, permit prices and every place we visit.',
+save_page(['path' => '/', 'title' => "{$site['name']} | Uganda itineraries, gorilla treks and wild places", 'picture' => $first, 'class' => 'home',
+    'description' => 'Plan a private Uganda itinerary: mountain gorillas, Nile boat trips, hot springs and quiet savanna. See sample trips, permit prices and every place we visit.',
     'data' => [faq_data("$base/", $faqs)],
     'preload' => '<link rel="preload" as="image" href="/img/' . $first . '-720.webp" imagesrcset="' . implode(', ', array_map(fn($w) => "/img/$first-$w.webp {$w}w", $images[$first]['sizes'])) . '" imagesizes="(max-width:900px) 84vw, 520px">',
 ], render('pages/home', ['faqs' => $faqs]));
 
-/* ---------- safaris ---------- */
-$trail = ['Safaris' => '/safaris/'];
-save_page(['path' => '/safaris/', 'title' => 'Uganda safaris: 1 to 15 day itineraries', 'picture' => 'giraffe-and-kob-by-the-nile', 'trail' => $trail, 'type' => 'CollectionPage',
-    'description' => 'Sample Uganda safari itineraries from 1 to 15 days, with day-by-day plans, maps and official permit prices for gorillas, boat trips and parks.',
-    'data' => [item_list(array_map(fn($t) => ['url' => "$base/safaris/{$t['slug']}/", 'name' => $t['title']], $safaris))],
+/* ---------- itineraries (src/content/safaris.json) ---------- */
+$trail = ['Itineraries' => '/itineraries/'];
+save_page(['path' => '/itineraries/', 'title' => 'Uganda itineraries from 1 to 15 days', 'picture' => 'giraffe-and-kob-by-the-nile', 'trail' => $trail, 'type' => 'CollectionPage',
+    'description' => 'Sample Uganda itineraries from 1 to 15 days, with day-by-day plans, maps and official permit prices for gorillas, boat trips and parks.',
+    'data' => [item_list(array_map(fn($t) => ['url' => "$base/itineraries/{$t['slug']}/", 'name' => $t['title']], $safaris))],
 ], render('pages/safaris', ['trail' => $trail]));
 
 foreach ($safaris as $t) {
-    $path = "/safaris/{$t['slug']}/"; $trail = ['Safaris' => '/safaris/', $t['title'] => $path];
+    $path = "/itineraries/{$t['slug']}/"; $trail = ['Itineraries' => '/itineraries/', $t['title'] => $path];
     $others = array_filter($safaris, fn($x) => $x['slug'] !== $t['slug']);
     $close = fn($x) => array_intersect($x['parks'], $t['parks']) || $x['need'] === $t['need'];
     $related = array_slice(array_merge(array_filter($others, $close), array_filter($others, fn($x) => !$close($x))), 0, 3);
@@ -83,7 +83,7 @@ foreach ($places as $p) {
 /* ---------- things to do ---------- */
 $trail = ['Things to do' => '/things-to-do/'];
 save_page(['path' => '/things-to-do/', 'title' => 'Things to do in Uganda: gorillas, boats, birds and culture', 'picture' => 'ranger-guide-in-forest', 'trail' => $trail, 'type' => 'CollectionPage',
-    'description' => 'What to do on a Uganda safari: gorilla trekking, chimpanzees, golden monkeys, boat trips, birding, Batwa culture and honeymoons, with prices and practical advice.'], render('pages/things-to-do', ['trail' => $trail]));
+    'description' => 'What to do on a Uganda itinerary: gorilla trekking, chimpanzees, golden monkeys, boat trips, birding, Batwa culture and honeymoons, with prices and practical advice.'], render('pages/things-to-do', ['trail' => $trail]));
 foreach ($activities as $x) {
     $path = "/things-to-do/{$x['slug']}/"; $trail = ['Things to do' => '/things-to-do/', $x['short'] => $path];
     save_page(['path' => $path, 'title' => $x['title'], 'description' => fuller(short($x['answer']), $x['trips'] ? 'See where to go, what it costs and sample trips.' : 'See where to go and what it costs.'), 'picture' => $x['img'], 'trail' => $trail, 'data' => [faq_data($base . $path, $x['faqs'])]], render('pages/activity', compact('x', 'trail')));
@@ -103,19 +103,19 @@ foreach ($guides as $g) {
 /* ---------- single pages ---------- */
 $n = $site['name'];
 $single = function (string $template, string $name, array $page) { $page += ['path' => "/$template/", 'trail' => [$name => "/$template/"]]; save_page($page, render("pages/$template", ['trail' => $page['trail']])); };
-$single('about', 'About', ['title' => "About $n: safaris planned around you", 'picture' => 'ranger-at-waterfall', 'type' => 'AboutPage', 'description' => "$n plans safaris in Uganda around what travellers need: awe, quiet, a thrill or time together. See how we plan and what we care about."]);
+$single('about', 'About', ['title' => "About $n: itineraries planned around you", 'picture' => 'ranger-at-waterfall', 'type' => 'AboutPage', 'description' => "$n plans itineraries in Uganda around what travellers need: awe, quiet, a thrill or time together. See how we plan and what we care about."]);
 // Kept out of search engines until src/content/team.json has people in it: name, role, and optionally photo and about
-$single('team', 'Team', ['title' => "Our team at $n", 'picture' => 'ranger-guide-in-forest', 'type' => 'AboutPage', 'robots' => $team ? '' : 'noindex', 'description' => "Meet the people at $n who plan your Uganda safari and travel with you, and see who you meet along the way."]);
-$single('questions', 'Questions', ['title' => 'Uganda safari questions, answered', 'picture' => 'zebras-in-golden-grass', 'data' => [faq_data("$base/questions/", array_merge(...array_column($questions, 'items')))], 'description' => 'Answers to common Uganda safari questions: cost, how many days you need, the Big Five, food, phone signal, insurance and how to start planning.']);
+$single('team', 'Team', ['title' => "Our team at $n", 'picture' => 'ranger-guide-in-forest', 'type' => 'AboutPage', 'robots' => $team ? '' : 'noindex', 'description' => "Meet the people at $n who plan your Uganda itinerary and travel with you, and see who you meet along the way."]);
+$single('questions', 'Questions', ['title' => 'Uganda itinerary questions, answered', 'picture' => 'zebras-in-golden-grass', 'data' => [faq_data("$base/questions/", array_merge(...array_column($questions, 'items')))], 'description' => 'Answers to common Uganda itinerary questions: cost, how many days you need, the Big Five, food, phone signal, insurance and how to start planning.']);
 $single('gallery', 'Photos', ['title' => "Photos of Uganda's parks, wildlife and people", 'picture' => 'shoebill-calling', 'type' => 'ImageGallery', 'description' => count($images) . ' photographs of Uganda: mountain gorillas, golden monkeys, Murchison Falls, hot springs, tree-climbing lions, Karamojong homesteads and more.']);
-$single('plan', 'Plan a trip', ['title' => 'Plan a Uganda safari', 'picture' => 'table-for-two-at-sunset', 'type' => 'ContactPage', 'description' => "Send $n your rough dates and what you need from a Uganda safari. We reply with a draft route, lodge options and official permit prices."]);
-$single('book', 'Request a booking', ['title' => 'Request a Uganda safari booking', 'picture' => 'zebras-in-golden-grass', 'type' => 'ContactPage', 'description' => "Choose a Uganda safari and a start date. $n checks permits and places to stay, then replies with the price. Nothing to pay until you agree."]);
+$single('plan', 'Plan a trip', ['title' => 'Plan a Uganda itinerary', 'picture' => 'table-for-two-at-sunset', 'type' => 'ContactPage', 'description' => "Send $n your rough dates and what you need from a Uganda itinerary. We reply with a draft route, lodge options and official permit prices."]);
+$single('book', 'Request a booking', ['title' => 'Request a Uganda itinerary booking', 'picture' => 'zebras-in-golden-grass', 'type' => 'ContactPage', 'description' => "Choose a Uganda itinerary and a start date. $n checks permits and places to stay, then replies with the price. Nothing to pay until you agree."]);
 $single('privacy', 'Privacy', ['title' => 'Privacy', 'picture' => 'misty-forest-hills', 'description' => "How $n collects, uses and deletes the details you send through the enquiry and booking forms."]);
 save_page(['path' => '/404.html', 'title' => 'Page not found', 'description' => 'This page does not exist.', 'picture' => 'bamboo-boardwalk-trail', 'robots' => 'noindex'], render('pages/404'));
 
 /* ---------- remove pages that no longer exist ---------- */
 $keep = array_map(fn($p) => $out . $p['path'] . (str_ends_with($p['path'], '/') ? 'index.html' : ''), $pages);
-foreach (['safaris', 'places', 'things-to-do', 'guides'] as $dir) foreach (glob("$out/$dir/*/index.html") as $f) if (!in_array($f, $keep, true)) { unlink($f); @rmdir(dirname($f)); }
+foreach (['itineraries', 'places', 'things-to-do', 'guides'] as $dir) foreach (glob("$out/$dir/*/index.html") as $f) if (!in_array($f, $keep, true)) { unlink($f); @rmdir(dirname($f)); }
 
 /* ---------- files for search engines, AI assistants and the form ---------- */
 $listed = array_filter($pages, fn($p) => !$p['robots']);
@@ -129,10 +129,10 @@ $part = fn(string $h, array $lines) => "\n## $h\n\n" . implode("\n", $lines) . "
 $dir_lines = [];
 foreach ($all_sites as $s) $dir_lines[] = "- {$s['name']} ({$s['place']}): {$s['text']}";
 foreach ($more_places as $g) foreach ($g['items'] as $x) $dir_lines[] = "- {$x['name']} ({$g['group']}): {$x['text']}";
-$save('llms.txt', "# $n\n\n> $n plans safaris in Uganda. Motto: {$site['tagline']}. Facts checked $checked.\n"
+$save('llms.txt', "# $n\n\n> $n plans itineraries in Uganda. Motto: {$site['tagline']}. Facts checked $checked.\n"
     . $part('Contact and booking', ["- [Request a booking]($base/book/): choose a trip and a start date, and get a reference number", "- [Plan a trip]($base/plan/): send an enquiry", "- [About $n]($base/about/)", "- [Common questions]($base/questions/)"])
     . $part('Key facts', array_map(fn($g) => "- {$g['answer']}", $guides))
-    . $part('Safaris', array_map(fn($t) => "- [{$t['title']}]($base/safaris/{$t['slug']}/): {$t['line']}", $safaris))
+    . $part('Itineraries', array_map(fn($t) => "- [{$t['title']}]($base/itineraries/{$t['slug']}/): {$t['line']}", $safaris))
     . $part('Places', array_map(fn($p) => "- [{$p['name']}]($base/places/{$p['slug']}/): {$p['known']}. {$p['size']}. Entry for adults living outside Uganda: {$p['fee']}.", $places))
     . $part('Things to do', array_map(fn($x) => "- [{$x['title']}]($base/things-to-do/{$x['slug']}/)", $activities))
     . $part('Guides', array_map(fn($g) => "- [{$g['title']}]($base/guides/{$g['slug']}/): {$g['desc']}", $guides))

@@ -128,7 +128,7 @@
       "lake-mburo"
     ],
     "trips": [
-      "murchison-falls-rhino-safari-3-days",
+      "murchison-falls-and-rhinos-3-days",
       "queen-elizabeth-expedition-4-days",
       "chimps-and-big-game-6-days"
     ],
@@ -171,7 +171,7 @@
       "pian-upe"
     ],
     "trips": [
-      "murchison-falls-rhino-safari-3-days",
+      "murchison-falls-and-rhinos-3-days",
       "queen-elizabeth-expedition-4-days",
       "chimps-and-big-game-6-days"
     ],
@@ -213,7 +213,7 @@
       "murchison-falls"
     ],
     "trips": [
-      "murchison-falls-rhino-safari-3-days",
+      "murchison-falls-and-rhinos-3-days",
       "kibale-bwindi-primates-5-days",
       "chimps-and-big-game-6-days"
     ],
@@ -235,7 +235,7 @@
     "faqs": [
       {
         "q": "Do I need a specialist bird guide?",
-        "a": "For a general safari, no. For endemics or a target list, yes, because much of forest birding is done by ear. Send us your list."
+        "a": "For a general itinerary, no. For endemics or a target list, yes, because much of forest birding is done by ear. Send us your list."
       },
       {
         "q": "What is Uganda's national bird?",
@@ -289,7 +289,7 @@
   },
   {
     "slug": "honeymoons",
-    "title": "Honeymoon safaris in Uganda",
+    "title": "Honeymoon itineraries in Uganda",
     "short": "Honeymoons",
     "img": "sunset-lounger",
     "parks": [

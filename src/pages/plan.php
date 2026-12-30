@@ -4,7 +4,7 @@
   <p class="answer">Fill in what you know and leave the rest. Only your name, email and message are needed. If you already have a trip and a date, <a href="/book/">request a booking</a>.</p>
 </section>
 <section class="wrap two">
-  <form class="main form" action="/enquiry.php" method="post" data-subject="Safari enquiry" data-wa="<?= $whatsapp ?>" data-mail="<?= e($site['email']) ?>">
+  <form class="main form" action="/enquiry.php" method="post" data-subject="Itinerary enquiry" data-wa="<?= $whatsapp ?>" data-mail="<?= e($site['email']) ?>">
     <div class="row">
       <p><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required maxlength="100"></p>
       <p><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required maxlength="150"></p>

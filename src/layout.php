@@ -54,15 +54,15 @@
   <div class="wrap">
     <div class="foot-brand">
       <img src="/img/logo-white-320.webp" width="150" height="152" alt="<?= e($site['name'] . ', ' . mb_strtolower($site['tagline'])) ?>" loading="lazy">
-      <p>Safaris in Uganda, planned around what you need from the time away.</p>
+      <p>Itineraries in Uganda, planned around what you need from the time away.</p>
     </div>
     <div>
-      <h2>Safaris</h2>
+      <h2>Itineraries</h2>
       <ul>
 <?php foreach (array_slice($safaris, 0, 6) as $t): ?>
-        <li><a href="/safaris/<?= $t['slug'] ?>/"><?= e($t['title']) ?></a></li>
+        <li><a href="/itineraries/<?= $t['slug'] ?>/"><?= e($t['title']) ?></a></li>
 <?php endforeach ?>
-        <li><a href="/safaris/">All safaris</a></li>
+        <li><a href="/itineraries/">All itineraries</a></li>
       </ul>
     </div>
     <div>

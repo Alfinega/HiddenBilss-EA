@@ -35,3 +35,4 @@
 - **R-HB-019, medium, 2026-12-29.** With the nine gone, no set safari covers Mgahinga, Toro-Semliki, Pian Upe or honeymoons. Their pages stay and lead to the plan page or to the nearest trip.
 
 - **R-HB-020, high, 2026-12-29.** The merger and the right to show the eight people rest on Mullo's word. Claude found no public announcement and has seen no agreement from Great Lakes Safaris. Keep its written consent with the client's records.
+- **R-HB-021, medium, 2026-12-30.** People search for "Uganda safari" far more naturally than "Uganda itinerary" (judgement, not measured). With the word gone from titles and headings, search visits may fall. Watch Search Console. To soften it, keep "safari" in the page titles only.

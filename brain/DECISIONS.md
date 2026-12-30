@@ -37,3 +37,4 @@
 - Amendment 2026-12-29 to D-HB-025: Mullo traced the picture to the other operator's team page, which confirms it. Those people are not shown as Hidden Bliss EA's team.
 
 - **D-HB-026, 2026-12-29.** Replaces D-HB-025. Mullo says Great Lakes Safaris and Hidden Bliss EA are merging into one company, that the eight people keep their titles, and that this may be shown publicly.
+- **D-HB-027, 2026-12-30.** The trips on offer are called "itineraries", not "safaris", on every page, as Mullo asked. The word "safari" stays only where "itinerary" would be wrong: boat safaris, safaris on foot or horseback, a first safari, safari countries, a safari tent, and two lodge names. The code keeps its internal names (`safaris.json`, `pages/safari.php`, `$safaris`).

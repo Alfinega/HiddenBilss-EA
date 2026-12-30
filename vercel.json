@@ -5,15 +5,19 @@
   "outputDirectory": "public",
   "trailingSlash": true,
   "redirects": [
-    {"source": "/safaris/bwindi-gorilla-trek-3-days/", "destination": "/safaris/gorilla-trek-1-day/", "permanent": true},
-    {"source": "/safaris/murchison-falls-safari-3-days/", "destination": "/safaris/murchison-falls-rhino-safari-3-days/", "permanent": true},
-    {"source": "/safaris/lake-mburo-family-safari-3-days/", "destination": "/safaris/", "permanent": true},
-    {"source": "/safaris/queen-elizabeth-safari-4-days/", "destination": "/safaris/queen-elizabeth-expedition-4-days/", "permanent": true},
-    {"source": "/safaris/mgahinga-volcanoes-golden-monkeys-4-days/", "destination": "/safaris/", "permanent": true},
-    {"source": "/safaris/semuliki-hot-springs-shoebill-4-days/", "destination": "/safaris/", "permanent": true},
-    {"source": "/safaris/pian-upe-karamoja-safari-4-days/", "destination": "/safaris/", "permanent": true},
-    {"source": "/safaris/uganda-honeymoon-safari-7-days/", "destination": "/safaris/", "permanent": true},
-    {"source": "/safaris/best-of-western-uganda-10-days/", "destination": "/safaris/", "permanent": true}
+    {"source": "/safaris/bwindi-gorilla-trek-3-days/", "destination": "/itineraries/gorilla-trek-1-day/", "permanent": true},
+    {"source": "/safaris/murchison-falls-safari-3-days/", "destination": "/itineraries/murchison-falls-and-rhinos-3-days/", "permanent": true},
+    {"source": "/safaris/murchison-falls-rhino-safari-3-days/", "destination": "/itineraries/murchison-falls-and-rhinos-3-days/", "permanent": true},
+    {"source": "/safaris/queen-elizabeth-safari-4-days/", "destination": "/itineraries/queen-elizabeth-expedition-4-days/", "permanent": true},
+    {"source": "/safaris/lake-mburo-family-safari-3-days/", "destination": "/itineraries/", "permanent": true},
+    {"source": "/safaris/mgahinga-volcanoes-golden-monkeys-4-days/", "destination": "/itineraries/", "permanent": true},
+    {"source": "/safaris/semuliki-hot-springs-shoebill-4-days/", "destination": "/itineraries/", "permanent": true},
+    {"source": "/safaris/pian-upe-karamoja-safari-4-days/", "destination": "/itineraries/", "permanent": true},
+    {"source": "/safaris/uganda-honeymoon-safari-7-days/", "destination": "/itineraries/", "permanent": true},
+    {"source": "/safaris/best-of-western-uganda-10-days/", "destination": "/itineraries/", "permanent": true},
+    {"source": "/safaris/:slug/", "destination": "/itineraries/:slug/", "permanent": true},
+    {"source": "/safaris/", "destination": "/itineraries/", "permanent": true},
+    {"source": "/guides/uganda-safari-cost/", "destination": "/guides/uganda-itinerary-cost/", "permanent": true}
   ],
   "headers": [
     {"source": "/(img|fonts|og)/(.*)", "headers": [{"key": "Cache-Control", "value": "public, max-age=2592000"}]},

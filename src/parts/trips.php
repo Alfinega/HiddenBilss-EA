@@ -1,7 +1,7 @@
 <ul class="trips">
 <?php foreach ($trips as $t): ?>
   <li data-need="<?= e($t['need']) ?>" data-days="<?= $t['days'] ?>">
-    <a href="/safaris/<?= $t['slug'] ?>/">
+    <a href="/itineraries/<?= $t['slug'] ?>/">
       <?= img($t['img'], '(max-width:700px) 88px, 150px') ?>
 
       <span class="t"><strong><?= e($t['title']) ?></strong><span><?= e($t['line']) ?></span></span>
